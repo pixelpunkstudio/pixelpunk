@@ -1681,10 +1681,12 @@
     "published_at": "2026-11-23T11:15-05:00"
   },
   "tt-winter-ski-trip-non-skier": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-28T11:32:00-05:00",
     "first_planned": "2026-11-28T11:32:00-05:00",
-    "approved": "2026-11-09T13:58:01"
+    "approved": "2026-11-09T13:58:01",
+    "url": "tiktok inbox draft p_inbox_url~v2.7713264402148902934 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-11-28T11:45-05:00"
   },
   "tt-retirement-office-legend": {
     "status": "scheduled",
