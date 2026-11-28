@@ -1987,10 +1987,17 @@
     "published_at": "2026-11-26T12:45-05:00"
   },
   "pin-hygge-dark-at-five-scene": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-28T08:07:00-05:00",
     "first_planned": "2026-11-28T08:07:00-05:00",
-    "approved": "2026-11-09T18:08:19.468Z"
+    "approved": "2026-11-09T18:08:19.468Z",
+    "url": "https://www.pinterest.com/pin/1127166613026835311/",
+    "published_at": "2026-11-28T08:15-05:00",
+    "boards": [
+      "Word Search Puzzle Books",
+      "Winter Activities & Hygge",
+      "Large Print Activities for Seniors"
+    ]
   },
   "pin-hygge-dark-at-five-open": {
     "status": "scheduled",
