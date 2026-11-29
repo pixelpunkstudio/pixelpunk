@@ -2362,7 +2362,7 @@
   },
   "ig-make-printable-puzzles-last": {
     "status": "scheduled",
-    "when": "2026-12-23T12:33:00-05:00",
+    "when": "2027-01-10T12:33:00-05:00",
     "first_planned": "2026-12-23T12:33:00-05:00",
     "approved": "article rule 2026-11-11T04:51:07-05:00"
   },
@@ -2991,17 +2991,26 @@
   },
   "pin-christmas-afternoon-activities": {
     "status": "scheduled",
-    "when": "2026-12-22T20:44:00-05:00",
+    "when": "2026-12-20T08:20:00-05:00",
     "first_planned": "2026-12-22T20:44:00-05:00",
     "approved": "article rule 2026-11-29T10:26:37-05:00"
   },
   "pin-christmas-afternoon-activities-2": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-22T20:44:00-05:00",
+    "first_planned": "2026-12-22T20:44:00-05:00",
+    "approved": "article rule 2026-11-29T10:26:37-05:00"
   },
   "pin-christmas-afternoon-activities-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-24T17:40:00-05:00",
+    "first_planned": "2026-12-24T17:40:00-05:00",
+    "approved": "article rule 2026-11-29T10:26:37-05:00"
   },
   "ig-christmas-afternoon-activities": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-23T12:33:00-05:00",
+    "first_planned": "2026-12-23T12:33:00-05:00",
+    "approved": "article rule 2026-11-29T10:26:37-05:00"
   }
 }
