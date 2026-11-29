@@ -6894,3 +6894,83 @@ items:
   start: '2026-12-17'
   priority: 2
   until: '2026-12-25'
+- key: tt-hygge-between-the-holidays
+  platform: tiktok
+  kind: tiktok carousel
+  book: cozy-winter-hygge
+  title: That week between Christmas and New Year when nobody knows what day it is
+  caption: 'Is it Tuesday? Doesn''t matter. Puzzle 12 ❄️
+
+    Cozy Winter Hygge Word Search: 55 large print puzzles, on Amazon.
+
+
+    #hygge #wordsearch #slowliving #holidayweek #largeprint'
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  images:
+  - media/social/tiktok/hygge-between-the-holidays-1.jpg
+  - media/social/tiktok/hygge-between-the-holidays-2.jpg
+  - media/social/tiktok/hygge-between-the-holidays-3.jpg
+  start: '2026-12-29'
+  until: '2026-12-31'
+- key: tt-cutebug-blanket-fort
+  platform: tiktok
+  kind: tiktok carousel
+  book: cute-bug-days
+  title: Grandkids staying until New Year's. Quiet time is now 'bug time'
+  caption: 'Grandpa colored one too. Outside the lines. On purpose, he says 🐞
+
+    Cute Bug Days Coloring Book for ages 3-10: 50 bugs, a fun fact on every page, on Amazon.
+
+
+    #coloringbook #kidsactivities #grandpa #blanketfort #bugs'
+  link: https://pixelpunkstudio.shop/free-printable-ladybug-coloring-page.html
+  priority: 3
+  needs_amazon: true
+  images:
+  - media/social/tiktok/cutebug-blanket-fort-1.jpg
+  - media/social/tiktok/cutebug-blanket-fort-2.jpg
+  - media/social/tiktok/cutebug-blanket-fort-3.jpg
+  start: '2026-12-30'
+  until: '2027-01-01'
+- key: tt-sudoku-new-years-eve-in
+  platform: tiktok
+  kind: tiktok carousel
+  book: sudoku-of-love
+  title: New Year's Eve. We said we'd go out. We did not
+  caption: 'He won. We''re going fishing. I demand a rematch 🎉
+
+    Sudoku of Love: 500+ puzzles, very easy to hard, with solutions, on Amazon.
+
+
+    #sudoku #newyearseve #marriedlife #puzzletok #stayinghome'
+  link: https://pixelpunkstudio.shop/free-printable-easy-sudoku-puzzles.html
+  priority: 5
+  needs_amazon: true
+  images:
+  - media/social/tiktok/sudoku-new-years-eve-in-1.jpg
+  - media/social/tiktok/sudoku-new-years-eve-in-2.jpg
+  - media/social/tiktok/sudoku-new-years-eve-in-3.jpg
+  start: '2026-12-31'
+  until: '2027-01-02'
+- key: tt-art-museum-resolution
+  platform: tiktok
+  kind: tiktok carousel
+  book: art-lovers-word-search
+  title: 'Mom''s New Year''s resolution: one museum a month'
+  caption: 'First stop: the Friedrich room. She''d done the puzzle, so she gave ME the tour 🖼️
+
+    Art Lover''s Word Search: 55 large print puzzles about great painters, on Amazon.
+
+
+    #wordsearch #arthistory #newyearresolution #museum #largeprint'
+  link: https://pixelpunkstudio.shop/free-printable-leonardo-da-vinci-word-search.html
+  priority: 2
+  needs_amazon: true
+  images:
+  - media/social/tiktok/art-museum-resolution-1.jpg
+  - media/social/tiktok/art-museum-resolution-2.jpg
+  - media/social/tiktok/art-museum-resolution-3.jpg
+  start: '2027-01-02'
+  until: '2027-01-04'
