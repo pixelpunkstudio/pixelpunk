@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy | Pixel Punk Studio</title>
+<meta name="description" content="Your Christmas page came out flat, loud or muddy? How to pick a small, warm holiday palette, six cozy color schemes to try, a two-minute test before you start, and quick fixes for a page that went wrong.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/christmas-coloring-color-choices.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy | Pixel Punk Studio">
+<meta property="og:description" content="Your Christmas page came out flat, loud or muddy? How to pick a small, warm holiday palette, six cozy color schemes to try, a two-minute test before you start, and quick fixes for a page that went wrong.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/christmas-coloring-color-choices.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/christmas-coloring-color-choices-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy | Pixel Punk Studio">
+<meta name="twitter:description" content="Your Christmas page came out flat, loud or muddy? How to pick a small, warm holiday palette, six cozy color schemes to try, a two-minute test before you start, and quick fixes for a page that went wrong.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/christmas-coloring-color-choices-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=2dcf5e53">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy", "description": "Your Christmas page came out flat, loud or muddy? How to pick a small, warm holiday palette, six cozy color schemes to try, a two-minute test before you start, and quick fixes for a page that went wrong.", "image": "https://pixelpunkstudio.shop/media/blog/christmas-coloring-color-choices-hero.jpg", "url": "https://pixelpunkstudio.shop/christmas-coloring-color-choices.html", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "keywords": "Seasonal ideas, Kids & coloring", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy", "item": "https://pixelpunkstudio.shop/christmas-coloring-color-choices.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-christmas-pages-go-wrong">Why Christmas pages go wrong</a></li><li><a href="#6-cozy-christmas-palettes-to-try">6 cozy Christmas palettes to try</a></li><li><a href="#how-to-make-a-page-look-cozy-not-messy">How to make a page look cozy, not messy</a></li><li><a href="#test-your-colors-before-the-page">Test your colors before the page</a></li><li><a href="#quick-fixes-for-a-page-that-went-wrong">Quick fixes for a page that went wrong</a></li><li><a href="#free-pages-to-practice-on">Free pages to practice on</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="christmas-around-the-world-quiz.html">Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a></li><li><a href="puzzle-advent-calendar.html">Make a Puzzle Advent Calendar: One Printable a Day Until Christmas</a></li><li><a href="coloring-for-adults-feels-hard.html">Adult Coloring Feels Hard? 7 Tips for Bold and Easy Pages (Shaky Hands and Tired Eyes Welcome)</a></li><li><a href="thanksgiving-break-classroom-activities.html">Last School Days Before Thanksgiving Break? Calm Printable Activities Teachers Can Use</a></li><li><a href="car-ride-activities-for-kids-printable.html">Long Car Ride to Grandma&#x27;s? Printable Travel Activities That Don&#x27;t Make Kids Carsick</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#seasonal-ideas">Seasonal ideas</a></nav>
+<h1 class="page left">Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/christmas-coloring-color-choices-hero-wide.jpg" alt="A red cardinal perched on a bare winter branch against a soft gray sky" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/northern-cardinal-songbird-wildlife-6162882/" target="_blank" rel="noopener">GregSabin / Pixabay</a></figcaption></figure>
+<p class="small left">November 29, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-christmas-pages-go-wrong">Why Christmas pages go wrong</a></li><li><a href="#6-cozy-christmas-palettes-to-try">6 cozy Christmas palettes to try</a></li><li><a href="#how-to-make-a-page-look-cozy-not-messy">How to make a page look cozy, not messy</a></li><li><a href="#test-your-colors-before-the-page">Test your colors before the page</a></li><li><a href="#quick-fixes-for-a-page-that-went-wrong">Quick fixes for a page that went wrong</a></li><li><a href="#free-pages-to-practice-on">Free pages to practice on</a></li></ol></nav>
+<p>You picked a lovely Christmas page, grabbed the reddest red and the greenest green, and an hour later it
+looks loud, flat or a little muddy. The drawing is fine and so is your hand. What usually goes wrong is the
+palette: too many colors, all at full strength, with nothing light or dark to rest the eye. The good news is
+that a cozy page follows a few simple rules, and you can plan it in two minutes before you start.</p>
+
+<h2 id="why-christmas-pages-go-wrong">Why Christmas pages go wrong</h2>
+<p>Pure red and pure green sit opposite each other on the color wheel, so side by side they fight for
+attention. Add a different color in every small space and the page has no calm place to look. The third
+trouble is value: when every color is a medium tone, the bird, the tree and the background melt together.
+Cozy pages do the opposite. They use a few colors, softened a little, with clear lights and darks.</p>
+
+<h2 id="6-cozy-christmas-palettes-to-try">6 cozy Christmas palettes to try</h2>
+<ul>
+  <li><strong>Classic, but softer:</strong> cranberry instead of fire-engine red, deep pine instead of grass
+  green, plus cream and a touch of gold.</li>
+  <li><strong>Candlelight:</strong> amber, honey yellow, warm brown and one deep red. Perfect for windows,
+  fireplaces and evening scenes.</li>
+  <li><strong>Nordic:</strong> muted red, slate blue, light gray and lots of white paper left showing.</li>
+  <li><strong>Woodland:</strong> moss green, rust orange, bark brown and berry red, like a winter walk.</li>
+  <li><strong>Vintage 1950s:</strong> soft pink, aqua, mint and silver gray, for retro ornaments and old TVs.</li>
+  <li><strong>Snowy evening:</strong> navy, lavender, pale blue and one warm yellow for the lit windows.</li>
+</ul>
+<figure class="photo tall"><img src="media/blog/christmas-coloring-color-choices-palettes.jpg" alt="Star-shaped Christmas cookies on a white plate beside pine branches, pine cones and red berries" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/cookies-christmas-cookies-advent-20725/" target="_blank" rel="noopener">PublicDomainPictures / Pixabay</a></figcaption></figure>
+
+<h2 id="how-to-make-a-page-look-cozy-not-messy">How to make a page look cozy, not messy</h2>
+<ol>
+  <li><strong>Choose three colors and one accent.</strong> The three cover most of the page; the accent is
+  used in a few small places, like berries or a scarf.</li>
+  <li><strong>Give each color a light, a middle and a dark.</strong> A light and a dark red do more than three
+  different reds.</li>
+  <li><strong>Repeat every color at least three times.</strong> Red on the bird, the bow and one ornament ties
+  the page together.</li>
+  <li><strong>Warm up the light.</strong> Put yellow or orange near candles, lamps and windows, and the whole
+  scene feels like evening.</li>
+  <li><strong>Calm the greens.</strong> A light layer of brown or olive over a bright green turns it into a
+  real pine.</li>
+  <li><strong>Leave white paper for snow and shine.</strong> Shade snow with pale blue or gray only at the
+  edges.</li>
+  <li><strong>Color the background last, and lighter.</strong> A soft background keeps the main subject in
+  front.</li>
+</ol>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="test-your-colors-before-the-page">Test your colors before the page</h2>
+<p>Color a small square of each pencil in the margin or on scrap paper, side by side, in the order they will
+sit on the page. Then squint. If two squares blur into one, push one lighter or darker. Another quick check
+is a phone photo in black and white: a cozy page still shows clear lights and darks without its colors.</p>
+
+<h2 id="quick-fixes-for-a-page-that-went-wrong">Quick fixes for a page that went wrong</h2>
+<ul>
+  <li><strong>Too bright:</strong> add a light layer of warm tan or gray over the loudest areas.</li>
+  <li><strong>Too flat:</strong> darken the shadows under the subject and between shapes.</li>
+  <li><strong>One area jumps out:</strong> repeat that color twice elsewhere on the page.</li>
+  <li><strong>Patchy:</strong> add a second, lighter layer in small circles in the same direction.</li>
+  <li><strong>Muddy:</strong> stop layering and add a few highlights with a white gel pen.</li>
+</ul>
+
+<h2 id="free-pages-to-practice-on">Free pages to practice on</h2>
+<p>Try a palette on a free page before your favorite book. Our cardinals at the bird feeder suit the classic
+and woodland palettes, and the 1950s Christmas TV page is made for the vintage one. If your hands or eyes get
+tired, read <a href="coloring-for-adults-feels-hard.html">our tips for bold and easy coloring</a> too. For the
+season, Cozy Christmas Coloring Book has 50 peaceful scenes with a fun fact beside every page, and Nostalgic
+Christmas Coloring Book has 50 vintage moments to color in your own colors.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="christmas-around-the-world-quiz.html"><small>← Older</small>Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a><span></span></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-christmas-pages-go-wrong">Why Christmas pages go wrong</a></li><li><a href="#6-cozy-christmas-palettes-to-try">6 cozy Christmas palettes to try</a></li><li><a href="#how-to-make-a-page-look-cozy-not-messy">How to make a page look cozy, not messy</a></li><li><a href="#test-your-colors-before-the-page">Test your colors before the page</a></li><li><a href="#quick-fixes-for-a-page-that-went-wrong">Quick fixes for a page that went wrong</a></li><li><a href="#free-pages-to-practice-on">Free pages to practice on</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="christmas-around-the-world-quiz.html">Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a></li><li><a href="puzzle-advent-calendar.html">Make a Puzzle Advent Calendar: One Printable a Day Until Christmas</a></li><li><a href="coloring-for-adults-feels-hard.html">Adult Coloring Feels Hard? 7 Tips for Bold and Easy Pages (Shaky Hands and Tired Eyes Welcome)</a></li><li><a href="thanksgiving-break-classroom-activities.html">Last School Days Before Thanksgiving Break? Calm Printable Activities Teachers Can Use</a></li><li><a href="car-ride-activities-for-kids-printable.html">Long Car Ride to Grandma&#x27;s? Printable Travel Activities That Don&#x27;t Make Kids Carsick</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-cardinal-christmas-coloring-page.html">
+  <img src="media/printables/cozy-christmas-coloring.jpg" alt="Free Printable Cardinal Christmas Coloring Page for Adults (Bold and Easy)" loading="lazy">
+  <span>Cardinals Christmas Coloring Page</span>
+</a>
+<a class="printable" href="free-printable-vintage-christmas-tv-coloring-page.html">
+  <img src="media/printables/nostalgic-christmas-coloring.jpg" alt="Free Printable Vintage Christmas Coloring Page for Seniors (1950s TV, Bold and Easy)" loading="lazy">
+  <span>1950s Christmas TV Coloring Page</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-christmas-coloring-book-for-adults-and-seniors.html"><img src="covers/cozy-christmas-coloring.jpg" alt="Cover of Cozy Christmas Coloring Book for Adults and Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-coloring-book-for-adults-and-seniors.html">Cozy Christmas Coloring Book for Adults and Seniors</a></h3><p>50 peaceful holiday scenes in bold and easy large print designs, with a fun fact beside every page</p><a class="btn" href="https://www.amazon.com/dp/B0HPLFLS75?maas=maas_adg_62A3E2888CCC0EB9B1DC00947A828A85_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="nostalgic-christmas-coloring-book-for-seniors.html"><img src="covers/nostalgic-christmas-coloring.jpg" alt="Cover of Nostalgic Christmas Coloring Book for Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="nostalgic-christmas-coloring-book-for-seniors.html">Nostalgic Christmas Coloring Book for Seniors</a></h3><p>50 bold and easy 1950s holiday scenes, with a fun fact and a memory question beside every page</p><a class="btn" href="https://www.amazon.com/dp/B0HQ8F1JXV?maas=maas_adg_AAEBDDB97AA23A26E60736201FF1957E_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cozy-winter-hygge-word-search.html"><img src="covers/cozy-winter-hygge.jpg" alt="Cover of Cozy Winter Hygge Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-winter-hygge-word-search.html">Cozy Winter Hygge Word Search</a></h3><p>55 relaxing large print puzzles inspired by the Scandinavian art of cozy living</p><a class="btn" href="https://www.amazon.com/dp/B0HMJH6W21?maas=maas_adg_E669E744848CD4D343CB32D31071C53A_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
