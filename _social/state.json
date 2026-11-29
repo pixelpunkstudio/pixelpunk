@@ -2964,5 +2964,32 @@
     "when": "2026-12-28T11:37:00-05:00",
     "first_planned": "2026-12-28T11:37:00-05:00",
     "approved": "2026-11-25T10:54:21"
+  },
+  "pin-snow-day-activity-pack": {
+    "status": "draft"
+  },
+  "pin-snow-day-activity-pack-2": {
+    "status": "draft"
+  },
+  "pin-snow-day-activity-pack-3": {
+    "status": "draft"
+  },
+  "ig-snow-day-activity-pack": {
+    "status": "draft"
+  },
+  "pin-christmas-afternoon-activities": {
+    "status": "scheduled",
+    "when": "2026-12-22T20:44:00-05:00",
+    "first_planned": "2026-12-22T20:44:00-05:00",
+    "approved": "article rule 2026-11-29T10:26:37-05:00"
+  },
+  "pin-christmas-afternoon-activities-2": {
+    "status": "draft"
+  },
+  "pin-christmas-afternoon-activities-3": {
+    "status": "draft"
+  },
+  "ig-christmas-afternoon-activities": {
+    "status": "draft"
   }
 }

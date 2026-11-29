@@ -157,6 +157,31 @@
    "width": 1000
   }
  },
+ "christmas-afternoon-activities": {
+  "afternoon": {
+   "file": "media/blog/christmas-afternoon-activities-afternoon.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/horse-rocking-horse-toy-wood-3818260/",
+   "pixabay_id": 3818260,
+   "puzzle": false,
+   "query": "wooden toys christmas",
+   "user": "stux",
+   "user_page": "https://pixabay.com/users/stux-12364/",
+   "width": 1000
+  },
+  "hero": {
+   "file": "media/blog/christmas-afternoon-activities-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/cat-domestic-animal-anxious-4738444/",
+   "pixabay_id": 4738444,
+   "puzzle": false,
+   "query": "cat christmas tree",
+   "user": "Anrita1705",
+   "user_page": "https://pixabay.com/users/Anrita1705-11109462/",
+   "wide": "media/blog/christmas-afternoon-activities-hero-wide.jpg",
+   "width": 1000
+  }
+ },
  "christmas-around-the-world-game-for-kids": {
   "hero": {
    "file": "media/blog/christmas-around-the-world-game-for-kids-hero.jpg",
@@ -859,6 +884,31 @@
    "query": "cookie cutters dough",
    "user": "krigell",
    "user_page": "https://pixabay.com/users/krigell-5920167/",
+   "width": 1000
+  }
+ },
+ "snow-day-activity-pack": {
+  "day": {
+   "file": "media/blog/snow-day-activity-pack-day.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/colorado-town-urban-denver-usa-4798458/",
+   "pixabay_id": 4798458,
+   "puzzle": false,
+   "query": "snow covered houses street winter",
+   "user": "JensPeter",
+   "user_page": "https://pixabay.com/users/JensPeter-869459/",
+   "width": 1000
+  },
+  "hero": {
+   "file": "media/blog/snow-day-activity-pack-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/winter-season-snowman-woods-7661078/",
+   "pixabay_id": 7661078,
+   "puzzle": false,
+   "query": "snowman garden snow",
+   "user": "ichbinsia",
+   "user_page": "https://pixabay.com/users/ichbinsia-26967035/",
+   "wide": "media/blog/snow-day-activity-pack-hero-wide.jpg",
    "width": 1000
   }
  },

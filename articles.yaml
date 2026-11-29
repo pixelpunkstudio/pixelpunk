@@ -3,6 +3,267 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: snow-day-activity-pack
+    title: "Snow Day at Home: A Ready-to-Print Activity Plan for Kids and Grown-Ups"
+    description: >-
+      School just closed for snow and you have a whole day to fill, maybe with work to do as well? A snow day box to
+      pack ahead, a simple plan hour by hour, five snow experiments on a tray, tips for working from home and for a
+      power cut, and free printable puzzles and coloring pages for the quiet hour.
+    date: 2026-12-19
+    topics: [Activity ideas, Kids & coloring, Seasonal ideas]
+    photos:
+      - slot: hero
+        query: snowman garden snow
+        wide_focus: [0.5, 0.5]
+        alt: A simple snowman with stick arms and pebble buttons, standing in deep snow at the edge of a pine wood
+      - slot: day
+        after: The snow day plan, hour by hour
+        query: snow covered houses street winter
+        alt: A quiet residential street after a heavy snowfall, footprints along the buried sidewalk and porch lights glowing in old houses
+    related: [winter-snowy-days, life-on-the-farm, cute-bug-days, cozy-winter-hygge]
+    printables: [free-printable-winter-word-search, free-printable-farm-word-search-for-kids, free-printable-ladybug-coloring-page, free-printable-easy-sudoku-puzzles]
+    social:
+      tags: "#snowday #snowdayactivities #kidsactivities #wordsearch #printables"
+      pins:
+        - {photo: hero, design: top, kicker: School is closed, headline: "Snow Day at Home: A Ready-to-Print Activity Plan"}
+        - {photo: day, design: list, kicker: From breakfast to bedtime, headline: "A Calm Snow Day Plan, Hour by Hour", from: "The snow day plan, hour by hour"}
+        - design: pages
+          kicker: Free pages for your snow day box
+          headline: "Free Word Search and Coloring Pages for Snow Days"
+          pages: [{page: winter-snowy-days, label: Word search}, {page: life-on-the-farm, label: For kids}, {page: cute-bug-days, label: Coloring}]
+      instagram:
+        headline: School closed for snow?
+        list_title: Your snow day plan
+        from: "The snow day plan, hour by hour"
+        caption: |-
+          The message arrives at 6:30: no school today ❄️ Great news for the kids, a whole day to fill for you.
+          Our new article has a snow day box to pack now, a calm plan hour by hour, five snow experiments on a tray, and what to do if you have to work or the power goes out.
+          Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+          #snowday #snowdayactivities #kidsactivities #wordsearch #printables
+    body: |
+      <p>The message arrives before breakfast: school is closed for snow. The children cheer, and you start doing the
+      sums. A whole day at home, maybe two, with no plan, no warning and perhaps a full day of work on your own list.
+      By ten o'clock the snow is trampled, the boots are dripping by the door and someone is already asking what to do
+      next. A snow day doesn't need a busy schedule. It needs a few things ready in advance and a simple shape for the
+      day, so the fun outside is followed by something calm inside.</p>
+
+      <h2>Why snow days are so hard to plan</h2>
+      <ul>
+        <li><strong>There is no warning.</strong> You find out at 6:30 in the morning, with no time to shop or
+        prepare.</li>
+        <li><strong>The grown-ups still have jobs.</strong> Work, appointments and the house don't stop because
+        school did.</li>
+        <li><strong>The excitement runs out fast.</strong> The first hour in the snow is magic. The second hour,
+        with cold fingers and wet socks, is often tears.</li>
+        <li><strong>Screens fill the gap.</strong> Without a plan, the afternoon slides into tablets and TV, and
+        the day feels long for everyone.</li>
+      </ul>
+
+      <h2>Pack a snow day box now</h2>
+      <p>Ten minutes on a quiet evening in December saves the whole morning later. Put these in a shoebox, write
+      "Snow day" on the lid and keep it on a high shelf, to be opened only when school closes.</p>
+      <ul>
+        <li><strong>A folder of printed pages:</strong> word searches, coloring pages and an easy sudoku or two, for
+        every age in the house.</li>
+        <li><strong>Pencils, crayons and a sharpener,</strong> so nobody has to hunt for them.</li>
+        <li><strong>A deck of cards and two dice,</strong> for games that need no instructions.</li>
+        <li><strong>Craft basics:</strong> tape, string, scissors and a few sheets of colored paper.</li>
+        <li><strong>A flashlight with fresh batteries,</strong> in case the power goes out.</li>
+        <li><strong>One small surprise,</strong> such as a new paperback or a sticker sheet, saved for the
+        day.</li>
+      </ul>
+
+      <h2>The snow day plan, hour by hour</h2>
+      <ol>
+        <li><strong>Slow breakfast and layers:</strong> a warm breakfast, then thermals, two pairs of socks and
+        mittens, laid out before anyone heads for the door.</li>
+        <li><strong>Outside while the snow is fresh:</strong> 30 to 45 minutes of snowmen, sledding or a snowball
+        target on a tree. Come in before the cold wins.</li>
+        <li><strong>Warm up and dry out:</strong> wet clothes on a rack or over chairs, dry socks and a warm
+        lunch.</li>
+        <li><strong>The quiet hour:</strong> open the snow day box. Puzzles, coloring and books, each person in a
+        cozy spot.</li>
+        <li><strong>The snow lab:</strong> bring a tray of snow inside and try the experiments below.</li>
+        <li><strong>A calm evening:</strong> a last short play outside before dark, then cards, a board game or
+        one film together.</li>
+      </ol>
+
+      <h2>Snow science on a tray: 5 quick experiments</h2>
+      <ul>
+        <li><strong>The melt race.</strong> Put a spoonful of snow on a plate, one in foil, one in a mitten and one
+        by a window. Guess which melts first, then check every ten minutes.</li>
+        <li><strong>How much water is in snow?</strong> Fill a glass jar with snow, mark the top, let it melt and
+        mark the water line. Most fresh snow shrinks to a small puddle at the bottom.</li>
+        <li><strong>Look closer.</strong> Catch falling snow on a piece of dark fabric that was cooled outside, and
+        look at the crystals with a magnifying glass before they melt.</li>
+        <li><strong>Snow painting.</strong> Fill a spray bottle with water and a few drops of food coloring, and
+        paint pictures on the snow in the yard.</li>
+        <li><strong>Mini snow sculptures.</strong> Pack snow into cups, yogurt pots or sand molds on the tray and
+        build a tiny town before it melts.</li>
+      </ul>
+
+      <h2>Make it work for every age</h2>
+      <ul>
+        <li><strong>Little ones:</strong> short spells outside, lots of warm-up breaks, and a simple coloring page
+        when they come in.</li>
+        <li><strong>Ages 6 to 10:</strong> a word search of their own, the snow lab and a job such as hanging up the
+        wet mittens.</li>
+        <li><strong>Teens:</strong> let them clear the path or help a neighbor shovel, then take over the snow lab
+        for the younger ones. A large print word search or a sudoku is grown-up enough for them.</li>
+        <li><strong>Grown-ups:</strong> claim part of the quiet hour for yourself. A puzzle by the window while the
+        snow falls is one of the nicest parts of the day.</li>
+      </ul>
+
+      <h2>Working from home on a snow day</h2>
+      <ul>
+        <li><strong>Put the quiet hour where you need it most,</strong> at the time of your important call or
+        deadline.</li>
+        <li><strong>Split the day</strong> with another adult if you can: one takes the morning outside, the other
+        the afternoon.</li>
+        <li><strong>Start them off, then step away.</strong> Children who are given a page and a pencil and the first
+        five minutes of your attention keep going much longer.</li>
+        <li><strong>Lower the bar.</strong> A messy kitchen and a long lunch are fine today.</li>
+      </ul>
+
+      <h2>If the power goes out</h2>
+      <p>Heavy snow sometimes brings down lines, and with them the Wi-Fi and the TV. This is where the paper pages in
+      the box really earn their place: a word search or a coloring page works by flashlight or by a window. Gather
+      everyone in one room, add layers and blankets, keep phones charged for emergencies only, and never bring a
+      grill, camp stove or generator indoors.</p>
+
+      <h2>Free pages for your snow day box</h2>
+      <p>Print a few pages now and slip them into the folder. Our free winter word search, farm word search for kids,
+      ladybug coloring page and easy sudoku puzzles cover every age at the table. For a longer cold spell, Snowy Days
+      Winter Word Search has 55 large print puzzles about skiing, snowmen and starry winter nights, and Cute Bug Days
+      is a bold and easy coloring book for little hands.</p>
+
+  - slug: christmas-afternoon-activities
+    title: "After the Presents: Quiet Christmas Afternoon Activities for the Whole Family"
+    description: >-
+      By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas afternoon
+      goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy squabbles
+      and free printable Christmas puzzles and coloring pages.
+    date: 2026-12-17
+    topics: [Seasonal ideas, Activity ideas, Kids & coloring]
+    photos:
+      - slot: hero
+        query: cat christmas tree
+        wide_focus: [0.5, 0.5]
+        alt: A sleepy ginger cat wrapped in a gray blanket, with the golden lights of a Christmas tree glowing behind
+      - slot: afternoon
+        after: A gentle afternoon, 2 pm to 6 pm
+        query: wooden toys christmas
+        alt: Two white wooden rocking horses painted with red hearts and stripes, beside a Christmas tree
+    related: [cozy-christmas, jumbo-christmas, cozy-christmas-coloring, cute-bug-days]
+    printables: [free-printable-christmas-word-search, free-printable-jumbo-christmas-word-search, free-printable-cardinal-christmas-coloring-page]
+    social:
+      tags: "#christmasday #familychristmas #christmasactivities #wordsearch #printables"
+      pins:
+        - {photo: hero, design: top, kicker: After the presents, headline: "Quiet Christmas Afternoon Activities for the Whole Family"}
+        - {photo: afternoon, design: list, kicker: When the house gets restless, headline: "A Gentle Christmas Afternoon, 2 pm to 6 pm", from: "A gentle afternoon, 2 pm to 6 pm"}
+        - design: pages
+          kicker: Free pages for Christmas Day
+          headline: "Free Christmas Word Search and Coloring Pages"
+          pages: [{page: cozy-christmas, label: Word search}, {page: jumbo-christmas, label: Jumbo print}, {page: cozy-christmas-coloring, label: Coloring}]
+      instagram:
+        headline: Restless after the presents?
+        list_title: A gentle Christmas afternoon
+        from: "A gentle afternoon, 2 pm to 6 pm"
+        caption: |-
+          3 pm on Christmas Day: the paper is everywhere, everyone is full, and the new toys have started the first squabble 🎄
+          Our new article shows what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy fights and a gentle plan from 2 pm to 6 pm.
+          Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+          #christmasday #familychristmas #christmasactivities #wordsearch #printables
+    body: |
+      <p>The morning is a whirl of paper, ribbon and squeals. Then lunch, the big meal, and by three o'clock it all
+      goes quiet in the wrong way. The children are overexcited and tired at once, the new toys are causing the first
+      arguments, the adults are full and sleepy, and the person who cooked would love to sit down for an hour. Nobody
+      wants a busy program on Christmas afternoon. What helps is a few calm things to do, ready before the day, so the
+      afternoon feels like part of the celebration instead of the slump after it.</p>
+
+      <h2>Why Christmas afternoon goes flat</h2>
+      <ul>
+        <li><strong>The big moment is over.</strong> Weeks of waiting end in one exciting hour, and the drop after
+        it is real for children and adults alike.</li>
+        <li><strong>Too much, all at once.</strong> New toys, sweets, noise and visitors leave younger children
+        overloaded, which often shows up as tears or fights.</li>
+        <li><strong>Everyone is full and tired.</strong> An early start and a big lunch make the grown-ups slow down
+        just as the kids speed up.</li>
+        <li><strong>Nothing is planned.</strong> The day was built around the presents and the meal, and the hours
+        after them are empty.</li>
+      </ul>
+
+      <h2>Set it up on Christmas Eve</h2>
+      <p>Five minutes the evening before makes the afternoon much easier. Fill a basket and leave it near the tree.</p>
+      <ul>
+        <li><strong>A stack of printed pages:</strong> Christmas word searches for readers, a jumbo print page for
+        grandparents and coloring pages for the youngest.</li>
+        <li><strong>Pencils, crayons and a sharpener</strong> in a tin, so they are never in another room.</li>
+        <li><strong>Batteries, tape and a small screwdriver,</strong> because half the new toys need them.</li>
+        <li><strong>A bag for paper and one for ribbons and bows,</strong> ready for the clear-up.</li>
+        <li><strong>A roll of plain paper</strong> (lining paper or the back of wrapping paper) for the best-moment
+        roll below.</li>
+      </ul>
+
+      <h2>8 quiet activities for after the presents</h2>
+      <ol>
+        <li><strong>The paper chase.</strong> Turn the clear-up into a game: two minutes on a timer, one team saves
+        bows and ribbons for next year, the other fills the paper bag. The room is clear before anyone notices.</li>
+        <li><strong>A box workshop.</strong> The empty boxes are often the best present. With tape and markers they
+        become a castle, a rocket, a doll house or a garage for the new cars.</li>
+        <li><strong>The first chapter.</strong> If someone got a new book, a grown-up reads the first chapter aloud on
+        the sofa while everyone rests.</li>
+        <li><strong>Word search partners.</strong> Pair an older and a younger player on one Christmas word search:
+        the reader calls out the word, the younger one hunts for it. Grandparents and grandchildren make great
+        teams.</li>
+        <li><strong>One new game, played properly.</strong> Instead of opening every game at once, pick one, read the
+        rules slowly and play a full round with a grown-up as referee.</li>
+        <li><strong>A coloring hour with soft music.</strong> Christmas music low in the background, coloring pages
+        on the table, and nobody needs to talk.</li>
+        <li><strong>The best-moment roll.</strong> Unroll plain paper along the table. Everyone draws or writes their
+        favorite moment of the day and signs it with the date. Keep it with the decorations and unroll it next
+        year.</li>
+        <li><strong>Count the lights at dusk.</strong> In the northern hemisphere it gets dark early on Christmas Day.
+        Stand at the window or on the doorstep and count the lit trees and windows on your street.</li>
+      </ol>
+
+      <h2>How to calm new-toy squabbles</h2>
+      <ul>
+        <li><strong>A tray or corner for each child,</strong> so new things with small pieces don't mix and go
+        missing.</li>
+        <li><strong>A kitchen timer for turns</strong> on the toy everyone wants. The timer decides, not the
+        loudest voice.</li>
+        <li><strong>One toy assembled at a time,</strong> by one grown-up, so nobody waits for an hour with a box
+        they can't open.</li>
+        <li><strong>A "resting shelf"</strong> for any toy that causes a fight. It comes back after a calm
+        activity.</li>
+        <li><strong>A quiet corner</strong> with cushions and a coloring page for a child who has simply had too
+        much.</li>
+      </ul>
+
+      <h2>A gentle afternoon, 2 pm to 6 pm</h2>
+      <ol>
+        <li><strong>The paper chase</strong> at 2 pm, so the room is calm again.</li>
+        <li><strong>The quiet hour</strong> at 2:30, with the first chapter, puzzles and coloring.</li>
+        <li><strong>One new game</strong> at 3:30, played properly.</li>
+        <li><strong>Lights at dusk</strong> around 4:15, then a light snack.</li>
+        <li><strong>The best-moment roll</strong> at 5 pm, on the table.</li>
+        <li><strong>Leftovers and pajamas</strong> at 6 pm, for an early, easy evening.</li>
+      </ol>
+
+      <h2>Keep the cook and the grandparents in it</h2>
+      <p>Whoever cooked the meal has earned the afternoon off: the clear-up belongs to everyone else, and the cook
+      gets the best chair and the first pick of the puzzles. Grandparents often sit on the edge of a busy room, unable
+      to hear over the noise. Bring the calm activities to them: a jumbo print word search to share with a
+      grandchild, a coloring page at the table or a first chapter read aloud in the chair next to theirs.</p>
+
+      <h2>Free pages for Christmas afternoon</h2>
+      <p>Print a few pages on Christmas Eve and put them in the basket. Our free Christmas word search, jumbo print
+      Christmas word search and cardinals at the bird feeder coloring page cover readers, grandparents and young
+      colorists. If they are a hit, Cozy Christmas Word Search has 55 puzzles to share all season, Jumbo Christmas
+      Word Search for Seniors has extra large print for older eyes, and Cozy Christmas Coloring Book has 50 bold and
+      easy scenes for a quiet hour.</p>
+
   - slug: holiday-stress-puzzle-break
     title: "December Feels Rushed? How a 10-Minute Puzzle Break Helps You Slow Down"
     description: >-

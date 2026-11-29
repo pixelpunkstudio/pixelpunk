@@ -6702,3 +6702,195 @@ items:
   - media/social/tiktok/bughunt-magnifying-glass-3.jpg
   start: '2026-12-28'
   until: '2026-12-30'
+- key: pin-snow-day-activity-pack
+  platform: pinterest
+  kind: article
+  book: snow-day-activity-pack
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/snow-day-activity-pack.html
+  title: 'Snow Day at Home: A Ready-to-Print Activity Plan'
+  alt: A simple snowman with stick arms and pebble buttons, standing in deep snow at the edge of a pine wood
+  description: 'School just closed for snow and you have a whole day to fill, maybe with work to do as well? A snow
+    day box to pack ahead, a simple plan hour by hour, five snow experiments on a tray, tips for working from home
+    and for a power cut, and free printable puzzles and coloring pages for the quiet hour. #snowday #snowdayactivities
+    #kidsactivities #wordsearch #printables'
+  design: top
+  photo: hero
+  kicker: School is closed
+  items: []
+  start: '2026-12-19'
+  priority: 3
+- key: pin-snow-day-activity-pack-2
+  platform: pinterest
+  kind: article
+  book: snow-day-activity-pack
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/snow-day-activity-pack.html
+  title: A Calm Snow Day Plan, Hour by Hour
+  alt: A quiet residential street after a heavy snowfall, footprints along the buried sidewalk and porch lights
+    glowing in old houses
+  description: 'School just closed for snow and you have a whole day to fill, maybe with work to do as well? A snow
+    day box to pack ahead, a simple plan hour by hour, five snow experiments on a tray, tips for working from home
+    and for a power cut, and free printable puzzles and coloring pages for the quiet hour. #snowday #snowdayactivities
+    #kidsactivities #wordsearch #printables'
+  design: list
+  photo: day
+  kicker: From breakfast to bedtime
+  items:
+  - Slow breakfast and layers
+  - Outside while the snow is fresh
+  - Warm up and dry out
+  - The quiet hour
+  - The snow lab
+  - A calm evening
+  start: '2026-12-26'
+  priority: 3
+- key: pin-snow-day-activity-pack-3
+  platform: pinterest
+  kind: article
+  book: snow-day-activity-pack
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/snow-day-activity-pack.html
+  title: Free Word Search and Coloring Pages for Snow Days
+  alt: A simple snowman with stick arms and pebble buttons, standing in deep snow at the edge of a pine wood
+  description: 'School just closed for snow and you have a whole day to fill, maybe with work to do as well? A snow
+    day box to pack ahead, a simple plan hour by hour, five snow experiments on a tray, tips for working from home
+    and for a power cut, and free printable puzzles and coloring pages for the quiet hour. #snowday #snowdayactivities
+    #kidsactivities #wordsearch #printables'
+  design: pages
+  photo: hero
+  kicker: Free pages for your snow day box
+  items: []
+  pages:
+  - page: winter-snowy-days
+    label: Word search
+  - page: life-on-the-farm
+    label: For kids
+  - page: cute-bug-days
+    label: Coloring
+  start: '2027-01-02'
+  priority: 3
+- key: ig-snow-day-activity-pack
+  platform: instagram
+  kind: article carousel
+  book: snow-day-activity-pack
+  link: https://pixelpunkstudio.shop/snow-day-activity-pack.html
+  title: 'Snow Day at Home: A Ready-to-Print Activity Plan for Kids and Grown-Ups'
+  headline: School closed for snow?
+  kicker: New on the blog
+  items:
+  - Slow breakfast and layers
+  - Outside while the snow is fresh
+  - Warm up and dry out
+  - The quiet hour
+  - The snow lab
+  - A calm evening
+  list_title: Your snow day plan
+  caption: 'The message arrives at 6:30: no school today ❄️ Great news for the kids, a whole day to fill for you.
+
+    Our new article has a snow day box to pack now, a calm plan hour by hour, five snow experiments on a tray, and
+    what to do if you have to work or the power goes out.
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #snowday #snowdayactivities #kidsactivities #wordsearch #printables'
+  start: '2026-12-19'
+  priority: 3
+- key: pin-christmas-afternoon-activities
+  platform: pinterest
+  kind: article
+  book: christmas-afternoon-activities
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/christmas-afternoon-activities.html
+  title: Quiet Christmas Afternoon Activities for the Whole Family
+  alt: A sleepy ginger cat wrapped in a gray blanket, with the golden lights of a Christmas tree glowing behind
+  description: 'By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas
+    afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy
+    squabbles and free printable Christmas puzzles and coloring pages. #christmasday #familychristmas #christmasactivities
+    #wordsearch #printables'
+  design: top
+  photo: hero
+  kicker: After the presents
+  items: []
+  start: '2026-12-17'
+  priority: 2
+  until: '2026-12-25'
+- key: pin-christmas-afternoon-activities-2
+  platform: pinterest
+  kind: article
+  book: christmas-afternoon-activities
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/christmas-afternoon-activities.html
+  title: A Gentle Christmas Afternoon, 2 pm to 6 pm
+  alt: Two white wooden rocking horses painted with red hearts and stripes, beside a Christmas tree
+  description: 'By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas
+    afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy
+    squabbles and free printable Christmas puzzles and coloring pages. #christmasday #familychristmas #christmasactivities
+    #wordsearch #printables'
+  design: list
+  photo: afternoon
+  kicker: When the house gets restless
+  items:
+  - The paper chase
+  - The quiet hour
+  - One new game
+  - Lights at dusk
+  - The best-moment roll
+  - Leftovers and pajamas
+  start: '2026-12-20'
+  priority: 2
+  until: '2026-12-25'
+- key: pin-christmas-afternoon-activities-3
+  platform: pinterest
+  kind: article
+  book: christmas-afternoon-activities
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/christmas-afternoon-activities.html
+  title: Free Christmas Word Search and Coloring Pages
+  alt: A sleepy ginger cat wrapped in a gray blanket, with the golden lights of a Christmas tree glowing behind
+  description: 'By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas
+    afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy
+    squabbles and free printable Christmas puzzles and coloring pages. #christmasday #familychristmas #christmasactivities
+    #wordsearch #printables'
+  design: pages
+  photo: hero
+  kicker: Free pages for Christmas Day
+  items: []
+  pages:
+  - page: cozy-christmas
+    label: Word search
+  - page: jumbo-christmas
+    label: Jumbo print
+  - page: cozy-christmas-coloring
+    label: Coloring
+  start: '2026-12-23'
+  priority: 2
+  until: '2026-12-25'
+- key: ig-christmas-afternoon-activities
+  platform: instagram
+  kind: article carousel
+  book: christmas-afternoon-activities
+  link: https://pixelpunkstudio.shop/christmas-afternoon-activities.html
+  title: 'After the Presents: Quiet Christmas Afternoon Activities for the Whole Family'
+  headline: Restless after the presents?
+  kicker: New on the blog
+  items:
+  - The paper chase
+  - The quiet hour
+  - One new game
+  - Lights at dusk
+  - The best-moment roll
+  - Leftovers and pajamas
+  list_title: A gentle Christmas afternoon
+  caption: '3 pm on Christmas Day: the paper is everywhere, everyone is full, and the new toys have started the
+    first squabble 🎄
+
+    Our new article shows what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy
+    fights and a gentle plan from 2 pm to 6 pm.
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #christmasday #familychristmas #christmasactivities #wordsearch #printables'
+  start: '2026-12-17'
+  priority: 2
+  until: '2026-12-25'
