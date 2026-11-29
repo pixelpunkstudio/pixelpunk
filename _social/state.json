@@ -3042,5 +3042,11 @@
     "when": "2027-01-02T11:10:00-05:00",
     "first_planned": "2027-01-02T11:10:00-05:00",
     "approved": "2026-11-29T16:51:20"
+  },
+  "tt-retirement-first-january": {
+    "status": "scheduled",
+    "when": "2027-01-01T11:41:00-05:00",
+    "first_planned": "2027-01-01T11:41:00-05:00",
+    "approved": "2026-11-29T17:03:49"
   }
 }

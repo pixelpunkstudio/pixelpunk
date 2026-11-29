@@ -6974,3 +6974,23 @@ items:
   - media/social/tiktok/art-museum-resolution-3.jpg
   start: '2027-01-02'
   until: '2027-01-04'
+- key: tt-retirement-first-january
+  platform: tiktok
+  kind: tiktok carousel
+  book: retirement
+  title: January 1st. First year Dad doesn't go back to work
+  caption: 'Resolution: learn photography. He started with the photography puzzle 📷
+
+    Retirement Word Search: 55 large print puzzles, on Amazon.
+
+
+    #retirement #wordsearch #newyear #giftsfordad #largeprint'
+  link: https://pixelpunkstudio.shop/free-printable-retirement-word-search.html
+  priority: 4
+  needs_amazon: true
+  images:
+  - media/social/tiktok/retirement-first-january-1.jpg
+  - media/social/tiktok/retirement-first-january-2.jpg
+  - media/social/tiktok/retirement-first-january-3.jpg
+  start: '2027-01-01'
+  until: '2027-01-03'
