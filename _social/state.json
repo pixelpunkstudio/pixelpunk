@@ -1709,10 +1709,12 @@
     "published_at": "2026-11-27T11:15-05:00"
   },
   "tt-farm-grandpa-checks-the-facts": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-29T11:34:00-05:00",
     "first_planned": "2026-11-29T11:34:00-05:00",
-    "approved": "2026-11-09T13:58:01"
+    "approved": "2026-11-09T13:58:01",
+    "url": "tiktok inbox draft p_inbox_url~v2.7713635522521958422 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-11-29T11:45-05:00"
   },
   "tt-cozy-christmas-lights-weekend": {
     "status": "published",
