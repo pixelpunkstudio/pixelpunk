@@ -1630,10 +1630,16 @@
     "note": "missed and its season is over"
   },
   "pin-christmas-coloring-color-choices": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-30T11:35:00-05:00",
     "first_planned": "2026-11-30T11:35:00-05:00",
-    "approved": "article rule 2026-11-09T05:31:08-05:00"
+    "approved": "article rule 2026-11-09T05:31:08-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027013766/",
+    "published_at": "2026-11-30T11:45-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books",
+      "Christmas Activities & Gift Ideas"
+    ]
   },
   "pin-christmas-coloring-color-choices-2": {
     "status": "scheduled",
