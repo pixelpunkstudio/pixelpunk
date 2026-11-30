@@ -7011,6 +7011,7 @@ items:
   kicker: New Year's Eve with kids
   items: []
   start: '2026-12-21'
+  until: '2027-01-01'
   priority: 3
 - key: pin-new-years-eve-with-kids-2
   platform: pinterest
@@ -7034,7 +7035,8 @@ items:
   - 9 pm, pajama snack
   - 10 pm, family quiz
   - 11 pm, quiet time
-  start: '2026-12-28'
+  start: '2026-12-26'
+  until: '2027-01-01'
   priority: 3
 - key: pin-new-years-eve-with-kids-3
   platform: pinterest
@@ -7059,7 +7061,8 @@ items:
     label: For kids
   - page: cute-farm-days
     label: Coloring
-  start: '2027-01-04'
+  start: '2026-12-30'
+  until: '2027-01-01'
   priority: 3
 - key: ig-new-years-eve-with-kids
   platform: instagram
@@ -7087,4 +7090,5 @@ items:
 
     #newyearseve #familynewyear #kidsactivities #familyactivities #printables'
   start: '2026-12-21'
+  until: '2027-01-01'
   priority: 3
