@@ -338,6 +338,30 @@ sections:
             A smiling ladybug on a big leaf in a flower garden, with bold, easy lines for little hands, a "Did you know?" fun fact and a story page to write their own bug adventure.
         more: There are 49 more cute bugs and insects to color, each with a fun fact, in Cute Bug Days Coloring Book.
 
+  - title: One-Pen Mystery Pictures
+    intro: Monochrome color by number for adults. Follow the numbers with one black pen, mark by mark, and watch a hidden picture appear.
+    books:
+      - slug: mystery-pictures-1
+        title: 100 Monochrome Color by Number
+        subtitle: Mystery pictures for adults to reveal with one pen, on large single-sided 44 x 60 grids
+        tags: [One pen, 8.5 x 11, Adults & seniors]
+        amazon: B0HT4QL84Z
+        published: 2026-11-30
+        page_name: monochrome-color-by-number-mystery-pictures.html
+        inside_pdf: "books/mystery-pictures-1/output"   # Look inside: the real interior (the sample PDF is made up)
+        inside: [4, 32, 33]                             # the six marks, a planning page, a numbered grid
+        also: [cozy-christmas-coloring, nostalgic-christmas-coloring, art-lovers-word-search, nostalgia-trivia]   # 'You might also like': calm adult books
+        sample:
+          pdf: "books/mystery-pictures-1/output/free-sample-toucan.pdf"   # kdp/cbn_book.py build_free_sample()
+          pages: [1, 2, 3]                # planning page, numbered grid, its solution alone
+          label: Free mystery picture
+          page: free-printable-monochrome-color-by-number
+          seo_title: "Free Printable Monochrome Color by Number for Adults (Mystery Picture, One Pen)"
+          pin_title: "Monochrome Color by Number"
+          about: >-
+            A gentle-start mystery picture from 100 Monochrome Color by Number: a 44 x 60 grid with a dot on every cell corner, its planning page with the six marks and how many cells take each one, and the solution at the end. Follow the numbers with one black pen and see who appears.
+        more: There are 99 more mystery pictures to reveal, animals, landmarks, flowers, fruit and portraits, in 100 Monochrome Color by Number.
+
   - title: More Puzzle Books
     books:
       - slug: nostalgia-trivia
