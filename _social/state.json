@@ -1974,10 +1974,17 @@
     "approved": "2026-11-09T18:08:19.468Z"
   },
   "pin-art-mom-every-museum-open": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-30T08:14:00-05:00",
     "first_planned": "2026-11-30T08:14:00-05:00",
-    "approved": "2026-11-09T18:08:19.468Z"
+    "approved": "2026-11-09T18:08:19.468Z",
+    "url": "https://www.pinterest.com/pin/1127166613027000799/",
+    "published_at": "2026-11-30T08:16-05:00",
+    "boards": [
+      "Word Search Puzzle Books",
+      "Art Lover Activities & Gift Ideas",
+      "Large Print Activities for Seniors"
+    ]
   },
   "ig-art-mom-every-museum": {
     "status": "scheduled",
