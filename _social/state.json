@@ -1800,10 +1800,12 @@
     ]
   },
   "ig-cozy-christmas-evening-for-me": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-30T12:09:00-05:00",
     "first_planned": "2026-11-30T12:09:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/DgX63E5kdeW/",
+    "published_at": "2026-11-30T12:15-05:00"
   },
   "pin-coloring-mom-needs-nothing-scene": {
     "status": "published",
