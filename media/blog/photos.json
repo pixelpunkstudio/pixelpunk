@@ -787,6 +787,31 @@
    "width": 1000
   }
  },
+ "new-years-eve-with-kids": {
+  "countdown": {
+   "file": "media/blog/new-years-eve-with-kids-countdown.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/streamer-decoration-multicoloured-237723/",
+   "pixabay_id": 237723,
+   "puzzle": false,
+   "query": "paper party hats confetti",
+   "user": "Hans",
+   "user_page": "https://pixabay.com/users/Hans-2/",
+   "width": 1000
+  },
+  "hero": {
+   "file": "media/blog/new-years-eve-with-kids-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/sparkler-spark-fireworks-light-4724867/",
+   "pixabay_id": 4724867,
+   "puzzle": false,
+   "query": "sparklers night celebration",
+   "user": "KAVOWO",
+   "user_page": "https://pixabay.com/users/KAVOWO-6764465/",
+   "wide": "media/blog/new-years-eve-with-kids-hero-wide.jpg",
+   "width": 1000
+  }
+ },
  "printable-puzzle-gift": {
   "hero": {
    "file": "media/blog/printable-puzzle-gift-hero.jpg",

@@ -6994,3 +6994,97 @@ items:
   - media/social/tiktok/retirement-first-january-3.jpg
   start: '2027-01-01'
   until: '2027-01-03'
+- key: pin-new-years-eve-with-kids
+  platform: pinterest
+  kind: article
+  book: new-years-eve-with-kids
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/new-years-eve-with-kids.html
+  title: Calm Countdown Activities to Make It to Midnight (or Not)
+  alt: A single sparkler throwing golden sparks against a dark blue night
+  description: 'Little ones crash by nine, teens are bored by ten and everyone is grumpy at midnight? How to pick
+    the right midnight for your family, a calm countdown plan hour by hour, ideas for every age from toddlers to
+    teens, and free printable puzzles for the quiet hours. #newyearseve #familynewyear #kidsactivities #familyactivities
+    #printables'
+  design: top
+  photo: hero
+  kicker: New Year's Eve with kids
+  items: []
+  start: '2026-12-21'
+  priority: 3
+- key: pin-new-years-eve-with-kids-2
+  platform: pinterest
+  kind: article
+  book: new-years-eve-with-kids
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/new-years-eve-with-kids.html
+  title: A Calm New Year's Eve Countdown, Hour by Hour
+  alt: Curls of colorful paper party streamers scattered across a wooden table
+  description: 'Little ones crash by nine, teens are bored by ten and everyone is grumpy at midnight? How to pick
+    the right midnight for your family, a calm countdown plan hour by hour, ideas for every age from toddlers to
+    teens, and free printable puzzles for the quiet hours. #newyearseve #familynewyear #kidsactivities #familyactivities
+    #printables'
+  design: list
+  photo: countdown
+  kicker: From dinner to midnight
+  items:
+  - 6 pm, party hats
+  - 7 pm, puzzle race
+  - 8 pm, year in review
+  - 9 pm, pajama snack
+  - 10 pm, family quiz
+  - 11 pm, quiet time
+  start: '2026-12-28'
+  priority: 3
+- key: pin-new-years-eve-with-kids-3
+  platform: pinterest
+  kind: article
+  book: new-years-eve-with-kids
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/new-years-eve-with-kids.html
+  title: Free Puzzles and Coloring Pages for New Year's Eve
+  alt: A single sparkler throwing golden sparks against a dark blue night
+  description: 'Little ones crash by nine, teens are bored by ten and everyone is grumpy at midnight? How to pick
+    the right midnight for your family, a calm countdown plan hour by hour, ideas for every age from toddlers to
+    teens, and free printable puzzles for the quiet hours. #newyearseve #familynewyear #kidsactivities #familyactivities
+    #printables'
+  design: pages
+  photo: hero
+  kicker: Free pages for the quiet hours
+  items: []
+  pages:
+  - page: winter-snowy-days
+    label: Word search
+  - page: life-on-the-farm
+    label: For kids
+  - page: cute-farm-days
+    label: Coloring
+  start: '2027-01-04'
+  priority: 3
+- key: ig-new-years-eve-with-kids
+  platform: instagram
+  kind: article carousel
+  book: new-years-eve-with-kids
+  link: https://pixelpunkstudio.shop/new-years-eve-with-kids.html
+  title: 'New Year''s Eve With Kids: Calm Countdown Activities to Make It to Midnight (or Not)'
+  headline: Will they make it to midnight?
+  kicker: New on the blog
+  items:
+  - 6 pm, party hats
+  - 7 pm, puzzle race
+  - 8 pm, year in review
+  - 9 pm, pajama snack
+  - 10 pm, family quiz
+  - 11 pm, quiet time
+  list_title: Your calm countdown
+  caption: 'The little one is asleep on the sofa by nine, the teenager is bored by ten, and midnight is still two
+    hours away 🎉
+
+    Our new article shows how to pick the right midnight for your family, with a calm countdown hour by hour and
+    ideas for toddlers to teens.
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #newyearseve #familynewyear #kidsactivities #familyactivities #printables'
+  start: '2026-12-21'
+  priority: 3
