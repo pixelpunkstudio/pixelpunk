@@ -2330,10 +2330,17 @@
     "approved": "2026-11-09T18:08:19.468Z"
   },
   "pin-jumbo-cant-make-it-home-open": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-01T14:15:00-05:00",
     "first_planned": "2026-12-01T14:15:00-05:00",
-    "approved": "2026-11-09T18:08:19.468Z"
+    "approved": "2026-11-09T18:08:19.468Z",
+    "url": "https://www.pinterest.com/pin/1127166613027098557/",
+    "published_at": "2026-12-01T14:15-05:00",
+    "boards": [
+      "Word Search Puzzle Books",
+      "Christmas Activities & Gift Ideas",
+      "Large Print Activities for Seniors"
+    ]
   },
   "ig-jumbo-cant-make-it-home": {
     "status": "published",
