@@ -2444,10 +2444,12 @@
     "approved": "2026-11-11T12:06:35"
   },
   "tt-art-dad-paints-at-70": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-01T11:15:00-05:00",
     "first_planned": "2026-12-01T11:15:00-05:00",
-    "approved": "2026-11-11T12:06:35"
+    "approved": "2026-11-11T12:06:35",
+    "url": "tiktok inbox draft p_inbox_url~v2.7714369951410702339 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-01T11:15-05:00"
   },
   "tt-cutefarm-waiting-for-christmas": {
     "status": "scheduled",
