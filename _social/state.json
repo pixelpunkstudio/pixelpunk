@@ -2336,10 +2336,12 @@
     "approved": "2026-11-09T18:08:19.468Z"
   },
   "ig-jumbo-cant-make-it-home": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-01T12:13:00-05:00",
     "first_planned": "2026-12-01T12:13:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/DgafpLKiSVq/",
+    "published_at": "2026-12-01T12:15-05:00"
   },
   "pin-coloring-teen-exam-week-scene": {
     "status": "scheduled",
