@@ -7092,3 +7092,43 @@ items:
   start: '2026-12-21'
   until: '2027-01-01'
   priority: 3
+- key: tt-farm-back-to-school-brain
+  platform: tiktok
+  kind: tiktok carousel
+  book: life-on-the-farm
+  title: Last Sunday of winter break. Time to find his 'school brain'
+  caption: 'Monday he told his teacher goats can talk. School brain: found 🐐
+
+    Life on the Farm Word Search for Kids, ages 6-10: 50 puzzles with fun facts, on Amazon.
+
+
+    #wordsearch #kidsactivities #backtoschool #screenfree #farmanimals'
+  link: https://pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  images:
+  - media/social/tiktok/farm-back-to-school-brain-1.jpg
+  - media/social/tiktok/farm-back-to-school-brain-2.jpg
+  - media/social/tiktok/farm-back-to-school-brain-3.jpg
+  start: '2027-01-03'
+  until: '2027-01-05'
+- key: tt-winter-dad-curling-fan
+  platform: tiktok
+  kind: tiktok carousel
+  book: winter-snowy-days
+  title: Dad discovered curling on TV this winter. He yells 'SWEEP!' at the screen
+  caption: 'He now says ''hammer'' and ''house'' like he invented them 🥌
+
+    Snowy Days Winter Word Search: 55 large print puzzles, on Amazon.
+
+
+    #wordsearch #curling #giftsfordad #winter #largeprint'
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  images:
+  - media/social/tiktok/winter-dad-curling-fan-1.jpg
+  - media/social/tiktok/winter-dad-curling-fan-2.jpg
+  - media/social/tiktok/winter-dad-curling-fan-3.jpg
+  start: '2027-01-04'
+  until: '2027-01-06'
