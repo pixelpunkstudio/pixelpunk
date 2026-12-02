@@ -2510,10 +2510,12 @@
     "approved": "article rule 2026-11-13T12:00:00-05:00"
   },
   "ig-christmas-around-the-world-quiz": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-02T12:31:00-05:00",
     "first_planned": "2026-12-02T12:31:00-05:00",
-    "approved": "article rule 2026-11-13 (user: swap out book posts)"
+    "approved": "article rule 2026-11-13 (user: swap out book posts)",
+    "url": "https://www.instagram.com/p/DgdGMIXDiSB/",
+    "published_at": "2026-12-02T12:31-05:00"
   },
   "pin-christmas-cracker-word-search": {
     "status": "published",
