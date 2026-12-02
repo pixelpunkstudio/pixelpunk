@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age | Pixel Punk Studio</title>
+<meta name="description" content="One group, ages 4 to 84, and no time to prepare? A calm 40-minute Nativity plan, an activity for every age, a way to turn a word search into a story game, and printing tips for church groups, with free large print printables.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/nativity-activities-sunday-school.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age | Pixel Punk Studio">
+<meta property="og:description" content="One group, ages 4 to 84, and no time to prepare? A calm 40-minute Nativity plan, an activity for every age, a way to turn a word search into a story game, and printing tips for church groups, with free large print printables.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/nativity-activities-sunday-school.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/nativity-activities-sunday-school-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age | Pixel Punk Studio">
+<meta name="twitter:description" content="One group, ages 4 to 84, and no time to prepare? A calm 40-minute Nativity plan, an activity for every age, a way to turn a word search into a story game, and printing tips for church groups, with free large print printables.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/nativity-activities-sunday-school-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=2dcf5e53">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age", "description": "One group, ages 4 to 84, and no time to prepare? A calm 40-minute Nativity plan, an activity for every age, a way to turn a word search into a story game, and printing tips for church groups, with free large print printables.", "image": "https://pixelpunkstudio.shop/media/blog/nativity-activities-sunday-school-hero.jpg", "url": "https://pixelpunkstudio.shop/nativity-activities-sunday-school.html", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "keywords": "Seasonal ideas, Activity ideas, Kids & coloring", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age", "item": "https://pixelpunkstudio.shop/nativity-activities-sunday-school.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-mixed-age-nativity-activities-are-hard">Why mixed-age Nativity activities are hard</a></li><li><a href="#a-40-minute-plan-that-needs-no-prep">A 40-minute plan that needs no prep</a></li><li><a href="#nativity-activities-for-every-age">Nativity activities for every age</a></li><li><a href="#turn-the-word-search-into-a-story-game">Turn the word search into a story game</a></li><li><a href="#printing-tips-for-church-groups">Printing tips for church groups</a></li><li><a href="#free-nativity-printables-and-books">Free Nativity printables and books</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="make-printable-puzzles-last.html">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></li><li><a href="christmas-cracker-word-search.html">Tired of Bad Cracker Jokes? Make Christmas Crackers With a Mini Word Search Inside</a></li><li><a href="christmas-coloring-color-choices.html">Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy</a></li><li><a href="christmas-around-the-world-quiz.html">Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a></li><li><a href="puzzle-advent-calendar.html">Make a Puzzle Advent Calendar: One Printable a Day Until Christmas</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#seasonal-ideas">Seasonal ideas</a></nav>
+<h1 class="page left">Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/nativity-activities-sunday-school-hero-wide.jpg" alt="A carved Nativity scene in a straw-lined stable, with Mary kneeling beside the child in the manger, an ox, a donkey and a small lantern glowing above" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/crib-christmas-christ-child-542516/" target="_blank" rel="noopener">garten-gg / Pixabay</a></figcaption></figure>
+<p class="small left">December 1, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-mixed-age-nativity-activities-are-hard">Why mixed-age Nativity activities are hard</a></li><li><a href="#a-40-minute-plan-that-needs-no-prep">A 40-minute plan that needs no prep</a></li><li><a href="#nativity-activities-for-every-age">Nativity activities for every age</a></li><li><a href="#turn-the-word-search-into-a-story-game">Turn the word search into a story game</a></li><li><a href="#printing-tips-for-church-groups">Printing tips for church groups</a></li><li><a href="#free-nativity-printables-and-books">Free Nativity printables and books</a></li></ol></nav>
+<p>Your Sunday school group this December might run from a four-year-old who can't read yet to a teenager who
+would rather be anywhere else, plus a few grandparents who came to help. You want one calm activity that tells
+the Christmas story, works for all of them and needs no more preparation than pressing Print. That is doable.
+The trick is to share one story, then give each age its own task inside it.</p>
+
+<h2 id="why-mixed-age-nativity-activities-are-hard">Why mixed-age Nativity activities are hard</h2>
+<p>Most printables are made for one age. A coloring sheet feels babyish to a twelve-year-old, a word search is
+a wall of letters to a preschooler, and a craft with glue, glitter and cotton wool takes the whole hour to set
+up and the whole afternoon to clean. Leaders often don't know who will come on the day, either. What works is a
+plan with a shared start and a shared finish, and a middle where everyone works on the same story at their own
+level.</p>
+
+<h2 id="a-40-minute-plan-that-needs-no-prep">A 40-minute plan that needs no prep</h2>
+<ol>
+  <li><strong>Welcome and settle (5 minutes).</strong> Put pencils on the tables and hand out one page per person
+  as they arrive.</li>
+  <li><strong>Read the story (5 minutes).</strong> Read Luke 2:1-20 aloud, or a children's Bible version for the
+  youngest. Ask everyone to listen for one word they like.</li>
+  <li><strong>Work at your own level (20 minutes).</strong> Each age gets its own task from the list below, all
+  from the same story.</li>
+  <li><strong>Share (7 minutes).</strong> Go around the room: each person says one word they found or one thing
+  they drew, and where it comes in the story.</li>
+  <li><strong>Close (3 minutes).</strong> End with a short prayer or a carol everyone knows, and let the pages go
+  home.</li>
+</ol>
+
+<h2 id="nativity-activities-for-every-age">Nativity activities for every age</h2>
+<ul>
+  <li><strong>Ages 3 to 5:</strong> a stable or farm animal coloring page. Ask which animals might have been in
+  the stable that night, and let them tell you the story of their picture.</li>
+  <li><strong>Ages 5 to 7:</strong> a kids' word search with big letters and short words as a warm-up, then a
+  hunt for the animals, the star and the manger in your church's crib scene.</li>
+  <li><strong>Ages 8 to 11:</strong> the full Nativity word search. Each time they find a word, they write next
+  to it who or what it is in the story.</li>
+  <li><strong>Teens:</strong> make a word search for the younger children from the story's names and places,
+  then hand it over and help them solve it.</li>
+  <li><strong>Adults and seniors:</strong> a large print Nativity word search or a quiet coloring page, and a
+  chance to share a memory of a Christmas pageant they were in.</li>
+  <li><strong>The whole group:</strong> a story chain. Read the words everyone found aloud in story order, from
+  Nazareth and the census to the shepherds and the star.</li>
+</ul>
+<p>Teens who like the idea of building a puzzle can follow <a href="make-your-own-word-search.html">our guide to
+making your own word search</a>: a pencil and squared paper are all they need.</p>
+<figure class="photo tall"><img src="media/blog/nativity-activities-sunday-school-ages.jpg" alt="A flock of sheep grazing in a frosty winter field beneath a large old oak tree" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/old-tree-sheep-winter-snow-6854081/" target="_blank" rel="noopener">PLAUL / Pixabay</a></figcaption></figure>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="turn-the-word-search-into-a-story-game">Turn the word search into a story game</h2>
+<p>Our free Nativity word search has 30 words from the story, from Bethlehem, Nazareth and the manger to the
+census, the innkeeper and Emmanuel. Instead of racing for the most words, use them to retell the story
+together:</p>
+<ol>
+  <li>Before you start, read the word list aloud and ask who knows where each word comes in the story.</li>
+  <li>Pair a confident reader with a younger child or someone with tired eyes: one spots, the other circles.</li>
+  <li>Every few minutes, pause and ask one pair to read a word they found and say what it means.</li>
+  <li>Treat harder words like census, Judea or prophecy as a chance for a two-sentence explanation, never a
+  test.</li>
+  <li>At the end, read the circled words in story order. Nobody wins: the whole room has told the story.</li>
+</ol>
+
+<h2 id="printing-tips-for-church-groups">Printing tips for church groups</h2>
+<ul>
+  <li><strong>Print a few extras.</strong> Visitors, siblings and grandparents turn up in December, and five
+  spare copies save a scramble.</li>
+  <li><strong>Use large print for everyone.</strong> Big letters help early readers, older eyes and anyone
+  sitting in a dim church hall.</li>
+  <li><strong>Print on one side only.</strong> Markers can bleed through, and a blank back leaves room for a
+  drawing or a note to take home.</li>
+  <li><strong>Reuse with sheet protectors.</strong> Slip the pages into clear sleeves and use dry-erase markers,
+  and one set lasts for several groups.</li>
+  <li><strong>Hand out pencils, not pens.</strong> Small hands make mistakes, and an eraser keeps the page
+  calm.</li>
+</ul>
+
+<h2 id="free-nativity-printables-and-books">Free Nativity printables and books</h2>
+<p>Start with our free Nativity word search, a large print page with 30 words from the story. For the youngest,
+the free farm word search for kids has 18 big, easy words, and the jumbo Christmas word search has extra large
+30-point letters for older eyes. Our free printables may be copied for a classroom or a non-profit group
+activity, so print as many as your group needs. For more pages through the season, Cozy Christmas Word Search
+has 55 large print puzzles, including The Nativity Story and Shepherds and Angels, and Cozy Christmas Coloring
+Book has a quiet stable under the star among its 50 bold and easy scenes.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="christmas-cracker-word-search.html"><small>← Older</small>Tired of Bad Cracker Jokes? Make Christmas Crackers With a Mini Word Search Inside</a><a class="newer" href="make-printable-puzzles-last.html"><small>Newer →</small>How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-mixed-age-nativity-activities-are-hard">Why mixed-age Nativity activities are hard</a></li><li><a href="#a-40-minute-plan-that-needs-no-prep">A 40-minute plan that needs no prep</a></li><li><a href="#nativity-activities-for-every-age">Nativity activities for every age</a></li><li><a href="#turn-the-word-search-into-a-story-game">Turn the word search into a story game</a></li><li><a href="#printing-tips-for-church-groups">Printing tips for church groups</a></li><li><a href="#free-nativity-printables-and-books">Free Nativity printables and books</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="make-printable-puzzles-last.html">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></li><li><a href="christmas-cracker-word-search.html">Tired of Bad Cracker Jokes? Make Christmas Crackers With a Mini Word Search Inside</a></li><li><a href="christmas-coloring-color-choices.html">Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy</a></li><li><a href="christmas-around-the-world-quiz.html">Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a></li><li><a href="puzzle-advent-calendar.html">Make a Puzzle Advent Calendar: One Printable a Day Until Christmas</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-nativity-word-search.html">
+  <img src="media/printables/cozy-christmas.jpg" alt="Free Printable Nativity Word Search for Adults (Large Print)" loading="lazy">
+  <span>Nativity Word Search</span>
+</a>
+<a class="printable" href="free-printable-farm-word-search-for-kids.html">
+  <img src="media/printables/life-on-the-farm.jpg" alt="Free Printable Farm Word Search for Kids (Highland Cow)" loading="lazy">
+  <span>Farm Word Search for Kids</span>
+</a>
+<a class="printable" href="free-printable-jumbo-christmas-word-search.html">
+  <img src="media/printables/jumbo-christmas.jpg" alt="Free Printable Jumbo Christmas Word Search for Seniors (Extra Large Print)" loading="lazy">
+  <span>Jumbo Christmas Word Search</span>
+</a>
+<a class="printable" href="free-printable-cardinal-christmas-coloring-page.html">
+  <img src="media/printables/cozy-christmas-coloring.jpg" alt="Free Printable Cardinal Christmas Coloring Page for Adults (Bold and Easy)" loading="lazy">
+  <span>Cardinals Christmas Coloring Page</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="jumbo-christmas-word-search-for-seniors.html"><img src="covers/jumbo-christmas.jpg" alt="Cover of Jumbo Christmas Word Search for Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="jumbo-christmas-word-search-for-seniors.html">Jumbo Christmas Word Search for Seniors</a></h3><p>100 extra large print Christmas puzzles in font size 30, with a fun fact beside every puzzle</p><a class="btn" href="https://www.amazon.com/dp/B0HPL7DGYX?maas=maas_adg_63FE62C1DFEACA62DA22BA153CA3CA29_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cozy-christmas-coloring-book-for-adults-and-seniors.html"><img src="covers/cozy-christmas-coloring.jpg" alt="Cover of Cozy Christmas Coloring Book for Adults and Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-coloring-book-for-adults-and-seniors.html">Cozy Christmas Coloring Book for Adults and Seniors</a></h3><p>50 peaceful holiday scenes in bold and easy large print designs, with a fun fact beside every page</p><a class="btn" href="https://www.amazon.com/dp/B0HPLFLS75?maas=maas_adg_62A3E2888CCC0EB9B1DC00947A828A85_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cute-farm-days-coloring-book.html"><img src="covers/cute-farm-days.jpg" alt="Cover of Cute Farm Days Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cute-farm-days-coloring-book.html">Cute Farm Days Coloring Book</a></h3><p>Adorable farm animals with easy designs and fun facts</p><a class="btn" href="https://www.amazon.com/dp/B0FBM7X2HR?maas=maas_adg_6766C58EB9AC47922609E11660172170_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks | Pixel Punk Studio</title>
+<meta name="description" content="Tired of printing the same puzzle again and again? Which paper to pick, the sheet protector and dry-erase trick, six ways to make a printable last for a class or a group, how to stop ghosting, and print settings that save ink.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/make-printable-puzzles-last.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks | Pixel Punk Studio">
+<meta property="og:description" content="Tired of printing the same puzzle again and again? Which paper to pick, the sheet protector and dry-erase trick, six ways to make a printable last for a class or a group, how to stop ghosting, and print settings that save ink.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/make-printable-puzzles-last.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/make-printable-puzzles-last-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks | Pixel Punk Studio">
+<meta name="twitter:description" content="Tired of printing the same puzzle again and again? Which paper to pick, the sheet protector and dry-erase trick, six ways to make a printable last for a class or a group, how to stop ghosting, and print settings that save ink.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/make-printable-puzzles-last-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=2dcf5e53">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks", "description": "Tired of printing the same puzzle again and again? Which paper to pick, the sheet protector and dry-erase trick, six ways to make a printable last for a class or a group, how to stop ghosting, and print settings that save ink.", "image": "https://pixelpunkstudio.shop/media/blog/make-printable-puzzles-last-hero.jpg", "url": "https://pixelpunkstudio.shop/make-printable-puzzles-last.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "keywords": "Puzzle tips, Activity ideas", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks", "item": "https://pixelpunkstudio.shop/make-printable-puzzles-last.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#which-paper-to-use">Which paper to use</a></li><li><a href="#the-sheet-protector-and-dry-erase-trick">The sheet protector and dry-erase trick</a></li><li><a href="#6-ways-to-make-a-printable-last">6 ways to make a printable last</a></li><li><a href="#stop-ghosting-and-smudges">Stop ghosting and smudges</a></li><li><a href="#print-settings-that-save-ink-and-trouble">Print settings that save ink and trouble</a></li><li><a href="#store-them-so-they-get-used-again">Store them so they get used again</a></li><li><a href="#free-puzzles-to-print">Free puzzles to print</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="nativity-activities-sunday-school.html">Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age</a></li><li><a href="christmas-cracker-word-search.html">Tired of Bad Cracker Jokes? Make Christmas Crackers With a Mini Word Search Inside</a></li><li><a href="christmas-coloring-color-choices.html">Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy</a></li><li><a href="christmas-around-the-world-quiz.html">Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a></li><li><a href="puzzle-advent-calendar.html">Make a Puzzle Advent Calendar: One Printable a Day Until Christmas</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#puzzle-tips">Puzzle tips</a></nav>
+<h1 class="page left">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/make-printable-puzzles-last-hero-wide.jpg" alt="An open ring binder with clear sleeves on a white desk, beside sticky tabs, pens, a notebook and a vase of flowers" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/planner-notebook-pen-office-desk-7108489/" target="_blank" rel="noopener">u_n37k94s5sg / Pixabay</a></figcaption></figure>
+<p class="small left">December 2, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#which-paper-to-use">Which paper to use</a></li><li><a href="#the-sheet-protector-and-dry-erase-trick">The sheet protector and dry-erase trick</a></li><li><a href="#6-ways-to-make-a-printable-last">6 ways to make a printable last</a></li><li><a href="#stop-ghosting-and-smudges">Stop ghosting and smudges</a></li><li><a href="#print-settings-that-save-ink-and-trouble">Print settings that save ink and trouble</a></li><li><a href="#store-them-so-they-get-used-again">Store them so they get used again</a></li><li><a href="#free-puzzles-to-print">Free puzzles to print</a></li></ol></nav>
+<p>You print a puzzle for every child in the class, every resident at the activity table or every cousin at the
+kitchen table, and by Friday the recycling bin is full of half-solved pages. Printing again costs paper and ink,
+and the pages that matter most, the favorite ones, are always the first to tear. With the right paper and a few
+cheap supplies, one printed set can be solved dozens of times.</p>
+
+<h2 id="which-paper-to-use">Which paper to use</h2>
+<ul>
+  <li><strong>Everyday copy paper (20 lb, about 75 gsm):</strong> fine for a page that goes home and gets solved
+  once in pencil.</li>
+  <li><strong>Heavier paper (24 to 32 lb, about 90 to 120 gsm):</strong> stiffer, less see-through and nicer to
+  hold, and it still feeds through almost any home printer.</li>
+  <li><strong>Light card (65 lb cover, about 175 gsm):</strong> the best choice for pages that will be handled
+  a lot or go into a sleeve, because they stay flat and don't crease.</li>
+  <li><strong>Check your printer first.</strong> The manual or the paper tray lists the heaviest paper it takes.
+  Print card one sheet at a time if it jams.</li>
+</ul>
+
+<h2 id="the-sheet-protector-and-dry-erase-trick">The sheet protector and dry-erase trick</h2>
+<p>This is the cheapest way to reuse a puzzle, and it works for word searches, sudoku and mazes.</p>
+<ol>
+  <li>Print the puzzle on heavier paper or light card, so it doesn't slide around inside the sleeve.</li>
+  <li>Slip it into a heavyweight clear sheet protector. Clear sleeves wipe cleaner than non-glare ones.</li>
+  <li>Solve it with a fine-tip dry-erase marker: circle words, write numbers, draw the path.</li>
+  <li>Wipe it clean with a felt eraser, a microfiber cloth or an old sock, and it is ready for the next
+  person.</li>
+  <li>Keep the answer page in a sleeve too, at the back of the set, so a helper can check without a fresh
+  copy.</li>
+</ol>
+
+<h2 id="6-ways-to-make-a-printable-last">6 ways to make a printable last</h2>
+<ul>
+  <li><strong>Sheet protectors:</strong> cheap, quick, and you can swap the puzzle inside every week.</li>
+  <li><strong>Laminating:</strong> a home laminator with 5 mil pouches makes a page that survives spills and
+  small hands. Let inkjet prints dry for a few minutes first.</li>
+  <li><strong>Self-adhesive laminating sheets:</strong> the same result without a machine, ideal for one or two
+  favorite pages.</li>
+  <li><strong>Dry-erase pockets:</strong> sturdy clear pockets with a firm back, made for classrooms, that open
+  at the top and hold a page flat on the lap.</li>
+  <li><strong>A binder of sleeves:</strong> a whole puzzle book on the table, easy to hand round at a group or
+  keep in the car.</li>
+  <li><strong>Card and pencil:</strong> no plastic at all. Solve in light pencil on card, erase gently, and the
+  page takes three or four rounds.</li>
+</ul>
+<figure class="photo tall"><img src="media/blog/make-printable-puzzles-last-ways.jpg" alt="School supplies on a wooden table, with a blank squared notebook, a watercolor paint set, colored pencils, pastels and scissors" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/school-times-school-school-supplies-3599171/" target="_blank" rel="noopener">adonyig / Pixabay</a></figcaption></figure>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="stop-ghosting-and-smudges">Stop ghosting and smudges</h2>
+<ul>
+  <li><strong>Wipe it the same day.</strong> Dry-erase ink left for a week can leave a faint shadow.</li>
+  <li><strong>Erase a shadow with the marker itself.</strong> Draw over the old mark with a dry-erase marker and
+  wipe straight away: the fresh ink lifts the old one. A drop of rubbing alcohol on a cloth works too.</li>
+  <li><strong>Use wet-erase markers for long jobs.</strong> They don't smudge under a hand or a sleeve and come
+  off with a damp cloth, which suits a puzzle solved over several days.</li>
+  <li><strong>Keep coloring pages on paper.</strong> Crayons and pencils smear on plastic, and a colored page is
+  something people like to keep, so print those fresh.</li>
+</ul>
+
+<h2 id="print-settings-that-save-ink-and-trouble">Print settings that save ink and trouble</h2>
+<ul>
+  <li><strong>Print at actual size (100%).</strong> "Fit to page" shrinks large print letters, which defeats the
+  point for older eyes.</li>
+  <li><strong>Choose grayscale.</strong> Puzzles are black and white anyway, and color cartridges last longer.</li>
+  <li><strong>Print one test page.</strong> Check the margins and the letters before you print thirty
+  copies.</li>
+  <li><strong>Make one master copy.</strong> Keep a clean original in a folder, so you can photocopy a fresh set
+  in two minutes when sleeves get scratched.</li>
+</ul>
+
+<h2 id="store-them-so-they-get-used-again">Store them so they get used again</h2>
+<p>A reusable puzzle only saves paper if people can find it. Keep sleeves in a binder or a magazine file, sorted
+by level or by season, with a few markers and an eraser in a zip bag clipped to the front. In a classroom, a
+"puzzle box" for early finishers works well. At a senior center or a family cabin, a binder on the shelf
+becomes the thing people reach for on a rainy afternoon.</p>
+
+<h2 id="free-puzzles-to-print">Free puzzles to print</h2>
+<p>Try the sleeve trick with our free printables: a Christmas word search, a winter word search,
+easy sudoku puzzles and a bug word search for kids. They are made to be printed on a home printer, single
+sided, and you may print as many copies as you like for your family, your classroom or a non-profit group. When
+you want a whole stack for the season, Cozy Christmas Word Search and Jumbo Christmas Word Search for Seniors
+each fill a binder in no time.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="nativity-activities-sunday-school.html"><small>← Older</small>Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age</a><span></span></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#which-paper-to-use">Which paper to use</a></li><li><a href="#the-sheet-protector-and-dry-erase-trick">The sheet protector and dry-erase trick</a></li><li><a href="#6-ways-to-make-a-printable-last">6 ways to make a printable last</a></li><li><a href="#stop-ghosting-and-smudges">Stop ghosting and smudges</a></li><li><a href="#print-settings-that-save-ink-and-trouble">Print settings that save ink and trouble</a></li><li><a href="#store-them-so-they-get-used-again">Store them so they get used again</a></li><li><a href="#free-puzzles-to-print">Free puzzles to print</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="nativity-activities-sunday-school.html">Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age</a></li><li><a href="christmas-cracker-word-search.html">Tired of Bad Cracker Jokes? Make Christmas Crackers With a Mini Word Search Inside</a></li><li><a href="christmas-coloring-color-choices.html">Christmas Coloring for Adults: How to Choose Colors That Look Cozy, Not Messy</a></li><li><a href="christmas-around-the-world-quiz.html">Christmas Around the World Quiz: 30 Questions for Family, Pub or Classroom (With Answers)</a></li><li><a href="puzzle-advent-calendar.html">Make a Puzzle Advent Calendar: One Printable a Day Until Christmas</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-christmas-word-search.html">
+  <img src="media/printables/christmas-word-search.jpg" alt="Free Printable Christmas Word Search for Adults (Large Print)" loading="lazy">
+  <span>Christmas Word Search</span>
+</a>
+<a class="printable" href="free-printable-winter-word-search.html">
+  <img src="media/printables/winter-snowy-days.jpg" alt="Free Printable Winter Word Search for Adults (Large Print)" loading="lazy">
+  <span>Winter Word Search</span>
+</a>
+<a class="printable" href="free-printable-easy-sudoku-puzzles.html">
+  <img src="media/printables/sudoku-of-love.jpg" alt="Free Printable Very Easy Sudoku Puzzles (with Solutions)" loading="lazy">
+  <span>Easy Sudoku Puzzles</span>
+</a>
+<a class="printable" href="free-printable-bug-word-search-for-kids.html">
+  <img src="media/printables/bug-hunt.jpg" alt="Free Printable Bug Word Search for Kids (Color the Letters)" loading="lazy">
+  <span>Bug Word Search for Kids</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="jumbo-christmas-word-search-for-seniors.html"><img src="covers/jumbo-christmas.jpg" alt="Cover of Jumbo Christmas Word Search for Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="jumbo-christmas-word-search-for-seniors.html">Jumbo Christmas Word Search for Seniors</a></h3><p>100 extra large print Christmas puzzles in font size 30, with a fun fact beside every puzzle</p><a class="btn" href="https://www.amazon.com/dp/B0HPL7DGYX?maas=maas_adg_63FE62C1DFEACA62DA22BA153CA3CA29_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="snowy-days-winter-word-search.html"><img src="covers/winter-snowy-days.jpg" alt="Cover of Snowy Days Winter Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="snowy-days-winter-word-search.html">Snowy Days Winter Word Search</a></h3><p>55 winter activity puzzles, from building snowmen to sipping hot cocoa</p><a class="btn" href="https://www.amazon.com/dp/B0DS9SG35T?maas=maas_adg_EEC7FB48897DEDC006B3141921C0A054_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="bug-hunt-word-search-coloring-book.html"><img src="covers/bug-hunt.jpg" alt="Cover of Bug Hunt Word Search Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="bug-hunt-word-search-coloring-book.html">Bug Hunt Word Search Coloring Book</a></h3><p>55 bug word searches with color-the-letters puzzles</p><a class="btn" href="https://www.amazon.com/dp/B0G3H1KJLN?maas=maas_adg_7403D2FB515E67684F72C1911B5214AC_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
