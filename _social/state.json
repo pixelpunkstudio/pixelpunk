@@ -1149,10 +1149,15 @@
     ]
   },
   "pin-stocking-stuffers-for-puzzle-lovers-3": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-02T11:28:00-05:00",
     "first_planned": "2026-12-02T14:28:00-05:00",
-    "approved": "article rule 2026-11-03T08:34:41-05:00"
+    "approved": "article rule 2026-11-03T08:34:41-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027164234/",
+    "published_at": "2026-12-02T11:31-05:00",
+    "boards": [
+      "Cozy Activities for Adults"
+    ]
   },
   "ig-stocking-stuffers-for-puzzle-lovers": {
     "status": "published",
@@ -2447,10 +2452,12 @@
     "approved": "2026-11-11T12:06:35"
   },
   "tt-coloring-book-club-december": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-02T11:23:00-05:00",
     "first_planned": "2026-12-02T11:23:00-05:00",
-    "approved": "2026-11-11T12:06:35"
+    "approved": "2026-11-11T12:06:35",
+    "url": "tiktok inbox draft p_inbox_url~v2.7714745078280062998 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-02T11:31-05:00"
   },
   "tt-hygge-power-cut": {
     "status": "scheduled",
