@@ -365,7 +365,8 @@ sections:
         title: 100 Monochrome Color by Number, Volume 2
         subtitle: Mystery pictures for adults to reveal with one pen, from animals and dogs to treats, treasures and vintage finds
         tags: [One pen, 8.5 x 11, Adults & seniors]
-        amazon:                                         # filled by `python -m kdp url mystery-pictures-2 <amazon link>` once live
+        amazon: B0HTK6V7KF
+        published: 2026-12-02
         page_name: monochrome-color-by-number-mystery-pictures-volume-2.html
         inside_pdf: "books/mystery-pictures-2/output"   # Look inside: the real interior
         inside: [4, 32, 33]                             # the six marks, a planning page, a numbered grid
