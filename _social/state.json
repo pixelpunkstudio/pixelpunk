@@ -1531,10 +1531,15 @@
     ]
   },
   "pin-coloring-for-adults-feels-hard-2": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-02T14:30:00-05:00",
     "first_planned": "2026-12-03T14:30:00-05:00",
-    "approved": "article rule 2026-11-06T08:01:56-05:00"
+    "approved": "article rule 2026-11-06T08:01:56-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027175261/",
+    "published_at": "2026-12-02T14:31-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books"
+    ]
   },
   "pin-coloring-for-adults-feels-hard-3": {
     "status": "scheduled",
