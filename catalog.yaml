@@ -363,7 +363,7 @@ sections:
         more: There are 99 more mystery pictures to reveal, animals, landmarks, flowers, fruit and portraits, in 100 Monochrome Color by Number.
       - slug: mystery-pictures-2
         title: 100 Monochrome Color by Number, Volume 2
-        subtitle: A hundred new mystery pictures for adults to reveal with one pen, from animals and dogs to treats, treasures and vintage finds
+        subtitle: Mystery pictures for adults to reveal with one pen, from animals and dogs to treats, treasures and vintage finds
         tags: [One pen, 8.5 x 11, Adults & seniors]
         amazon:                                         # filled by `python -m kdp url mystery-pictures-2 <amazon link>` once live
         page_name: monochrome-color-by-number-mystery-pictures-volume-2.html
@@ -379,7 +379,7 @@ sections:
           pin_title: "Mystery Picture: Volume 2"
           about: >-
             A mystery picture from 100 Monochrome Color by Number, Volume 2: a 44 x 60 grid with a dot on every cell corner, its planning page with the six marks and how many cells take each one, and the solution at the end. Follow the numbers with one black pen and see what appears.
-        more: There are 99 more new mystery pictures to reveal, animals, dogs, treats, treasures and vintage finds, in 100 Monochrome Color by Number, Volume 2.
+        more: There are 99 more mystery pictures to reveal, animals, dogs, treats, treasures and vintage finds, in 100 Monochrome Color by Number, Volume 2.
 
   - title: More Puzzle Books
     books:
