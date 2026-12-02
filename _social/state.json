@@ -2099,10 +2099,16 @@
     "note": "deleted by the user 2026-11-13 (never approved)"
   },
   "pin-bugs-grandkid-knows-everything-open": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-02T08:26:00-05:00",
     "first_planned": "2026-12-02T08:26:00-05:00",
-    "approved": "2026-11-09T18:08:19.468Z"
+    "approved": "2026-11-09T18:08:19.468Z",
+    "url": "https://www.pinterest.com/pin/1127166613027153269/",
+    "published_at": "2026-12-02T08:31-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books",
+      "Bug & Insect Activities for Kids"
+    ]
   },
   "ig-bugs-grandkid-knows-everything": {
     "status": "dropped",
