@@ -2399,11 +2399,16 @@
     "approved": "2026-11-09T18:09:39.716Z"
   },
   "pin-nativity-activities-sunday-school": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-03T17:46:00-05:00",
     "first_planned": "2026-12-03T17:46:00-05:00",
     "approved": "article rule 2026-11-11T04:23:11-05:00",
-    "note": "moved by hand 2026-11-11: auto slots fell on Dec 18/25/Jan 1, too late for a Christmas topic"
+    "note": "moved by hand 2026-11-11: auto slots fell on Dec 18/25/Jan 1, too late for a Christmas topic",
+    "url": "https://www.pinterest.com/pin/1127166613027263148/",
+    "published_at": "2026-12-03T18:01-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books"
+    ]
   },
   "pin-nativity-activities-sunday-school-2": {
     "status": "scheduled",
