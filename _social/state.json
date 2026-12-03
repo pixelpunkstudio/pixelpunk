@@ -1985,10 +1985,12 @@
     "note": "deleted by the user 2026-11-13 (never approved)"
   },
   "ig-nostalgic-grandpa-tree-on-the-wagon": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-03T12:20:00-05:00",
     "first_planned": "2026-12-03T12:20:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/Dgfq_QwjeUA/",
+    "published_at": "2026-12-03T12:31-05:00"
   },
   "pin-nostalgic-visit-small-talk-scene": {
     "status": "scheduled",
