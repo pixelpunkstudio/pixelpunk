@@ -2443,11 +2443,16 @@
     "approved": "article rule 2026-11-11T04:23:11-05:00"
   },
   "pin-make-printable-puzzles-last": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-04T17:52:00-05:00",
     "first_planned": "2026-12-04T17:52:00-05:00",
     "approved": "article rule 2026-11-11T04:51:07-05:00",
-    "note": "moved by hand 2026-11-11: auto slots fell on Dec 18/25/Jan 1"
+    "note": "moved by hand 2026-11-11: auto slots fell on Dec 18/25/Jan 1",
+    "url": "https://www.pinterest.com/pin/1127166613027336645/",
+    "published_at": "2026-12-04T18:01-05:00",
+    "boards": [
+      "Cozy Activities for Adults"
+    ]
   },
   "pin-make-printable-puzzles-last-2": {
     "status": "scheduled",
