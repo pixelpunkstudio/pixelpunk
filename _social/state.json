@@ -1604,10 +1604,15 @@
     ]
   },
   "pin-puzzle-advent-calendar-2": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-04T08:58:00-05:00",
     "first_planned": "2026-12-04T08:58:00-05:00",
-    "approved": "article rule 2026-11-07T12:47:26-05:00"
+    "approved": "article rule 2026-11-07T12:47:26-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027303590/",
+    "published_at": "2026-12-04T09:01-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books"
+    ]
   },
   "pin-puzzle-advent-calendar-3": {
     "status": "scheduled",
