@@ -1954,10 +1954,12 @@
     "note": "deleted by the user 2026-11-13 (never approved)"
   },
   "ig-coloring-no-more-tiny-mandalas": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-04T12:57:00-05:00",
     "first_planned": "2026-12-04T12:57:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/DgiTQiMjk86/",
+    "published_at": "2026-12-04T13:01-05:00"
   },
   "pin-nostalgic-mom-kitchen-phone-scene": {
     "status": "scheduled",
