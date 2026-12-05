@@ -2482,10 +2482,12 @@
     "approved": "article rule 2026-11-11T04:51:07-05:00"
   },
   "tt-nostalgic-ornament-boxes": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-05T11:42:00-05:00",
     "first_planned": "2026-12-05T11:42:00-05:00",
-    "approved": "2026-11-11T12:06:35"
+    "approved": "2026-11-11T12:06:35",
+    "url": "tiktok inbox draft p_inbox_url~v2.7715862054900664322 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-05T11:45-05:00"
   },
   "tt-cozy-christmas-secret-santa-teacher": {
     "status": "published",
