@@ -2596,10 +2596,12 @@
     "approved": "article rule 2026-11-13T12:00:00-05:00"
   },
   "ig-christmas-cracker-word-search": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-05T12:12:00-05:00",
     "first_planned": "2026-12-05T12:12:00-05:00",
-    "approved": "article rule 2026-11-13 (user: swap out book posts)"
+    "approved": "article rule 2026-11-13 (user: swap out book posts)",
+    "url": "https://www.instagram.com/p/Dgky1rjDzEK/",
+    "published_at": "2026-12-05T12:15-05:00"
   },
   "pin-hot-summer-christmas-activities": {
     "status": "scheduled",
