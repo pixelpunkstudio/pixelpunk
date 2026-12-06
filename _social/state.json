@@ -2701,10 +2701,18 @@
     "approved": "2026-11-14T18:51:20"
   },
   "pin-christmas-in-india-classroom": {
-    "status": "scheduled",
+    "status": "expired",
     "when": "2026-12-05T20:56:00-05:00",
     "first_planned": "2026-12-05T20:56:00-05:00",
-    "approved": "article rule 2026-11-15T12:25:57-05:00"
+    "approved": "article rule 2026-11-15T12:25:57-05:00",
+    "history": [
+      {
+        "missed": "2026-12-05T20:56:00-05:00",
+        "noticed": "2026-12-06T05:01-05:00",
+        "moved_to": null
+      }
+    ],
+    "note": "missed and its season is over"
   },
   "pin-christmas-in-india-classroom-2": {
     "status": "scheduled",
