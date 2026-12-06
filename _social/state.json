@@ -2536,10 +2536,12 @@
     "published_at": "2026-12-02T11:31-05:00"
   },
   "tt-hygge-power-cut": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-06T11:07:00-05:00",
     "first_planned": "2026-12-06T11:07:00-05:00",
-    "approved": "2026-11-11T12:06:35"
+    "approved": "2026-11-11T12:06:35",
+    "url": "tiktok inbox draft p_inbox_url~v2.7716225356738529302 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-06T11:15-05:00"
   },
   "tt-art-dad-paints-at-70": {
     "status": "published",
