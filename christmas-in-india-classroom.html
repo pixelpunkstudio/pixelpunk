@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable | Pixel Punk Studio</title>
+<meta name="description" content="Want a respectful Christmas lesson that shows how India really celebrates? A ready 40-minute classroom activity on Christmas in India, from paper stars and diyas to plum cake and carols, with a word list, a star craft and a free printable word search.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/christmas-in-india-classroom.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable | Pixel Punk Studio">
+<meta property="og:description" content="Want a respectful Christmas lesson that shows how India really celebrates? A ready 40-minute classroom activity on Christmas in India, from paper stars and diyas to plum cake and carols, with a word list, a star craft and a free printable word search.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/christmas-in-india-classroom.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/christmas-in-india-classroom-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable | Pixel Punk Studio">
+<meta name="twitter:description" content="Want a respectful Christmas lesson that shows how India really celebrates? A ready 40-minute classroom activity on Christmas in India, from paper stars and diyas to plum cake and carols, with a word list, a star craft and a free printable word search.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/christmas-in-india-classroom-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=2dcf5e53">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable", "description": "Want a respectful Christmas lesson that shows how India really celebrates? A ready 40-minute classroom activity on Christmas in India, from paper stars and diyas to plum cake and carols, with a word list, a star craft and a free printable word search.", "image": "https://pixelpunkstudio.shop/media/blog/christmas-in-india-classroom-hero.jpg", "url": "https://pixelpunkstudio.shop/christmas-in-india-classroom.html", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "keywords": "Seasonal ideas, Kids & coloring, Activity ideas", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable", "item": "https://pixelpunkstudio.shop/christmas-in-india-classroom.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-to-tell-the-class-first">What to tell the class first</a></li><li><a href="#stars-diyas-and-plum-cake-the-traditions-to-share">Stars, diyas and plum cake: the traditions to share</a></li><li><a href="#a-ready-40-minute-lesson">A ready 40-minute lesson</a></li><li><a href="#christmas-in-india-word-list">Christmas in India word list</a></li><li><a href="#make-a-simple-paper-star">Make a simple paper star</a></li><li><a href="#keep-it-respectful-and-inclusive">Keep it respectful and inclusive</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li><li><a href="christmas-classroom-party-printables.html">Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a></li><li><a href="hot-summer-christmas-activities.html">Too Hot to Go Out on Christmas Day? Cool, Calm Indoor Activities for an Australian Summer Christmas</a></li><li><a href="make-printable-puzzles-last.html">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></li><li><a href="nativity-activities-sunday-school.html">Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#seasonal-ideas">Seasonal ideas</a></nav>
+<h1 class="page left">Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/christmas-in-india-classroom-hero-wide.jpg" alt="A lit clay diya surrounded by orange marigold flowers on a pale floor" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/lamp-diwali-deepawali-deepavali-6771488/" target="_blank" rel="noopener">SwastikArora / Pixabay</a></figcaption></figure>
+<p class="small left">December 5, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-to-tell-the-class-first">What to tell the class first</a></li><li><a href="#stars-diyas-and-plum-cake-the-traditions-to-share">Stars, diyas and plum cake: the traditions to share</a></li><li><a href="#a-ready-40-minute-lesson">A ready 40-minute lesson</a></li><li><a href="#christmas-in-india-word-list">Christmas in India word list</a></li><li><a href="#make-a-simple-paper-star">Make a simple paper star</a></li><li><a href="#keep-it-respectful-and-inclusive">Keep it respectful and inclusive</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+<p>Most Christmas worksheets show snowmen, sledges and log fires. In a classroom in Chennai, Kochi or Delhi, that
+feels far away, and it leaves out how Christmas is really celebrated in India: paper stars over the door, clay
+diyas along the wall, plum cake shared with neighbours and carol singers out late in the cool evening. Here is a
+ready 40-minute activity that teaches Christmas in India respectfully, works for a mixed class whatever children
+celebrate at home, and needs only paper, a printer and a pencil.</p>
+
+<h2 id="what-to-tell-the-class-first">What to tell the class first</h2>
+<ul>
+  <li><strong>Who celebrates:</strong> Christians are about 2 in every 100 people in India, but that is still
+  more than 25 million people, and many friends and neighbours of other faiths join in the lights and the cake.</li>
+  <li><strong>A national holiday:</strong> 25 December is a public holiday across India. In Hindi it is often
+  called Bada Din, "the Big Day".</li>
+  <li><strong>Where it is biggest:</strong> Kerala, Goa, Mumbai, Tamil Nadu and the northeastern states of
+  Meghalaya, Mizoram and Nagaland, where most people are Christian and whole towns light up.</li>
+  <li><strong>How it feels:</strong> warm, not snowy, in most of the country, with church at midnight, family
+  visits and food shared with the whole street.</li>
+</ul>
+
+<h2 id="stars-diyas-and-plum-cake-the-traditions-to-share">Stars, diyas and plum cake: the traditions to share</h2>
+<ul>
+  <li><strong>Paper stars:</strong> big star lanterns made of paper or cloth, lit from inside, hang outside homes
+  and churches, a sign that the house celebrates Christmas.</li>
+  <li><strong>Diyas:</strong> many families in the south place small clay oil lamps on walls and rooftops, as they
+  do at Diwali, to show that Jesus is the light of the world.</li>
+  <li><strong>Cribs:</strong> Nativity scenes with clay figures are built at home, in churches and sometimes as
+  large village displays, especially in Goa.</li>
+  <li><strong>Plum cake:</strong> a rich fruit cake, baked in Kerala's bakeries for more than a century and given
+  to friends and neighbours. Some families start with a cake mixing in November.</li>
+  <li><strong>Sweets for the neighbours:</strong> in Goa, families prepare a plate of kuswar, homemade sweets such
+  as kulkuls and neureos, and share it around the street.</li>
+  <li><strong>Carols and Christmas Papa:</strong> carol groups go from house to house in the evenings, often with
+  someone dressed as Santa, called Christmas Papa in Kerala and Christmas Baba in Hindi.</li>
+  <li><strong>A different tree:</strong> pine trees are rare in most of India, so some families decorate a banana
+  or mango plant, or a tree made of paper.</li>
+</ul>
+
+<h2 id="a-ready-40-minute-lesson">A ready 40-minute lesson</h2>
+<ol>
+  <li><strong>Map (5 minutes):</strong> show a map of India and mark Kerala, Goa, Mumbai and the northeast. Ask who
+  has visited any of them.</li>
+  <li><strong>Talk (10 minutes):</strong> share the traditions above with a photo of each. Ask children which
+  festivals they know with lamps, sweets or visits, such as Diwali, Eid or Onam, and what they have in common.</li>
+  <li><strong>Word search (10 minutes):</strong> hand out the free Christmas word search. Fast finishers hide the
+  India words from the list below in a grid for a friend.</li>
+  <li><strong>Paper star (10 minutes):</strong> make the simple star below to take home or hang in the classroom.</li>
+  <li><strong>Share (5 minutes):</strong> each child says one tradition they learned and one they would like to
+  try.</li>
+</ol>
+<figure class="photo tall"><img src="media/blog/christmas-in-india-classroom-lesson.jpg" alt="A glowing paper star lantern with paisley cutouts, lit from inside at night" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/star-yellow-black-dark-night-80885/" target="_blank" rel="noopener">xuuxuu / Pixabay</a></figcaption></figure>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="christmas-in-india-word-list">Christmas in India word list</h2>
+<p>Use these words for a spelling game, a matching activity, or a word search the children build themselves with
+our <a href="make-your-own-word-search.html">free word search maker</a>: STAR, DIYA, LANTERN, CRIB, CAROLS,
+CHURCH, PLUM CAKE, KULKULS, KERALA, GOA, SHILLONG, BADA DIN, MIDNIGHT, NEIGHBOURS, CANDLE, BELLS, GIFTS,
+FAMILY. For younger classes, choose eight short words and print them in large letters.</p>
+
+<h2 id="make-a-simple-paper-star">Make a simple paper star</h2>
+<ol>
+  <li><strong>Draw a star</strong> on card, about the size of a hand, or trace one from a template.</li>
+  <li><strong>Cut it out twice</strong> and cut a smaller star from the middle of each, like a frame.</li>
+  <li><strong>Glue coloured tissue or cellophane</strong> between the two frames, so light shines through.</li>
+  <li><strong>Add a tail of paper strips</strong> at the bottom, like the stars hung outside Indian homes.</li>
+  <li><strong>Punch a hole and add a thread</strong> to hang it in a window, where the sun lights it up.</li>
+</ol>
+
+<h2 id="keep-it-respectful-and-inclusive">Keep it respectful and inclusive</h2>
+<ul>
+  <li><strong>Teach it as a festival people celebrate,</strong> like Diwali or Eid, not as something every child
+  must share. Children of every faith can learn about it and join the craft.</li>
+  <li><strong>Let Christian pupils lead</strong> if they want to: they may have a family star, a carol or a cake
+  recipe to share. Never put anyone on the spot.</li>
+  <li><strong>Skip food in class,</strong> or check with families first: allergies, vegetarian homes and eggless
+  diets all matter with cake.</li>
+  <li><strong>Show real India,</strong> not snow and reindeer: warm evenings, paper stars and busy streets are
+  what your pupils will recognise.</li>
+</ul>
+
+<h2 id="print-the-free-pages">Print the free pages</h2>
+<p>Our free large print Christmas word search is ready to copy for the lesson, with its answer key on the second
+page. For younger children, the farm word search for kids and the cardinal Christmas coloring page make calm
+extras for fast finishers. The pages are made for US Letter: on A4 paper, choose "Fit" in the print settings, and
+print as many copies as your class needs. For a whole term of puzzles, Cozy Christmas Word Search has a set of
+Christmas around the world pages, and Cute Farm Days Coloring Book suits the youngest classes.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="christmas-classroom-party-printables.html"><small>← Older</small>Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a><a class="newer" href="printable-puzzle-gift.html"><small>Newer →</small>Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-to-tell-the-class-first">What to tell the class first</a></li><li><a href="#stars-diyas-and-plum-cake-the-traditions-to-share">Stars, diyas and plum cake: the traditions to share</a></li><li><a href="#a-ready-40-minute-lesson">A ready 40-minute lesson</a></li><li><a href="#christmas-in-india-word-list">Christmas in India word list</a></li><li><a href="#make-a-simple-paper-star">Make a simple paper star</a></li><li><a href="#keep-it-respectful-and-inclusive">Keep it respectful and inclusive</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li><li><a href="christmas-classroom-party-printables.html">Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a></li><li><a href="hot-summer-christmas-activities.html">Too Hot to Go Out on Christmas Day? Cool, Calm Indoor Activities for an Australian Summer Christmas</a></li><li><a href="make-printable-puzzles-last.html">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></li><li><a href="nativity-activities-sunday-school.html">Nativity Activities for Sunday School and Church Groups: Easy Printables for Every Age</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-christmas-word-search.html">
+  <img src="media/printables/christmas-word-search.jpg" alt="Free Printable Christmas Word Search for Adults (Large Print)" loading="lazy">
+  <span>Christmas Word Search</span>
+</a>
+<a class="printable" href="free-printable-farm-word-search-for-kids.html">
+  <img src="media/printables/life-on-the-farm.jpg" alt="Free Printable Farm Word Search for Kids (Highland Cow)" loading="lazy">
+  <span>Farm Word Search for Kids</span>
+</a>
+<a class="printable" href="free-printable-cardinal-christmas-coloring-page.html">
+  <img src="media/printables/cozy-christmas-coloring.jpg" alt="Free Printable Cardinal Christmas Coloring Page for Adults (Bold and Easy)" loading="lazy">
+  <span>Cardinals Christmas Coloring Page</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cute-farm-days-coloring-book.html"><img src="covers/cute-farm-days.jpg" alt="Cover of Cute Farm Days Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cute-farm-days-coloring-book.html">Cute Farm Days Coloring Book</a></h3><p>Adorable farm animals with easy designs and fun facts</p><a class="btn" href="https://www.amazon.com/dp/B0FBM7X2HR?maas=maas_adg_6766C58EB9AC47922609E11660172170_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cozy-christmas-coloring-book-for-adults-and-seniors.html"><img src="covers/cozy-christmas-coloring.jpg" alt="Cover of Cozy Christmas Coloring Book for Adults and Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-coloring-book-for-adults-and-seniors.html">Cozy Christmas Coloring Book for Adults and Seniors</a></h3><p>50 peaceful holiday scenes in bold and easy large print designs, with a fun fact beside every page</p><a class="btn" href="https://www.amazon.com/dp/B0HPLFLS75?maas=maas_adg_62A3E2888CCC0EB9B1DC00947A828A85_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="bug-hunt-word-search-coloring-book.html"><img src="covers/bug-hunt.jpg" alt="Cover of Bug Hunt Word Search Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="bug-hunt-word-search-coloring-book.html">Bug Hunt Word Search Coloring Book</a></h3><p>55 bug word searches with color-the-letters puzzles</p><a class="btn" href="https://www.amazon.com/dp/B0G3H1KJLN?maas=maas_adg_7403D2FB515E67684F72C1911B5214AC_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
