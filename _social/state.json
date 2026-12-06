@@ -2350,9 +2350,17 @@
   },
   "ig-farm-grandpa-checks-the-facts": {
     "status": "scheduled",
-    "when": "2026-12-26T12:01:00-05:00",
+    "when": "2027-01-13T12:01:00-05:00",
     "first_planned": "2026-12-26T12:01:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "moves": 1,
+    "history": [
+      {
+        "moved_by_hand": "2026-12-06",
+        "to": "2027-01-13T12:01:00-05:00",
+        "why": "swap for ig-christmas-with-older-relatives"
+      }
+    ]
   },
   "pin-cozy-christmas-lights-weekend-scene": {
     "status": "scheduled",
@@ -3022,9 +3030,17 @@
   },
   "ig-boxing-day-at-home": {
     "status": "scheduled",
-    "when": "2026-12-20T12:22:00-05:00",
+    "when": "2026-12-26T12:01:00-05:00",
     "first_planned": "2027-01-01T12:32:00-05:00",
-    "approved": "article rule 2026-11-20T05:01:43-05:00"
+    "approved": "article rule 2026-11-20T05:01:43-05:00",
+    "moves": 1,
+    "history": [
+      {
+        "moved_by_hand": "2026-12-06",
+        "to": "2026-12-26T12:01:00-05:00",
+        "why": "swap for ig-christmas-with-older-relatives"
+      }
+    ]
   },
   "pin-puzzles-for-teens-winter-break": {
     "status": "scheduled",
@@ -3249,16 +3265,28 @@
     "approved": "2026-12-02T11:02:42"
   },
   "pin-christmas-with-older-relatives": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-21T08:03:00-05:00",
+    "first_planned": "2026-12-21T08:03:00-05:00",
+    "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)"
   },
   "pin-christmas-with-older-relatives-2": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-23T08:12:00-05:00",
+    "first_planned": "2026-12-23T08:12:00-05:00",
+    "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)"
   },
   "pin-christmas-with-older-relatives-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-24T11:24:00-05:00",
+    "first_planned": "2026-12-24T11:24:00-05:00",
+    "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)"
   },
   "ig-christmas-with-older-relatives": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-20T12:22:00-05:00",
+    "first_planned": "2026-12-20T12:22:00-05:00",
+    "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)"
   },
   "pin-got-a-puzzle-book-for-christmas": {
     "status": "draft"

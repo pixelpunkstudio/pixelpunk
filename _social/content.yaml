@@ -7148,9 +7148,9 @@ items:
   photo: hero
   kicker: Hosting older relatives
   items: []
-  start: '2026-12-18'
+  start: '2026-12-21'
   priority: 2
-  until: '2026-12-22'
+  until: '2026-12-24'
 - key: pin-christmas-with-older-relatives-2
   platform: pinterest
   kind: article
@@ -7173,9 +7173,9 @@ items:
   - A rest after lunch
   - Presents and coloring
   - An early lift home
-  start: '2026-12-20'
+  start: '2026-12-23'
   priority: 2
-  until: '2026-12-22'
+  until: '2026-12-24'
 - key: pin-christmas-with-older-relatives-3
   platform: pinterest
   kind: article
@@ -7199,9 +7199,9 @@ items:
     label: Coloring
   - page: nostalgic-christmas-coloring
     label: Nostalgic coloring
-  start: '2026-12-22'
+  start: '2026-12-24'
   priority: 2
-  until: '2026-12-22'
+  until: '2026-12-24'
 - key: ig-christmas-with-older-relatives
   platform: instagram
   kind: article carousel
@@ -7227,9 +7227,9 @@ items:
     Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
 
     #christmaswithgrandparents #familychristmas #seniors #christmashosting #printables'
-  start: '2026-12-18'
+  start: '2026-12-20'
   priority: 2
-  until: '2026-12-22'
+  until: '2026-12-24'
 - key: pin-got-a-puzzle-book-for-christmas
   platform: pinterest
   kind: article
