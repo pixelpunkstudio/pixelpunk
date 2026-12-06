@@ -2583,10 +2583,16 @@
     ]
   },
   "pin-christmas-around-the-world-quiz-2": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-06T17:18:00-05:00",
     "first_planned": "2026-12-06T17:18:00-05:00",
-    "approved": "article rule 2026-11-13T12:00:00-05:00"
+    "approved": "article rule 2026-11-13T12:00:00-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027501654/",
+    "published_at": "2026-12-06T17:31-05:00",
+    "boards": [
+      "Cozy Activities for Adults",
+      "Christmas Activities & Gift Ideas"
+    ]
   },
   "pin-christmas-around-the-world-quiz-3": {
     "status": "scheduled",
