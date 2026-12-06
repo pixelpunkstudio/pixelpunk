@@ -3,13 +3,138 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: got-a-puzzle-book-for-christmas
+    title: "Got a Puzzle Book for Christmas? How to Start It, Enjoy It and Actually Finish It"
+    description: >-
+      A lovely puzzle book under the tree, then it sits on a shelf? Why gift puzzle books get left half done, how to
+      pick your first puzzle, simple ways to get unstuck, a pace that fits real life and what to do when you reach the
+      last page, with free printable puzzles to warm up.
+    date: 2026-12-27
+    topics: [Puzzle tips, Seasonal ideas]
+    photos:
+      - slot: hero
+        query: snowy pine forest winter morning
+        wide_focus: [0.5, 0.5]
+        alt: Spruce trees heavy with snow on a hilltop under a soft pink and blue winter sky
+      - slot: pace
+        after: Find a pace that fits real life
+        query: pencils notebook desk minimal
+        alt: Two sharpened pencils beside a stack of pastel notebooks on a white desk
+    related: [cozy-christmas, jumbo-christmas, cozy-winter-hygge, winter-snowy-days]
+    printables: [free-printable-winter-word-search, free-printable-hygge-word-search]
+    social:
+      tags: "#puzzlebook #wordsearch #christmasgift #newyearhabits #printables"
+      pins:
+        - {photo: hero, design: top, kicker: "Got a puzzle book for Christmas?", headline: "How to Start It, Enjoy It and Actually Finish It"}
+        - {photo: pace, design: list, kicker: Puzzle book tips, headline: "Find a Pace That Fits Real Life", from: "Find a pace that fits real life"}
+        - design: pages
+          kicker: Free puzzles to warm up
+          headline: "Free Printable Winter Word Search Puzzles"
+          pages: [{page: winter-snowy-days, label: Winter}, {page: cozy-winter-hygge, label: Hygge}, {page: jumbo-christmas, label: Jumbo print}]
+      instagram:
+        headline: Is your new puzzle book still in its wrapping?
+        list_title: A pace that fits real life
+        from: "Find a pace that fits real life"
+        caption: |-
+          It was a lovely gift, you meant to start it on Boxing Day, and now it is under a pile of wrapping paper 🎁
+          Our new article shows how to pick your first puzzle, get unstuck without giving up, find a pace that fits real life and actually reach the last page.
+          Read it and print two free warm-up puzzles: link in bio 👉 pixelpunkstudio.shop
+          #puzzlebook #wordsearch #christmasgift #newyearhabits #printables
+    body: |
+      <p>Somebody thought of you: a new puzzle book, wrapped and under the tree. You turned the pages, admired the
+      pictures and said you couldn't wait to start. Then the leftovers, the visits and the tidying took over, and the
+      book went on a shelf with the pencil still tucked inside the cover. It happens to most gift puzzle books, and it
+      has nothing to do with whether you like puzzles. A new book feels like a project, and projects wait for a free
+      afternoon that never comes. Here is how to make the first page easy, keep going when a puzzle gets stubborn and
+      actually turn the last page.</p>
+
+      <h2>Why gift puzzle books get left half done</h2>
+      <ul>
+        <li><strong>It feels too nice to start.</strong> A clean, new book makes people afraid of "spoiling" it with
+        a wrong circle.</li>
+        <li><strong>No obvious place to begin.</strong> Fifty or a hundred puzzles look like a mountain when you open
+        the book at page one.</li>
+        <li><strong>One stubborn puzzle.</strong> A single word you can't find makes the whole book feel hard, and you
+        close it in a mood.</li>
+        <li><strong>No set moment.</strong> It lives on the shelf, so it only comes out when you remember it.</li>
+        <li><strong>The wrong tools.</strong> A blunt pencil, poor light or reading glasses in another room are enough
+        to put it off until tomorrow.</li>
+      </ul>
+
+      <h2>Start the first page today</h2>
+      <ol>
+        <li><strong>Write your name and the date inside the cover.</strong> It is yours now, and the book stops
+        feeling too precious to use.</li>
+        <li><strong>Read the opening pages.</strong> Most puzzle books explain how words are hidden (forwards,
+        backwards, diagonal) and where the solutions are. Two minutes here saves frustration later.</li>
+        <li><strong>Pick a theme you love, not page one.</strong> Skip ahead to the puzzle whose title makes you
+        smile. Nobody checks the order.</li>
+        <li><strong>Choose a pen or a pencil and stick with it.</strong> A soft pencil with an eraser is forgiving; a
+        highlighter makes finished words glow. Either way, keep it clipped to the book.</li>
+        <li><strong>Stop after one puzzle.</strong> Finishing one and closing the book with a good feeling matters
+        more than doing five on day one.</li>
+      </ol>
+
+      <h2>When you get stuck</h2>
+      <ul>
+        <li><strong>Hunt for the rare letters.</strong> Look for the Q, X, Z, J or a double letter in the word, then
+        check the eight directions around each one in the grid.</li>
+        <li><strong>Search row by row.</strong> Run a finger slowly along each line looking only for the first
+        letter. It is slower, but it never fails.</li>
+        <li><strong>Turn the book.</strong> Rotating the page a quarter turn makes diagonal and backwards words jump
+        out in a new way.</li>
+        <li><strong>Leave it and come back.</strong> Mark the word with a small dot in the list and move on. Fresh
+        eyes the next day often spot it in seconds.</li>
+        <li><strong>Peek, guilt free.</strong> The solutions are there to help. Look up one word, circle it and carry
+        on with the rest of the puzzle.</li>
+      </ul>
+      <p>If you want more techniques, our guide on <a href="how-to-solve-word-search-puzzles.html">how to solve word
+      search puzzles</a> covers them one by one.</p>
+
+      <h2>Find a pace that fits real life</h2>
+      <ul>
+        <li><strong>One puzzle a day.</strong> A 55-puzzle book is finished in under two months, and you'll look
+        forward to it.</li>
+        <li><strong>Weekend puzzles.</strong> Two or three on a slow Saturday morning works just as well if weekdays
+        are busy.</li>
+        <li><strong>Tie it to something you already do.</strong> After breakfast, with the evening news, on the
+        train, while the kettle boils: the book comes out at the same moment every day.</li>
+        <li><strong>Keep it where you sit.</strong> On the side table by your armchair, with a lamp and your glasses,
+        not on a bookshelf in another room.</li>
+        <li><strong>Mark your progress.</strong> Tick each finished puzzle in the contents or write the date at the
+        top of the page. Watching the ticks add up is half the fun.</li>
+      </ul>
+
+      <h2>Make it more fun</h2>
+      <ul>
+        <li><strong>Race a friend.</strong> Photocopy one page, set a timer and see who finds all the words first.</li>
+        <li><strong>Share it with a grandchild.</strong> One finds the words, the other circles them, and you swap
+        halfway.</li>
+        <li><strong>Read the extras.</strong> Many books have a fun fact, a picture or a short story beside each
+        puzzle. Read it before you start the grid.</li>
+        <li><strong>Color the pictures.</strong> If your book has illustrations, a few colored pencils turn a finished
+        page into a small keepsake.</li>
+      </ul>
+
+      <h2>When you reach the last page</h2>
+      <p>Write the date on the final puzzle and thank the person who gave you the book: a note, a call or a photo of
+      the finished page will mean more to them than you think. Then pass it on, keep it as a record of your winter, or
+      start another book in a theme you missed. Finishing one tends to make the next one easier.</p>
+
+      <h2>Free puzzles to warm up</h2>
+      <p>Not sure about the book yet, or waiting for the new year to start? Print our free winter word search and the
+      free hygge word search and try one this week. If you enjoy them, Cozy Christmas Word Search and Cozy Winter
+      Hygge Word Search have 55 large print puzzles each, Snowy Days Winter Word Search has 55 more about skiing,
+      stargazing and building snowmen, and
+      Jumbo Christmas Word Search for Seniors has 100 puzzles in 30 point print for easy reading.</p>
+
   - slug: christmas-with-older-relatives
     title: "Hosting Older Relatives for Christmas? How to Keep Everyone Comfortable and Included"
     description: >-
       Grandparents tired by noon, unable to hear over the noise or sitting alone while everyone rushes around? What
       makes Christmas hard for older guests, a comfort checklist for the house and the table, 8 ways to include them
       without wearing them out, a gentle plan for the day and free large print printables.
-    date: 2026-12-24
+    date: 2026-12-18
     topics: [Seniors & groups, Seasonal ideas]
     photos:
       - slot: hero

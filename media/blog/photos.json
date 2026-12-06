@@ -579,6 +579,31 @@
    "width": 1000
   }
  },
+ "got-a-puzzle-book-for-christmas": {
+  "hero": {
+   "file": "media/blog/got-a-puzzle-book-for-christmas-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/winter-landscape-snow-covered-trees-10317137/",
+   "pixabay_id": 10317137,
+   "puzzle": false,
+   "query": "snowy pine forest winter morning",
+   "user": "Wolfgang_Hasselmann",
+   "user_page": "https://pixabay.com/users/Wolfgang_Hasselmann-12114733/",
+   "wide": "media/blog/got-a-puzzle-book-for-christmas-hero-wide.jpg",
+   "width": 1000
+  },
+  "pace": {
+   "file": "media/blog/got-a-puzzle-book-for-christmas-pace.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/note-notepad-write-notebook-paper-3916497/",
+   "pixabay_id": 3916497,
+   "puzzle": false,
+   "query": "pencils notebook desk minimal",
+   "user": "JessBaileyDesign",
+   "user_page": "https://pixabay.com/users/JessBaileyDesign-7369896/",
+   "width": 1000
+  }
+ },
  "holiday-stress-puzzle-break": {
   "break": {
    "file": "media/blog/holiday-stress-puzzle-break-break.jpg",

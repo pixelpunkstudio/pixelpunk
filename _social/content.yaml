@@ -7148,7 +7148,7 @@ items:
   photo: hero
   kicker: Hosting older relatives
   items: []
-  start: '2026-12-24'
+  start: '2026-12-18'
   priority: 2
   until: '2026-12-22'
 - key: pin-christmas-with-older-relatives-2
@@ -7173,7 +7173,7 @@ items:
   - A rest after lunch
   - Presents and coloring
   - An early lift home
-  start: '2026-12-31'
+  start: '2026-12-20'
   priority: 2
   until: '2026-12-22'
 - key: pin-christmas-with-older-relatives-3
@@ -7199,7 +7199,7 @@ items:
     label: Coloring
   - page: nostalgic-christmas-coloring
     label: Nostalgic coloring
-  start: '2027-01-07'
+  start: '2026-12-22'
   priority: 2
   until: '2026-12-22'
 - key: ig-christmas-with-older-relatives
@@ -7227,6 +7227,102 @@ items:
     Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
 
     #christmaswithgrandparents #familychristmas #seniors #christmashosting #printables'
-  start: '2026-12-24'
+  start: '2026-12-18'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-got-a-puzzle-book-for-christmas
+  platform: pinterest
+  kind: article
+  book: got-a-puzzle-book-for-christmas
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/got-a-puzzle-book-for-christmas.html
+  title: How to Start It, Enjoy It and Actually Finish It
+  alt: Spruce trees heavy with snow on a hilltop under a soft pink and blue winter sky
+  description: 'A lovely puzzle book under the tree, then it sits on a shelf? Why gift puzzle books get left half
+    done, how to pick your first puzzle, simple ways to get unstuck, a pace that fits real life and what to do when
+    you reach the last page, with free printable puzzles to warm up. #puzzlebook #wordsearch #christmasgift #newyearhabits
+    #printables'
+  design: top
+  photo: hero
+  kicker: Got a puzzle book for Christmas?
+  items: []
+  start: '2026-12-27'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-got-a-puzzle-book-for-christmas-2
+  platform: pinterest
+  kind: article
+  book: got-a-puzzle-book-for-christmas
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/got-a-puzzle-book-for-christmas.html
+  title: Find a Pace That Fits Real Life
+  alt: Two sharpened pencils beside a stack of pastel notebooks on a white desk
+  description: 'A lovely puzzle book under the tree, then it sits on a shelf? Why gift puzzle books get left half
+    done, how to pick your first puzzle, simple ways to get unstuck, a pace that fits real life and what to do when
+    you reach the last page, with free printable puzzles to warm up. #puzzlebook #wordsearch #christmasgift #newyearhabits
+    #printables'
+  design: list
+  photo: pace
+  kicker: Puzzle book tips
+  items:
+  - One puzzle a day
+  - Weekend puzzles
+  - Tie it to something you already do
+  - Keep it where you sit
+  - Mark your progress
+  start: '2027-01-03'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-got-a-puzzle-book-for-christmas-3
+  platform: pinterest
+  kind: article
+  book: got-a-puzzle-book-for-christmas
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/got-a-puzzle-book-for-christmas.html
+  title: Free Printable Winter Word Search Puzzles
+  alt: Spruce trees heavy with snow on a hilltop under a soft pink and blue winter sky
+  description: 'A lovely puzzle book under the tree, then it sits on a shelf? Why gift puzzle books get left half
+    done, how to pick your first puzzle, simple ways to get unstuck, a pace that fits real life and what to do when
+    you reach the last page, with free printable puzzles to warm up. #puzzlebook #wordsearch #christmasgift #newyearhabits
+    #printables'
+  design: pages
+  photo: hero
+  kicker: Free puzzles to warm up
+  items: []
+  pages:
+  - page: winter-snowy-days
+    label: Winter
+  - page: cozy-winter-hygge
+    label: Hygge
+  - page: jumbo-christmas
+    label: Jumbo print
+  start: '2027-01-10'
+  priority: 2
+  until: '2026-12-22'
+- key: ig-got-a-puzzle-book-for-christmas
+  platform: instagram
+  kind: article carousel
+  book: got-a-puzzle-book-for-christmas
+  link: https://pixelpunkstudio.shop/got-a-puzzle-book-for-christmas.html
+  title: Got a Puzzle Book for Christmas? How to Start It, Enjoy It and Actually Finish It
+  headline: Is your new puzzle book still in its wrapping?
+  kicker: New on the blog
+  items:
+  - One puzzle a day
+  - Weekend puzzles
+  - Tie it to something you already do
+  - Keep it where you sit
+  - Mark your progress
+  list_title: A pace that fits real life
+  caption: 'It was a lovely gift, you meant to start it on Boxing Day, and now it is under a pile of wrapping paper
+    🎁
+
+    Our new article shows how to pick your first puzzle, get unstuck without giving up, find a pace that fits real
+    life and actually reach the last page.
+
+    Read it and print two free warm-up puzzles: link in bio 👉 pixelpunkstudio.shop
+
+    #puzzlebook #wordsearch #christmasgift #newyearhabits #printables'
+  start: '2026-12-27'
   priority: 2
   until: '2026-12-22'
