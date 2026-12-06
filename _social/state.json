@@ -3289,15 +3289,27 @@
     "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)"
   },
   "pin-got-a-puzzle-book-for-christmas": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-27T11:09:00-05:00",
+    "first_planned": "2026-12-27T11:09:00-05:00",
+    "approved": "article rule 2026-12-06T05:14:31-05:00"
   },
   "pin-got-a-puzzle-book-for-christmas-2": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-03T14:02:00-05:00",
+    "first_planned": "2027-01-03T14:02:00-05:00",
+    "approved": "article rule 2026-12-06T05:14:31-05:00"
   },
   "pin-got-a-puzzle-book-for-christmas-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-10T14:02:00-05:00",
+    "first_planned": "2027-01-10T14:02:00-05:00",
+    "approved": "article rule 2026-12-06T05:14:31-05:00"
   },
   "ig-got-a-puzzle-book-for-christmas": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-14T12:27:00-05:00",
+    "first_planned": "2027-01-14T12:27:00-05:00",
+    "approved": "article rule 2026-12-06T05:14:31-05:00"
   }
 }

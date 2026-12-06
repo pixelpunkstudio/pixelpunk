@@ -7248,7 +7248,7 @@ items:
   items: []
   start: '2026-12-27'
   priority: 2
-  until: '2026-12-22'
+  until: '2027-01-31'
 - key: pin-got-a-puzzle-book-for-christmas-2
   platform: pinterest
   kind: article
@@ -7272,7 +7272,7 @@ items:
   - Mark your progress
   start: '2027-01-03'
   priority: 2
-  until: '2026-12-22'
+  until: '2027-01-31'
 - key: pin-got-a-puzzle-book-for-christmas-3
   platform: pinterest
   kind: article
@@ -7298,7 +7298,7 @@ items:
     label: Jumbo print
   start: '2027-01-10'
   priority: 2
-  until: '2026-12-22'
+  until: '2027-01-31'
 - key: ig-got-a-puzzle-book-for-christmas
   platform: instagram
   kind: article carousel
@@ -7325,4 +7325,4 @@ items:
     #puzzlebook #wordsearch #christmasgift #newyearhabits #printables'
   start: '2026-12-27'
   priority: 2
-  until: '2026-12-22'
+  until: '2027-01-31'
