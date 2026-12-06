@@ -7132,3 +7132,101 @@ items:
   - media/social/tiktok/winter-dad-curling-fan-3.jpg
   start: '2027-01-04'
   until: '2027-01-06'
+- key: pin-christmas-with-older-relatives
+  platform: pinterest
+  kind: article
+  book: christmas-with-older-relatives
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/christmas-with-older-relatives.html
+  title: How to Keep Everyone Comfortable and Included at Christmas
+  alt: A wooden rocking chair with a knitted blanket beside a glowing fireplace decorated for Christmas
+  description: 'Grandparents tired by noon, unable to hear over the noise or sitting alone while everyone rushes
+    around? What makes Christmas hard for older guests, a comfort checklist for the house and the table, 8 ways
+    to include them without wearing them out, a gentle plan for the day and free large print printables. #christmaswithgrandparents
+    #familychristmas #seniors #christmashosting #printables'
+  design: top
+  photo: hero
+  kicker: Hosting older relatives
+  items: []
+  start: '2026-12-24'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-christmas-with-older-relatives-2
+  platform: pinterest
+  kind: article
+  book: christmas-with-older-relatives
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/christmas-with-older-relatives.html
+  title: A Gentle Christmas Day Plan for Older Guests
+  alt: A Christmas dinner table set with white plates, pine sprigs and softly glowing candles
+  description: 'Grandparents tired by noon, unable to hear over the noise or sitting alone while everyone rushes
+    around? What makes Christmas hard for older guests, a comfort checklist for the house and the table, 8 ways
+    to include them without wearing them out, a gentle plan for the day and free large print printables. #christmaswithgrandparents
+    #familychristmas #seniors #christmashosting #printables'
+  design: list
+  photo: table
+  kicker: Grandparents at Christmas
+  items:
+  - Arrive late morning
+  - A calm hour
+  - An early meal
+  - A rest after lunch
+  - Presents and coloring
+  - An early lift home
+  start: '2026-12-31'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-christmas-with-older-relatives-3
+  platform: pinterest
+  kind: article
+  book: christmas-with-older-relatives
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/christmas-with-older-relatives.html
+  title: Free Large Print Christmas Puzzles and Coloring Pages
+  alt: A wooden rocking chair with a knitted blanket beside a glowing fireplace decorated for Christmas
+  description: 'Grandparents tired by noon, unable to hear over the noise or sitting alone while everyone rushes
+    around? What makes Christmas hard for older guests, a comfort checklist for the house and the table, 8 ways
+    to include them without wearing them out, a gentle plan for the day and free large print printables. #christmaswithgrandparents
+    #familychristmas #seniors #christmashosting #printables'
+  design: pages
+  photo: hero
+  kicker: Free pages to share with grandparents
+  items: []
+  pages:
+  - page: jumbo-christmas
+    label: Jumbo print
+  - page: cozy-christmas-coloring
+    label: Coloring
+  - page: nostalgic-christmas-coloring
+    label: Nostalgic coloring
+  start: '2027-01-07'
+  priority: 2
+  until: '2026-12-22'
+- key: ig-christmas-with-older-relatives
+  platform: instagram
+  kind: article carousel
+  book: christmas-with-older-relatives
+  link: https://pixelpunkstudio.shop/christmas-with-older-relatives.html
+  title: Hosting Older Relatives for Christmas? How to Keep Everyone Comfortable and Included
+  headline: Is Grandma sitting alone again?
+  kicker: New on the blog
+  items:
+  - Arrive late morning
+  - A calm hour
+  - An early meal
+  - A rest after lunch
+  - Presents and coloring
+  - An early lift home
+  list_title: A gentle Christmas Day
+  caption: 'The kitchen is chaos, the kids are loud, and Grandpa is in the corner chair, smiling but not really
+    part of it 🎄
+
+    Our new article shows how to make the house and the table comfortable for older guests, 8 easy ways to include
+    them and a gentle plan for the whole day.
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #christmaswithgrandparents #familychristmas #seniors #christmashosting #printables'
+  start: '2026-12-24'
+  priority: 2
+  until: '2026-12-22'

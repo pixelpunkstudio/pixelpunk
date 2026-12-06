@@ -382,6 +382,31 @@
    "width": 1000
   }
  },
+ "christmas-with-older-relatives": {
+  "hero": {
+   "file": "media/blog/christmas-with-older-relatives-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/christmas-gifts-tradition-cozy-4139679/",
+   "pixabay_id": 4139679,
+   "puzzle": false,
+   "query": "rocking chair fireplace christmas",
+   "user": "KatrinDitrih",
+   "user_page": "https://pixabay.com/users/KatrinDitrih-12246980/",
+   "wide": "media/blog/christmas-with-older-relatives-hero-wide.jpg",
+   "width": 1000
+  },
+  "table": {
+   "file": "media/blog/christmas-with-older-relatives-table.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/table-christmas-the-ceremony-food-3838233/",
+   "pixabay_id": 3838233,
+   "puzzle": false,
+   "query": "christmas dinner table candles",
+   "user": "satynek",
+   "user_page": "https://pixabay.com/users/satynek-8757289/",
+   "width": 1000
+  }
+ },
  "christmas-word-search-games": {
   "hero": {
    "file": "media/blog/christmas-word-search-games-hero.jpg",

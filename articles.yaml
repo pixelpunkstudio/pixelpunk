@@ -15,11 +15,11 @@ articles:
       - slot: hero
         query: rocking chair fireplace christmas
         wide_focus: [0.5, 0.5]
-        alt: A wooden rocking chair with a knitted blanket beside a glowing fireplace decorated for Christmas
+        alt: A cream fireplace with a wreath and garland beside a decorated Christmas tree and wrapped presents
       - slot: table
         after: A gentle Christmas Day for older guests
         query: christmas dinner table candles
-        alt: A Christmas dinner table set with white plates, pine sprigs and softly glowing candles
+        alt: A Christmas table set with white plates, greenery, gold baubles and tall white candles
     related: [jumbo-christmas, cozy-christmas, cozy-christmas-coloring, nostalgic-christmas-coloring]
     printables: [free-printable-jumbo-christmas-word-search, free-printable-cardinal-christmas-coloring-page, free-printable-vintage-christmas-tv-coloring-page]
     social:
