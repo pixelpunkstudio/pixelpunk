@@ -1679,10 +1679,16 @@
     ]
   },
   "pin-christmas-coloring-color-choices-2": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-07T14:33:00-05:00",
     "first_planned": "2026-12-07T14:33:00-05:00",
-    "approved": "article rule 2026-11-09T05:31:08-05:00"
+    "approved": "article rule 2026-11-09T05:31:08-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027567565/",
+    "published_at": "2026-12-07T14:34-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books",
+      "Christmas Activities & Gift Ideas"
+    ]
   },
   "pin-christmas-coloring-color-choices-3": {
     "status": "scheduled",
