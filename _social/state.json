@@ -1805,10 +1805,12 @@
     "approved": "2026-11-09T18:08:19.468Z"
   },
   "ig-jumbo-grandma-small-print": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-07T12:01:00-05:00",
     "first_planned": "2026-12-07T12:01:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/Dgp6xZDiXaT/",
+    "published_at": "2026-12-07T12:01-05:00"
   },
   "pin-cozy-christmas-evening-for-me-scene": {
     "status": "published",
@@ -2566,10 +2568,12 @@
     "published_at": "2026-12-01T11:15-05:00"
   },
   "tt-cutefarm-waiting-for-christmas": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-07T11:54:00-05:00",
     "first_planned": "2026-12-07T11:54:00-05:00",
-    "approved": "2026-11-11T12:06:35"
+    "approved": "2026-11-11T12:06:35",
+    "url": "tiktok inbox draft p_inbox_url~v2.7716608422065801238 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-07T12:01-05:00"
   },
   "tt-cozy-christmas-mail-carrier": {
     "status": "scheduled",
