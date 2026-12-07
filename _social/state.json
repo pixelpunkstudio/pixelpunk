@@ -2435,10 +2435,17 @@
     "approved": "2026-11-09T18:08:19.468Z"
   },
   "pin-coloring-teen-exam-week-open": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-07T08:53:00-05:00",
     "first_planned": "2026-12-07T08:53:00-05:00",
-    "approved": "2026-11-09T18:08:19.468Z"
+    "approved": "2026-11-09T18:08:19.468Z",
+    "url": "https://www.pinterest.com/pin/1127166613027544971/",
+    "published_at": "2026-12-07T09:01-05:00",
+    "boards": [
+      "Cozy Activities for Adults",
+      "Christmas Activities & Gift Ideas",
+      "Large Print Activities for Seniors"
+    ]
   },
   "ig-coloring-teen-exam-week": {
     "status": "scheduled",
