@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt | Pixel Punk Studio</title>
+<meta name="description" content="Tired of Christmas activities that only show American traditions? Mummering, réveillon, H0H 0H0 and more Canadian Christmas traditions explained for kids, with a snow-day puzzle hunt to set up at home or in class and a free printable word search.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/christmas-traditions-canada-kids.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt | Pixel Punk Studio">
+<meta property="og:description" content="Tired of Christmas activities that only show American traditions? Mummering, réveillon, H0H 0H0 and more Canadian Christmas traditions explained for kids, with a snow-day puzzle hunt to set up at home or in class and a free printable word search.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/christmas-traditions-canada-kids.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/christmas-traditions-canada-kids-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt | Pixel Punk Studio">
+<meta name="twitter:description" content="Tired of Christmas activities that only show American traditions? Mummering, réveillon, H0H 0H0 and more Canadian Christmas traditions explained for kids, with a snow-day puzzle hunt to set up at home or in class and a free printable word search.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/christmas-traditions-canada-kids-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=2dcf5e53">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt", "description": "Tired of Christmas activities that only show American traditions? Mummering, réveillon, H0H 0H0 and more Canadian Christmas traditions explained for kids, with a snow-day puzzle hunt to set up at home or in class and a free printable word search.", "image": "https://pixelpunkstudio.shop/media/blog/christmas-traditions-canada-kids-hero.jpg", "url": "https://pixelpunkstudio.shop/christmas-traditions-canada-kids.html", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "keywords": "Seasonal ideas, Kids & coloring, Activity ideas", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt", "item": "https://pixelpunkstudio.shop/christmas-traditions-canada-kids.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#mummering-and-r-veillon-explained-for-kids">Mummering and réveillon, explained for kids</a></li><li><a href="#six-more-traditions-from-coast-to-coast">Six more traditions from coast to coast</a></li><li><a href="#set-up-a-snow-day-puzzle-hunt">Set up a snow-day puzzle hunt</a></li><li><a href="#christmas-in-canada-word-list">Christmas in Canada word list</a></li><li><a href="#make-it-work-at-home-or-in-class">Make it work at home or in class</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li><li><a href="christmas-in-india-classroom.html">Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable</a></li><li><a href="christmas-classroom-party-printables.html">Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a></li><li><a href="hot-summer-christmas-activities.html">Too Hot to Go Out on Christmas Day? Cool, Calm Indoor Activities for an Australian Summer Christmas</a></li><li><a href="make-printable-puzzles-last.html">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#seasonal-ideas">Seasonal ideas</a></nav>
+<h1 class="page left">Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/christmas-traditions-canada-kids-hero-wide.jpg" alt="A small log cabin at the edge of a snowy spruce forest" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/log-house-winter-forest-snow-6647128/" target="_blank" rel="noopener">LTapsaH / Pixabay</a></figcaption></figure>
+<p class="small left">December 7, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#mummering-and-r-veillon-explained-for-kids">Mummering and réveillon, explained for kids</a></li><li><a href="#six-more-traditions-from-coast-to-coast">Six more traditions from coast to coast</a></li><li><a href="#set-up-a-snow-day-puzzle-hunt">Set up a snow-day puzzle hunt</a></li><li><a href="#christmas-in-canada-word-list">Christmas in Canada word list</a></li><li><a href="#make-it-work-at-home-or-in-class">Make it work at home or in class</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+<p>Most Christmas worksheets and videos come from the United States: Thanksgiving turkeys, cookies for Santa and
+not much else. Canadian kids have traditions of their own, from masked visitors in Newfoundland to a feast after
+midnight in Quebec, and they are a lot of fun to learn about. Here they are explained simply for children, with a
+snow-day puzzle hunt you can set up at home or in the classroom in about 15 minutes, using paper, a pencil and a
+free printable word search.</p>
+
+<h2 id="mummering-and-r-veillon-explained-for-kids">Mummering and réveillon, explained for kids</h2>
+<p><strong>Mummering</strong> comes from Newfoundland and Labrador. During the twelve days of Christmas, after
+25 December, neighbours dress up in disguise: old coats worn inside out, pillowcases or lace curtains over their
+faces, boots on the wrong feet. They knock and ask, "Any mummers allowed in?" Inside, they dance and talk in silly
+voices while the family tries to guess who they are. Once someone is guessed, the mask comes off and everyone
+shares a treat. Kids love it because it is part dress-up, part guessing game.</p>
+<p><strong>Réveillon</strong> is a French-Canadian tradition, strongest in Quebec. After Midnight Mass on
+Christmas Eve, families come home and eat a big feast in the middle of the night, often until early morning.
+Favourite dishes are tourtière (a spiced meat pie), meatball stew, a bûche de Noël (a cake rolled to look like a
+log) and tarte au sucre, a sugar pie. For children, staying up that late is the best part.</p>
+
+<h2 id="six-more-traditions-from-coast-to-coast">Six more traditions from coast to coast</h2>
+<ul>
+  <li><strong>A letter to H0H 0H0:</strong> Canada Post gives Santa his own postal code, H0H 0H0, and volunteers
+  help him answer the letters children send to the North Pole.</li>
+  <li><strong>The Huron Carol:</strong> often called Canada's oldest Christmas song, it was written in the
+  Wendat (Huron) language in the 1640s and is still sung in schools today.</li>
+  <li><strong>A tree for Boston:</strong> every year since 1971, Nova Scotia sends a giant Christmas tree to
+  Boston to say thank you for the help the city sent after the Halifax Explosion of 1917.</li>
+  <li><strong>Belsnickels:</strong> in parts of Nova Scotia, costumed visitors called belsnickels come to the
+  door, ask whether the children have been good and hand out sweets.</li>
+  <li><strong>Twelve dishes:</strong> many Ukrainian Canadian families sit down to a meatless Christmas Eve
+  supper of twelve dishes, called Sviata Vechera, when the first star appears in the sky.</li>
+  <li><strong>The Santa Claus Parade:</strong> Toronto has held one since 1905, and towns across the country
+  have their own parades of floats, bands and lights.</li>
+</ul>
+
+<h2 id="set-up-a-snow-day-puzzle-hunt">Set up a snow-day puzzle hunt</h2>
+<p>A snow day, or a long afternoon in the holidays, is perfect for a treasure hunt where each clue is a word to
+find. It takes about 15 minutes to prepare.</p>
+<ol>
+  <li><strong>Print the word search:</strong> one free Christmas or winter word search per child or team.</li>
+  <li><strong>Pick six hiding places</strong> in the house or classroom, such as the boot tray, the fridge, the
+  bookshelf, the coat hooks, the window and the tree.</li>
+  <li><strong>Write six clue cards,</strong> each naming a word from the puzzle and a place: "Find MITTENS, then
+  look by the boots."</li>
+  <li><strong>Hide the cards in order,</strong> so each one leads to the next, and give the children the first
+  card with their puzzle.</li>
+  <li><strong>Circle each word before moving on,</strong> so nobody runs ahead and the puzzle gets solved along the
+  way.</li>
+  <li><strong>End with a small prize</strong> behind the last card: a candy cane, a sticker or a coloring page for
+  everyone, not just the fastest.</li>
+</ol>
+<figure class="photo tall"><img src="media/blog/christmas-traditions-canada-kids-hunt.jpg" alt="A pair of striped knitted mittens beside a pile of snowballs in fresh snow" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/mittens-snowballs-snowball-fight-8508885/" target="_blank" rel="noopener">JillWellington / Pixabay</a></figcaption></figure>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="christmas-in-canada-word-list">Christmas in Canada word list</h2>
+<p>Use these for the clue cards, a spelling game, or a word search the children build themselves with our
+<a href="make-your-own-word-search.html">free word search maker</a>: MUMMERS, REVEILLON, TOURTIERE, SUGAR PIE,
+MAPLE, TOQUE, MITTENS, TOBOGGAN, SNOWSHOE, SKATES, HOCKEY, CAROLS, PARADE, BELSNICKEL, NORTH POLE, SANTA,
+LANTERN, SNOWFALL. For younger children, choose eight short words and print them in large letters.</p>
+
+<h2 id="make-it-work-at-home-or-in-class">Make it work at home or in class</h2>
+<ul>
+  <li><strong>Hold a mummers' guessing game:</strong> children take turns hiding behind a blanket and talking in
+  a funny voice while the others guess who it is. No costumes needed.</li>
+  <li><strong>Have a mini réveillon breakfast</strong> instead of a midnight feast: a slice of sugar pie or toast
+  with maple syrup, at home only, and check allergies before any food in class.</li>
+  <li><strong>Write to Santa together:</strong> each child writes or draws a letter, and the class addresses the
+  envelopes to Santa Claus, North Pole, H0H 0H0, Canada.</li>
+  <li><strong>Ask families to share:</strong> some children may celebrate in January, with twelve dishes, or not
+  at all. Invite them to tell the class about their own winter traditions, and never put anyone on the spot.</li>
+</ul>
+
+<h2 id="print-the-free-pages">Print the free pages</h2>
+<p>Our free large print Christmas word search is ready to print for the hunt, with its answer key on the second
+page, and the winter word search makes a good second round for older children. The cardinal Christmas coloring
+page is a calm prize for the end. Print as many copies as your family or class needs. For a whole season of snow
+days, Cozy Christmas Word Search and Winter Snowy Days Word Search have plenty more puzzles, and Cute Bug Days
+Coloring Book suits the youngest.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="printable-puzzle-gift.html"><small>← Older</small>Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a><span></span></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#mummering-and-r-veillon-explained-for-kids">Mummering and réveillon, explained for kids</a></li><li><a href="#six-more-traditions-from-coast-to-coast">Six more traditions from coast to coast</a></li><li><a href="#set-up-a-snow-day-puzzle-hunt">Set up a snow-day puzzle hunt</a></li><li><a href="#christmas-in-canada-word-list">Christmas in Canada word list</a></li><li><a href="#make-it-work-at-home-or-in-class">Make it work at home or in class</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li><li><a href="christmas-in-india-classroom.html">Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable</a></li><li><a href="christmas-classroom-party-printables.html">Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a></li><li><a href="hot-summer-christmas-activities.html">Too Hot to Go Out on Christmas Day? Cool, Calm Indoor Activities for an Australian Summer Christmas</a></li><li><a href="make-printable-puzzles-last.html">How to Print Puzzles So They Last: Paper, Sheet Protectors and Dry-Erase Tricks</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-christmas-word-search.html">
+  <img src="media/printables/christmas-word-search.jpg" alt="Free Printable Christmas Word Search for Adults (Large Print)" loading="lazy">
+  <span>Christmas Word Search</span>
+</a>
+<a class="printable" href="free-printable-winter-word-search.html">
+  <img src="media/printables/winter-snowy-days.jpg" alt="Free Printable Winter Word Search for Adults (Large Print)" loading="lazy">
+  <span>Winter Word Search</span>
+</a>
+<a class="printable" href="free-printable-cardinal-christmas-coloring-page.html">
+  <img src="media/printables/cozy-christmas-coloring.jpg" alt="Free Printable Cardinal Christmas Coloring Page for Adults (Bold and Easy)" loading="lazy">
+  <span>Cardinals Christmas Coloring Page</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="snowy-days-winter-word-search.html"><img src="covers/winter-snowy-days.jpg" alt="Cover of Snowy Days Winter Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="snowy-days-winter-word-search.html">Snowy Days Winter Word Search</a></h3><p>55 winter activity puzzles, from building snowmen to sipping hot cocoa</p><a class="btn" href="https://www.amazon.com/dp/B0DS9SG35T?maas=maas_adg_EEC7FB48897DEDC006B3141921C0A054_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cute-bug-days-coloring-book.html"><img src="covers/cute-bug-days.jpg" alt="Cover of Cute Bug Days Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cute-bug-days-coloring-book.html">Cute Bug Days Coloring Book</a></h3><p>50 cute bugs and insects to color, with a fun fact on every page</p><a class="btn" href="https://www.amazon.com/dp/B0HNTC7ZBX?maas=maas_adg_FDB5427D858CB9934AC12DB09F648D26_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="jumbo-christmas-word-search-for-seniors.html"><img src="covers/jumbo-christmas.jpg" alt="Cover of Jumbo Christmas Word Search for Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="jumbo-christmas-word-search-for-seniors.html">Jumbo Christmas Word Search for Seniors</a></h3><p>100 extra large print Christmas puzzles in font size 30, with a fun fact beside every puzzle</p><a class="btn" href="https://www.amazon.com/dp/B0HPL7DGYX?maas=maas_adg_63FE62C1DFEACA62DA22BA153CA3CA29_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
