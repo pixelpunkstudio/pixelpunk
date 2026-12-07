@@ -2658,10 +2658,16 @@
     "published_at": "2026-12-05T12:15-05:00"
   },
   "pin-hot-summer-christmas-activities": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-07T18:12:00-05:00",
     "first_planned": "2026-12-07T18:12:00-05:00",
-    "approved": "article rule 2026-11-13T05:45:36-05:00"
+    "approved": "article rule 2026-11-13T05:45:36-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027581467/",
+    "published_at": "2026-12-07T18:15-05:00",
+    "boards": [
+      "Kids Coloring & Activity Books",
+      "Christmas Activities & Gift Ideas"
+    ]
   },
   "pin-hot-summer-christmas-activities-2": {
     "status": "scheduled",
