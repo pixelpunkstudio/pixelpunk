@@ -2787,10 +2787,15 @@
     "approved": "article rule 2026-11-16T07:30:21-05:00"
   },
   "pin-printable-puzzle-gift": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-06T20:31:00-05:00",
     "first_planned": "2026-12-06T20:31:00-05:00",
-    "approved": "article rule 2026-11-16T07:30:21-05:00"
+    "approved": "article rule 2026-11-16T07:30:21-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613027510539/",
+    "published_at": "2026-12-06T20:31-05:00",
+    "boards": [
+      "Cozy Activities for Adults"
+    ]
   },
   "pin-printable-puzzle-gift-2": {
     "status": "scheduled",
