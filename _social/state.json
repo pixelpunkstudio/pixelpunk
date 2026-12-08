@@ -3103,10 +3103,12 @@
     "published_at": "2026-12-07T12:01-05:00"
   },
   "tt-cozy-christmas-mail-carrier": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-08T11:59:00-05:00",
     "first_planned": "2026-12-08T11:59:00-05:00",
-    "approved": "2026-11-11T12:58:04"
+    "approved": "2026-11-11T12:58:04",
+    "url": "tiktok inbox draft p_inbox_url~v2.7716979408653027350 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-08T12:01-05:00"
   },
   "pin-christmas-around-the-world-quiz": {
     "status": "published",
