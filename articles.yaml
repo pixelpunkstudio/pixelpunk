@@ -3,6 +3,115 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: little-christmas-ireland
+    title: "Little Christmas (Nollaig na mBan) on 6 January: Calm Ways to Treat the Women Who Did All the Work"
+    description: >-
+      After weeks of shopping, cooking and hosting, the women of the family are worn out. What Nollaig na mBan
+      (Women's Christmas) is, why it still matters, 10 calm ways to give them a real day off on 6 January, a simple
+      plan for the day and free printable puzzles for a slow afternoon.
+    date: 2026-12-29
+    topics: [Seasonal ideas, Activity ideas]
+    photos:
+      - slot: hero
+        query: ireland coast winter
+        wide_focus: [0.5, 0.5]
+        alt: Green Irish cliffs dropping into a turquoise sea with white waves, and hills fading into the distance
+      - slot: plan
+        after: A simple plan for 6 January
+        query: candles window evening
+        alt: A quiet rustic living room with a cushioned sofa, white curtains and candles glowing on a wooden table
+    related: [cozy-winter-hygge, cozy-christmas-coloring, nostalgic-christmas-coloring, jumbo-christmas]
+    printables: [free-printable-christmas-word-search, free-printable-hygge-word-search, free-printable-vintage-christmas-tv-coloring-page]
+    social:
+      tags: "#nollaignamban #womenschristmas #littlechristmas #ireland #printables"
+      pins:
+        - {photo: hero, design: top, kicker: "Nollaig na mBan, 6 January", headline: "Calm Ways to Treat the Women Who Did All the Work"}
+        - {photo: plan, design: list, kicker: "Women's Christmas", headline: "A Simple Plan for 6 January", from: "A simple plan for 6 January"}
+        - design: pages
+          kicker: Free puzzles for a day off
+          headline: "Free Puzzles and Coloring Pages for Women's Christmas"
+          pages: [{page: cozy-winter-hygge, label: Hygge}, {page: cozy-christmas-coloring, label: Coloring}, {page: jumbo-christmas, label: Big print}]
+      instagram:
+        headline: Who did all the work this Christmas?
+        list_title: A simple plan for 6 January
+        from: "A simple plan for 6 January"
+        caption: |-
+          She shopped, cooked, wrapped and hosted for weeks. On 6 January, Nollaig na mBan, it's her turn to put her feet up ✨
+          Our new article explains Women's Christmas, with 10 calm ways to give the women in your family a real day off and a simple plan for the day.
+          Read it and print the free puzzles: link in bio 👉 pixelpunkstudio.shop
+          #nollaignamban #womenschristmas #littlechristmas #ireland #printables
+    body: |
+      <p>By the first week of January, the house has gone quiet, but someone is still tired. For weeks she wrote the
+      card list, bought the presents, planned the dinner, peeled the potatoes, changed the beds for visitors and
+      remembered who doesn't eat what. In many families that someone is a mother, a grandmother, an aunt or a big
+      sister. In Ireland there is a day set aside just for her: Nollaig na mBan, Women's Christmas, on 6 January. It
+      is the perfect excuse to say thank you properly and give her a real day off.</p>
+
+      <h2>What is Nollaig na mBan?</h2>
+      <p>6 January is the Feast of the Epiphany, and in Ireland it is also called Little Christmas. It traditionally
+      marks the end of the Christmas season, and many families take the decorations down around this day. The Irish
+      name, Nollaig na mBan, means "Women's Christmas". The custom is simple: after doing most of the work over the
+      holidays, the women of the house rest, and the men and children take over the cooking and the chores. Women
+      often meet up with sisters, friends and neighbours for a treat and a long chat. The tradition has always been
+      strongest in Cork and Kerry, and in recent years it has come back all over the country, with gatherings,
+      charity lunches and quiet nights in.</p>
+
+      <h2>Why it still matters</h2>
+      <p>Even in families where the work is shared more than it used to be, the planning and remembering often still
+      fall on one person. Nollaig na mBan is not about a big gesture. It is a chance to notice that work, say thank
+      you out loud and let her switch off for a day, without her having to organise her own treat.</p>
+
+      <h2>10 calm ways to treat her on 6 January</h2>
+      <ol>
+        <li><strong>A real lie-in.</strong> Keep the house quiet in the morning, and let her get up when she wants,
+        not when the children do.</li>
+        <li><strong>Breakfast made by someone else.</strong> Toast, a boiled egg or a fry, made and cleared away by
+        the rest of the family. Children love being in charge of the menu card.</li>
+        <li><strong>The family takes down the decorations.</strong> It is the traditional day for it, and doing it
+        without her is a gift in itself. Label the boxes so she won't have to sort them next year.</li>
+        <li><strong>A handwritten thank-you card.</strong> Each person writes one thing she did this Christmas that
+        made it special. It costs nothing and is often kept for years.</li>
+        <li><strong>An afternoon with her friends.</strong> Offer to drive, mind the children or pay for a treat so
+        she can meet her sisters or friends, the way Women's Christmas has always been celebrated.</li>
+        <li><strong>A quiet puzzle hour.</strong> A comfortable chair, good light, a sharp pencil and a few word
+        searches she can do at her own pace, with nobody asking her for anything.</li>
+        <li><strong>A coloring break.</strong> A cozy coloring page and a tin of pencils is a lovely way to sit still
+        and let the mind wander after a busy season.</li>
+        <li><strong>A walk she chooses.</strong> The beach, the woods or a loop around the town, at her pace, with
+        whoever she wants along, or nobody at all.</li>
+        <li><strong>Dinner without her.</strong> The family plans, cooks and serves dinner, then does every bit of the
+        washing up. Keep it simple: soup and brown bread counts.</li>
+        <li><strong>An early night, guilt free.</strong> A warm bath, a book or a film she picks, and the promise
+        that the kitchen will be clean in the morning.</li>
+      </ol>
+
+      <h2>A simple plan for 6 January</h2>
+      <ol>
+        <li><strong>A slow morning</strong> with a lie-in and breakfast brought to her.</li>
+        <li><strong>The decorations come down</strong> while she stays out of it, or watches from the sofa.</li>
+        <li><strong>An afternoon out</strong> with her friends or sisters, or a walk on her own.</li>
+        <li><strong>A quiet hour</strong> with puzzles or coloring, phone on silent.</li>
+        <li><strong>Dinner made and cleared</strong> by the family, then an early night.</li>
+      </ol>
+
+      <h2>Make it work for every family</h2>
+      <ul>
+        <li><strong>Little ones:</strong> they can make the card, set the table and draw her a "day off"
+        certificate.</li>
+        <li><strong>Older kids and teens:</strong> put them in charge of one meal and the decoration boxes.</li>
+        <li><strong>Grandmothers:</strong> often the ones who did the most, for the longest. Bring the treat to her
+        if she can't go out, and stay for a chat and a puzzle.</li>
+        <li><strong>Living alone:</strong> treat yourself. Invite a friend, plan a walk or set aside an afternoon
+        for your own quiet hour. You did the work too.</li>
+      </ul>
+
+      <h2>Print the free puzzles</h2>
+      <p>Print a few pages before the day so they are ready on the table: our free Christmas word search, the hygge
+      word search for a slow afternoon and the vintage Christmas TV coloring page. They are made for US Letter paper;
+      on A4, choose "Fit" in the print settings. For a gift that lasts beyond 6 January, Cozy Winter Hygge Word Search,
+      Cozy Christmas Coloring Book, Nostalgic Christmas Coloring Book and Jumbo Christmas Word Search for Seniors have
+      dozens more calm pages to enjoy at her own pace.</p>
+
   - slug: got-a-puzzle-book-for-christmas
     title: "Got a Puzzle Book for Christmas? How to Start It, Enjoy It and Actually Finish It"
     description: >-

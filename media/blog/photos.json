@@ -751,6 +751,31 @@
    "width": 1000
   }
  },
+ "little-christmas-ireland": {
+  "hero": {
+   "file": "media/blog/little-christmas-ireland-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/coast-ireland-cliff-sea-waves-bay-264839/",
+   "pixabay_id": 264839,
+   "puzzle": false,
+   "query": "ireland coast winter",
+   "user": "AndreasAux",
+   "user_page": "https://pixabay.com/users/AndreasAux-148268/",
+   "wide": "media/blog/little-christmas-ireland-hero-wide.jpg",
+   "width": 1000
+  },
+  "plan": {
+   "file": "media/blog/little-christmas-ireland-plan.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/",
+   "pixabay_id": 10505991,
+   "puzzle": false,
+   "query": "candles window evening",
+   "user": "ahmetyuksek",
+   "user_page": "https://pixabay.com/users/ahmetyuksek-45995253/",
+   "width": 1000
+  }
+ },
  "make-printable-puzzles-last": {
   "hero": {
    "file": "media/blog/make-printable-puzzles-last-hero.jpg",

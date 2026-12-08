@@ -7326,3 +7326,99 @@ items:
   start: '2026-12-27'
   priority: 2
   until: '2027-01-31'
+- key: pin-little-christmas-ireland
+  platform: pinterest
+  kind: article
+  book: little-christmas-ireland
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/little-christmas-ireland.html
+  title: Calm Ways to Treat the Women Who Did All the Work
+  alt: A rugged Irish coastline with green cliffs and a calm grey sea under a soft winter sky
+  description: 'After weeks of shopping, cooking and hosting, the women of the family are worn out. What Nollaig
+    na mBan (Women''s Christmas) is, why it still matters, 10 calm ways to give them a real day off on 6 January,
+    a simple plan for the day and free printable puzzles for a slow afternoon. #nollaignamban #womenschristmas #littlechristmas
+    #ireland #printables'
+  design: top
+  photo: hero
+  kicker: Nollaig na mBan, 6 January
+  items: []
+  start: '2026-12-29'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-little-christmas-ireland-2
+  platform: pinterest
+  kind: article
+  book: little-christmas-ireland
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/little-christmas-ireland.html
+  title: A Simple Plan for 6 January
+  alt: Lit candles glowing on a windowsill on a dark winter evening
+  description: 'After weeks of shopping, cooking and hosting, the women of the family are worn out. What Nollaig
+    na mBan (Women''s Christmas) is, why it still matters, 10 calm ways to give them a real day off on 6 January,
+    a simple plan for the day and free printable puzzles for a slow afternoon. #nollaignamban #womenschristmas #littlechristmas
+    #ireland #printables'
+  design: list
+  photo: plan
+  kicker: Women's Christmas
+  items:
+  - A slow morning
+  - The decorations come down
+  - An afternoon out
+  - A quiet hour
+  - Dinner made and cleared
+  start: '2027-01-05'
+  priority: 2
+  until: '2026-12-22'
+- key: pin-little-christmas-ireland-3
+  platform: pinterest
+  kind: article
+  book: little-christmas-ireland
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/little-christmas-ireland.html
+  title: Free Puzzles and Coloring Pages for Women's Christmas
+  alt: A rugged Irish coastline with green cliffs and a calm grey sea under a soft winter sky
+  description: 'After weeks of shopping, cooking and hosting, the women of the family are worn out. What Nollaig
+    na mBan (Women''s Christmas) is, why it still matters, 10 calm ways to give them a real day off on 6 January,
+    a simple plan for the day and free printable puzzles for a slow afternoon. #nollaignamban #womenschristmas #littlechristmas
+    #ireland #printables'
+  design: pages
+  photo: hero
+  kicker: Free puzzles for a day off
+  items: []
+  pages:
+  - page: cozy-winter-hygge
+    label: Hygge
+  - page: cozy-christmas-coloring
+    label: Coloring
+  - page: jumbo-christmas
+    label: Big print
+  start: '2027-01-12'
+  priority: 2
+  until: '2026-12-22'
+- key: ig-little-christmas-ireland
+  platform: instagram
+  kind: article carousel
+  book: little-christmas-ireland
+  link: https://pixelpunkstudio.shop/little-christmas-ireland.html
+  title: 'Little Christmas (Nollaig na mBan) on 6 January: Calm Ways to Treat the Women Who Did All the Work'
+  headline: Who did all the work this Christmas?
+  kicker: New on the blog
+  items:
+  - A slow morning
+  - The decorations come down
+  - An afternoon out
+  - A quiet hour
+  - Dinner made and cleared
+  list_title: A simple plan for 6 January
+  caption: 'She shopped, cooked, wrapped and hosted for weeks. On 6 January, Nollaig na mBan, it''s her turn to
+    put her feet up ✨
+
+    Our new article explains Women''s Christmas, with 10 calm ways to give the women in your family a real day off
+    and a simple plan for the day.
+
+    Read it and print the free puzzles: link in bio 👉 pixelpunkstudio.shop
+
+    #nollaignamban #womenschristmas #littlechristmas #ireland #printables'
+  start: '2026-12-29'
+  priority: 2
+  until: '2026-12-22'
