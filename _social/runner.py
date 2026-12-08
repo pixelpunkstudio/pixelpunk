@@ -12,7 +12,8 @@ TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN.
 
     python _social/runner.py            publish what is due (and re-plan what was missed)
     python _social/runner.py --check    connections only, nothing published
-    python _social/runner.py --boards   save published pins to topic boards they are missing (--dry: list only)
+    python _social/runner.py --boards   save up to 2 published pins to topic boards they miss (--dry: list only);
+                                        new pins are no longer saved there automatically (TOPIC_SAVES)
 """
 from __future__ import annotations
 
@@ -37,11 +38,16 @@ TZ = ZoneInfo("America/New_York")
 # A daily cap, hours apart, a book not twice in a row (same ideas as the Big Bang Pixels scheduler). New York hours,
 # picked to fall in the afternoon and evening in Switzerland.
 RULES = {
-    "pinterest": {"times": ["14", "11", "8", "17", "20"], "per_day": 5, "gap_hours": 3, "same_book_days": 4},
+    # Pinterest stopped showing our pins 20 Nov to 6 Dec 2026 after days of 4 to 5 pins plus instant extra-board saves
+    # through the API; since 2026-12-08 (user): at most 2 pins a day, 5+ hours apart, one book's pins on different days.
+    "pinterest": {"times": ["14", "8", "20", "11", "17"], "per_day": 2, "gap_hours": 5, "same_book_days": 4},
     "instagram": {"times": ["12", "9", "13"], "per_day": 1, "gap_hours": 4, "same_book_days": 6, "every_days": 1},
     # inbox drafts: they land in the Swiss afternoon (11:00 NY = 17:00 CH) so the user can post them that evening
     "tiktok": {"times": ["11", "10", "12"], "per_day": 1, "gap_hours": 4, "same_book_days": 2, "every_days": 1},
 }
+# Saving each new pin to 2 more topic boards within seconds (API) is the suspected trigger of the Nov-Dec 2026 hold,
+# so it is off (user, 2026-12-08); `--boards` still does it by hand, a few at a time. The bot no longer creates boards.
+TOPIC_SAVES = False
 GRACE = dt.timedelta(hours=8)  # a slot found this late is still published, late; later = missed (GitHub runs can be ~7 h apart)
 LATE_SECOND = dt.timedelta(hours=1)  # a second due item this late goes out in the same run (catch-up after slow runs)
 LOCAL_NAMES = {"PINTEREST_APP_ID": "PINTEREST_PPS_APP_ID", "PINTEREST_APP_SECRET": "PINTEREST_PPS_APP_SECRET",
@@ -282,15 +288,15 @@ def topic_boards(it: dict) -> list[str]:
 
 
 def board_id(name: str) -> str:
-    """The board's id, creating it (public, with its description) when missing; an empty description is filled."""
+    """The board's id; an empty description is filled. A missing board is an error: boards are made by hand in
+    Pinterest since 2026-12-08 (the bot creating boards was part of the burst before the Nov-Dec 2026 hold)."""
     if not _boards:
         for b in pin_call("GET", "/boards", params={"page_size": 100}).get("items", []):
             _boards[b["name"]] = b
     b = _boards.get(name)
     desc = BOARD_INFO.get(name, "")
     if not b:
-        b = _boards[name] = pin_call("POST", "/boards", json={"name": name, "description": desc, "privacy": "PUBLIC"})
-        log(f"board created: {name}")
+        raise RuntimeError(f"board '{name}' does not exist on Pinterest: create it by hand first")
     elif desc and not b.get("description"):
         b["description"] = desc
         pin_call("PATCH", f"/boards/{b['id']}", json={"description": desc})
@@ -437,7 +443,7 @@ def run() -> bool:
             except Exception as e:
                 s.update(status="failed", error=str(e)[:300])
                 log(f"FAILED {k}: {str(e)[:200]}")
-            if platform == "pinterest" and s["status"] == "published":
+            if platform == "pinterest" and s["status"] == "published" and TOPIC_SAVES:
                 save_to_topics(its[k], s)
             changed = True
     if changed:
@@ -462,10 +468,11 @@ def check():
     print("scheduled:", sum(1 for s in st.values() if s.get("status") == "scheduled"))
 
 
-def fill_boards(dry: bool) -> bool:
-    """Published pins that are not on all their topic boards yet: saves them there (dry: only lists them)."""
+def fill_boards(dry: bool, limit: int = 2) -> bool:
+    """Published pins that are not on all their topic boards yet: saves them there (dry: only lists them). By hand
+    only, and at most `limit` pins a run (default 2), so it never becomes a burst again."""
     st, its = load_state(), items()
-    changed = False
+    changed, done_pins = False, 0
     for k, s in st.items():
         it = its.get(k, {})
         if it.get("platform") != "pinterest" or s.get("status") != "published" or not s.get("url"):
@@ -473,7 +480,8 @@ def fill_boards(dry: bool) -> bool:
         todo = [b for b in topic_boards(it) if b not in s.get("boards", [it["board"]])]
         if todo:
             print(k, "->", ", ".join(todo))
-            if not dry:
+            if not dry and done_pins < limit:
+                done_pins += 1
                 save_to_topics(it, s)
                 changed = True
     if changed:
