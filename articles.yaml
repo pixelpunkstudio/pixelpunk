@@ -10,6 +10,7 @@ articles:
       (Women's Christmas) is, why it still matters, 10 calm ways to give them a real day off on 6 January, a simple
       plan for the day and free printable puzzles for a slow afternoon.
     date: 2026-12-29
+    hold: true  # written; waits (one article a week since 2026-12-08)
     topics: [Seasonal ideas, Activity ideas]
     photos:
       - slot: hero
@@ -119,6 +120,7 @@ articles:
       pick your first puzzle, simple ways to get unstuck, a pace that fits real life and what to do when you reach the
       last page, with free printable puzzles to warm up.
     date: 2026-12-27
+    hold: true  # written; waits (one article a week since 2026-12-08)
     topics: [Puzzle tips, Seasonal ideas]
     photos:
       - slot: hero
@@ -244,6 +246,7 @@ articles:
       makes Christmas hard for older guests, a comfort checklist for the house and the table, 8 ways to include them
       without wearing them out, a gentle plan for the day and free large print printables.
     date: 2026-12-18
+    hold: true  # written; waits (one article a week since 2026-12-08)
     topics: [Seniors & groups, Seasonal ideas]
     photos:
       - slot: hero
@@ -385,6 +388,7 @@ articles:
       midnight for your family, a calm countdown plan hour by hour, ideas for every age from toddlers to teens, and
       free printable puzzles for the quiet hours.
     date: 2026-12-21
+    hold: true  # written; waits (one article a week since 2026-12-08)
     topics: [Seasonal ideas, Activity ideas, Kids & coloring]
     photos:
       - slot: hero
@@ -500,7 +504,7 @@ articles:
       School just closed for snow and you have a whole day to fill, maybe with work to do as well? A snow day box to
       pack ahead, a simple plan hour by hour, five snow experiments on a tray, tips for working from home and for a
       power cut, and free printable puzzles and coloring pages for the quiet hour.
-    date: 2026-12-19
+    date: 2027-01-06
     topics: [Activity ideas, Kids & coloring, Seasonal ideas]
     photos:
       - slot: hero
@@ -634,7 +638,7 @@ articles:
       By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas afternoon
       goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy squabbles
       and free printable Christmas puzzles and coloring pages.
-    date: 2026-12-17
+    date: 2026-12-23
     topics: [Seasonal ideas, Activity ideas, Kids & coloring]
     photos:
       - slot: hero
@@ -762,6 +766,7 @@ articles:
       to take a 10-minute puzzle break that really feels like a pause, when to fit it in, and free word search,
       sudoku and coloring pages to keep beside you until Christmas.
     date: 2026-12-15
+    hold: true  # written; waits (one article a week since 2026-12-08)
     topics: [Puzzle tips, Seasonal ideas, Activity ideas]
     photos:
       - slot: hero
@@ -872,7 +877,7 @@ articles:
       Your teen won't touch anything that looks like a kids' worksheet, and the phone hasn't left their hand since
       school let out? Why puzzles feel babyish to teens, what makes them feel grown-up, 8 puzzle challenges teens
       actually enjoy and free printable word searches and sudoku to start with.
-    date: 2026-12-13
+    date: 2026-12-30
     topics: [Activity ideas, Seasonal ideas, Puzzle tips]
     photos:
       - slot: hero
@@ -981,7 +986,7 @@ articles:
       Christmas Eve bedtime and the kids are bouncing off the walls? A calm evening plan from dinner to lights out,
       7 quiet games that turn the excitement into something gentle, what to say to "Is it morning yet?" and free
       printable pages for the last hour before bed.
-    date: 2026-12-11
+    date: 2026-12-16
     topics: [Seasonal ideas, Kids & coloring, Activity ideas]
     photos:
       - slot: hero
@@ -1099,6 +1104,7 @@ articles:
       squabbles? 10 lazy, screen-free Boxing Day ideas for all ages, a simple plan for the day, and free printable
       puzzles to keep three generations happy.
     date: 2026-12-10
+    hold: true  # written; waits (one article a week since 2026-12-08)
     topics: [Seasonal ideas, Activity ideas]
     photos:
       - slot: hero

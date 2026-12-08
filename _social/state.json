@@ -1819,7 +1819,7 @@
   },
   "pin-christmas-coloring-color-choices-3": {
     "status": "scheduled",
-    "when": "2026-12-18T14:02:00-05:00",
+    "when": "2026-12-13T14:01:00-05:00",
     "first_planned": "2026-12-14T14:02:00-05:00",
     "approved": "article rule 2026-11-09T05:31:08-05:00",
     "history": [
@@ -1832,6 +1832,10 @@
         "replanned": "2026-12-14T08:02:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2026-12-18T14:02:00-05:00"
+      },
+      {
+        "swapped": "2026-12-08",
+        "why": "article re-dated (one a week)"
       }
     ],
     "moves": 2
@@ -3747,7 +3751,7 @@
   },
   "pin-christmas-eve-quiet-games": {
     "status": "scheduled",
-    "when": "2026-12-13T14:01:00-05:00",
+    "when": "2026-12-18T14:02:00-05:00",
     "first_planned": "2026-12-17T08:01:00-05:00",
     "approved": "article rule 2026-11-20T05:02:40-05:00",
     "history": [
@@ -3760,6 +3764,10 @@
         "replanned": "2026-12-11T14:01:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2026-12-13T14:01:00-05:00"
+      },
+      {
+        "swapped": "2026-12-08",
+        "why": "article re-dated (one a week)"
       }
     ],
     "moves": 2
@@ -3800,7 +3808,7 @@
     "approved": "article rule 2026-11-20 (hand-placed before the holiday)"
   },
   "pin-boxing-day-at-home": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-25T09:22:00-05:00",
     "first_planned": "2026-12-14T20:23:00-05:00",
     "approved": "article rule 2026-11-20T05:01:43-05:00",
@@ -3820,7 +3828,8 @@
         "why": "Boxing Day pin before 26 Dec"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-boxing-day-at-home-2": {
     "status": "stopped",
@@ -3853,7 +3862,7 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-boxing-day-at-home": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-26T12:01:00-05:00",
     "first_planned": "2027-01-01T12:32:00-05:00",
     "approved": "article rule 2026-11-20T05:01:43-05:00",
@@ -3864,7 +3873,8 @@
         "to": "2026-12-26T12:01:00-05:00",
         "why": "swap for ig-christmas-with-older-relatives"
       }
-    ]
+    ],
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-puzzles-for-teens-winter-break": {
     "status": "scheduled",
@@ -3917,7 +3927,7 @@
   },
   "ig-puzzles-for-teens-winter-break": {
     "status": "scheduled",
-    "when": "2026-12-17T12:15:00-05:00",
+    "when": "2027-01-02T12:37:00-05:00",
     "first_planned": "2027-01-07T12:46:00-05:00",
     "approved": "article rule 2026-11-22T05:04:18-05:00 | swapped 2026-11-22 (user OK): teens article post into December"
   },
@@ -3976,7 +3986,7 @@
     "approved": "2026-11-23T10:59:05"
   },
   "pin-holiday-stress-puzzle-break": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-10T14:51:00-05:00",
     "first_planned": "2026-12-18T20:51:00-05:00",
     "approved": "article rule 2026-11-25T04:55:15-05:00",
@@ -3992,7 +4002,8 @@
         "moved_to": "2027-01-10T14:51:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-holiday-stress-puzzle-break-2": {
     "status": "stopped",
@@ -4025,10 +4036,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-holiday-stress-puzzle-break": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-08T12:16:00-05:00",
     "first_planned": "2027-01-08T12:16:00-05:00",
-    "approved": "article rule 2026-11-25T04:55:15-05:00"
+    "approved": "article rule 2026-11-25T04:55:15-05:00",
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "tt-bughunt-magnifying-glass": {
     "status": "scheduled",
@@ -4219,10 +4231,11 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "ig-new-years-eve-with-kids": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-28T12:14:00-05:00",
     "first_planned": "2026-12-28T12:14:00-05:00",
-    "approved": "article rule 2026-11-30T03:59:52-05:00"
+    "approved": "article rule 2026-11-30T03:59:52-05:00",
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "tt-farm-back-to-school-brain": {
     "status": "scheduled",
@@ -4237,7 +4250,7 @@
     "approved": "2026-12-02T11:02:42"
   },
   "pin-christmas-with-older-relatives": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-21T14:43:00-05:00",
     "first_planned": "2026-12-21T08:03:00-05:00",
     "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)",
@@ -4253,7 +4266,8 @@
         "moved_to": "2026-12-21T14:43:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-christmas-with-older-relatives-2": {
     "status": "expired",
@@ -4284,10 +4298,11 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "ig-christmas-with-older-relatives": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-20T12:22:00-05:00",
     "first_planned": "2026-12-20T12:22:00-05:00",
-    "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)"
+    "approved": "user OK 2026-12-06 (hand-placed; article moved to Dec 18)",
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-got-a-puzzle-book-for-christmas": {
     "status": "stopped",
@@ -4333,10 +4348,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-got-a-puzzle-book-for-christmas": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-14T12:27:00-05:00",
     "first_planned": "2027-01-14T12:27:00-05:00",
-    "approved": "article rule 2026-12-06T05:14:31-05:00"
+    "approved": "article rule 2026-12-06T05:14:31-05:00",
+    "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-little-christmas-ireland": {
     "status": "stopped",
@@ -4384,9 +4400,10 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-little-christmas-ireland": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-02T12:37:00-05:00",
     "first_planned": "2027-01-15T12:02:00-05:00",
-    "approved": "article rule 2026-12-08T03:39:46-05:00"
+    "approved": "article rule 2026-12-08T03:39:46-05:00",
+    "note": "article held (one article a week, 2026-12-08)"
   }
 }
