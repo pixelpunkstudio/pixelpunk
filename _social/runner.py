@@ -39,8 +39,11 @@ TZ = ZoneInfo("America/New_York")
 # picked to fall in the afternoon and evening in Switzerland.
 RULES = {
     # Pinterest stopped showing our pins 20 Nov to 6 Dec 2026 after days of 4 to 5 pins plus instant extra-board saves
-    # through the API; since 2026-12-08 (user): at most 2 pins a day, 5+ hours apart, one book's pins on different days.
-    "pinterest": {"times": ["14", "8", "20", "11", "17"], "per_day": 2, "gap_hours": 5, "same_book_days": 4},
+    # through the API. Since 2026-12-08 (user): fewer, more useful pins: 1 a day at most, regular pins on Mon, Wed, Fri
+    # and Sun only (4 a week); a new book's own pins (cover, inside, free page; first pin under LAUNCH_DAYS days ago)
+    # may also take Tue, Thu and Sat, so every new book gets pinned when it goes live.
+    "pinterest": {"times": ["14", "8", "20", "11", "17"], "per_day": 1, "gap_hours": 5, "same_book_days": 4,
+                  "days": [0, 2, 4, 6], "launch_days": [1, 3, 5]},
     "instagram": {"times": ["12", "9", "13"], "per_day": 1, "gap_hours": 4, "same_book_days": 6, "every_days": 1},
     # inbox drafts: they land in the Swiss afternoon (11:00 NY = 17:00 CH) so the user can post them that evening
     "tiktok": {"times": ["11", "10", "12"], "per_day": 1, "gap_hours": 4, "same_book_days": 2, "every_days": 1},
@@ -48,6 +51,19 @@ RULES = {
 # Saving each new pin to 2 more topic boards within seconds (API) is the suspected trigger of the Nov-Dec 2026 hold,
 # so it is off (user, 2026-12-08); `--boards` still does it by hand, a few at a time. The bot no longer creates boards.
 TOPIC_SAVES = False
+LAUNCH_KINDS = ("book cover", "peek inside", "free printable")
+LAUNCH_DAYS = 30
+
+
+def launch_pin(k: str, day: dt.date, st: dict, its: dict) -> bool:
+    """A new book's own pin: a cover, inside or free-page pin of a book (one with a cover pin, so not a holiday
+    printable) whose first pin went out, or is planned, less than LAUNCH_DAYS days before `day` (or not at all yet)."""
+    it = its[k]
+    if it.get("kind") not in LAUNCH_KINDS or f"pin-{it['book']}-cover" not in its:
+        return False
+    firsts = [when_of(s).date() for j, s in st.items() if j != k and its.get(j, {}).get("book") == it["book"]
+              and its[j].get("platform") == "pinterest" and s.get("status") in ("scheduled", "published") and when_of(s)]
+    return not firsts or (day - min(firsts)).days < LAUNCH_DAYS
 GRACE = dt.timedelta(hours=8)  # a slot found this late is still published, late; later = missed (GitHub runs can be ~7 h apart)
 LATE_SECOND = dt.timedelta(hours=1)  # a second due item this late goes out in the same run (catch-up after slow runs)
 LOCAL_NAMES = {"PINTEREST_APP_ID": "PINTEREST_PPS_APP_ID", "PINTEREST_APP_SECRET": "PINTEREST_PPS_APP_SECRET",
@@ -140,6 +156,8 @@ def assign(platform: str, keys: list[str], st: dict, its: dict, earliest: dt.dat
             spaced = all(it["book"] not in books.get(x, set()) for x in near)
             if platform in ("instagram", "tiktok") and taken:
                 spaced = spaced and all(abs((d - x).days) >= r.get("every_days", 1) for x in taken)
+            if r.get("days") and d.weekday() not in r["days"]:  # a rest day: only a new book's own pins
+                spaced = spaced and d.weekday() in r.get("launch_days", []) and launch_pin(k, d, st, its)
             if len(taken.get(d, [])) < r["per_day"] and spaced:
                 slot = next((t0 for t0 in (dt.datetime(d.year, d.month, d.day, int(h), minute, tzinfo=TZ) for h in r["times"])
                              if t0 >= earliest and all(abs(t0 - t) >= dt.timedelta(hours=r["gap_hours"])
