@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10 | Pixel Punk Studio</title>
+<meta name="description" content="Dreading two weeks of &quot;I&#x27;m bored&quot; and too much screen time? A simple daily rhythm and a 10-day plan of calm, screen-free winter break activities for kids ages 4 to 10, with easy versions for little ones, tips for working parents and free printable coloring pages and word searches.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/screen-free-winter-break-for-kids.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10 | Pixel Punk Studio">
+<meta property="og:description" content="Dreading two weeks of &quot;I&#x27;m bored&quot; and too much screen time? A simple daily rhythm and a 10-day plan of calm, screen-free winter break activities for kids ages 4 to 10, with easy versions for little ones, tips for working parents and free printable coloring pages and word searches.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/screen-free-winter-break-for-kids.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/screen-free-winter-break-for-kids-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10 | Pixel Punk Studio">
+<meta name="twitter:description" content="Dreading two weeks of &quot;I&#x27;m bored&quot; and too much screen time? A simple daily rhythm and a 10-day plan of calm, screen-free winter break activities for kids ages 4 to 10, with easy versions for little ones, tips for working parents and free printable coloring pages and word searches.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/screen-free-winter-break-for-kids-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=2dcf5e53">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10", "description": "Dreading two weeks of \"I'm bored\" and too much screen time? A simple daily rhythm and a 10-day plan of calm, screen-free winter break activities for kids ages 4 to 10, with easy versions for little ones, tips for working parents and free printable coloring pages and word searches.", "image": "https://pixelpunkstudio.shop/media/blog/screen-free-winter-break-for-kids-hero.jpg", "url": "https://pixelpunkstudio.shop/screen-free-winter-break-for-kids.html", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "keywords": "Activity ideas, Kids & coloring, Seasonal ideas", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10", "item": "https://pixelpunkstudio.shop/screen-free-winter-break-for-kids.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#a-simple-daily-rhythm">A simple daily rhythm</a></li><li><a href="#the-10-day-plan">The 10-day plan</a></li><li><a href="#adjust-it-for-ages-4-to-10">Adjust it for ages 4 to 10</a></li><li><a href="#if-you-are-working-during-the-break">If you are working during the break</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="christmas-around-the-world-game-for-kids.html">Christmas Around the World: Turn a Word Search Into a Geography Game for Kids</a></li><li><a href="christmas-traditions-canada-kids.html">Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt</a></li><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li><li><a href="christmas-in-india-classroom.html">Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable</a></li><li><a href="christmas-classroom-party-printables.html">Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#activity-ideas">Activity ideas</a></nav>
+<h1 class="page left">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/screen-free-winter-break-for-kids-hero-wide.jpg" alt="A red fox walking through deep snow beside the line of tracks it has left behind" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/fox-red-fox-wildlife-snow-winter-9863421/" target="_blank" rel="noopener">Solarselle77 / Pixabay</a></figcaption></figure>
+<p class="small left">December 9, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#a-simple-daily-rhythm">A simple daily rhythm</a></li><li><a href="#the-10-day-plan">The 10-day plan</a></li><li><a href="#adjust-it-for-ages-4-to-10">Adjust it for ages 4 to 10</a></li><li><a href="#if-you-are-working-during-the-break">If you are working during the break</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+<p>Winter break starts with excitement and, by the second morning, someone is lying on the floor saying "I'm
+bored." Without school to shape the day, children drift toward tablets and TV, and parents end up negotiating
+screen time from breakfast to bedtime. The answer isn't a long list of activities, which nobody reads by day three.
+It is a simple rhythm for each day and one small, calm plan per day that children can look forward to. Here is a
+10-day plan for kids aged 4 to 10, using things most homes already have, with easier versions for the little ones.
+Weekends and holidays fill the rest of the two weeks.</p>
+
+<h2 id="a-simple-daily-rhythm">A simple daily rhythm</h2>
+<p>Children settle when they know what comes next. Keep the same shape every day and only change the activity in
+the middle of the morning.</p>
+<ol>
+  <li><strong>A slow breakfast:</strong> no rush, and no screens at the table.</li>
+  <li><strong>The day's activity:</strong> 30 to 45 minutes on the plan below, with a grown-up nearby for the
+  first few minutes.</li>
+  <li><strong>Outside time:</strong> a walk, the park or the garden, in any weather, even for 20 minutes.</li>
+  <li><strong>A quiet hour after lunch:</strong> books, an audiobook, a coloring page or a puzzle, in their own
+  corner.</li>
+  <li><strong>Free play in the afternoon:</strong> toys, siblings, friends and their own ideas.</li>
+  <li><strong>Screens at a set time,</strong> if you use them, so they stop being a question all day long.</li>
+</ol>
+<figure class="photo tall"><img src="media/blog/screen-free-winter-break-for-kids-rhythm.jpg" alt="A gingerbread man cutter pressed into rolled-out dough beside a wooden rolling pin on a floured board" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/dough-gingerbread-man-baking-7511779/" target="_blank" rel="noopener">krigell / Pixabay</a></figcaption></figure>
+
+<h2 id="the-10-day-plan">The 10-day plan</h2>
+<ol>
+  <li><strong>Day 1: Build a reading den.</strong> Chairs, blankets and cushions make a fort that stays up all
+  week. Add a torch, a basket of library books and a few coloring pages. Every quiet hour happens there.</li>
+  <li><strong>Day 2: Animal track detectives.</strong> Look for prints in snow, frost, mud or sand on your walk:
+  birds, dogs, cats, maybe a fox or a rabbit. Back home, draw the tracks you found and guess who made them. A farm
+  animal word search makes a good rainy-day version.</li>
+  <li><strong>Day 3: Salt dough decorations.</strong> Mix 1 cup of flour, half a cup of salt and about half a cup
+  of water, roll it out and cut shapes with cookie cutters. A grown-up bakes them at a low heat, around 250 to
+  275°F (120 to 135°C), for two to three hours, until hard. Paint them the next day.</li>
+  <li><strong>Day 4: Where do bugs go in winter?</strong> Gently lift a flowerpot or a log outside and look, then
+  put it back as it was. Many insects hide and rest until spring, and ladybugs often gather in groups to wait out
+  the cold. Finish with a ladybug coloring page or a bug word search.</li>
+  <li><strong>Day 5: Post office day.</strong> Children write or draw cards for grandparents, cousins or a
+  neighbor, then decorate the envelopes. Little ones can scribble a picture and add a sticker. A walk to the post
+  box is part of the fun.</li>
+  <li><strong>Day 6: Cushion obstacle course.</strong> Cushions to jump between, a chair to crawl under, a line of
+  tape to walk along. Children design the course, time each other and keep changing it. It burns energy on a day
+  when it is too wet to go far.</li>
+  <li><strong>Day 7: Farm day.</strong> Make paper plate animal masks, play a farmyard guessing game where one
+  person makes the animal sound and the others name it, and color a farm animal page in the quiet hour.</li>
+  <li><strong>Day 8: Ice rescue.</strong> The night before, freeze small plastic toys in a container of water.
+  In the morning, children free them with spoons, warm water and a pinch of salt. Put a towel down and stay
+  close.</li>
+  <li><strong>Day 9: Puppet show.</strong> Old socks, buttons and felt pens become puppets, and a table on its side
+  becomes the stage. The show for the family happens after dinner.</li>
+  <li><strong>Day 10: A winter break memory book.</strong> Fold a few sheets of paper into a booklet. Each child
+  draws one picture for every day of the break and tells the family about their favorite.</li>
+</ol>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="adjust-it-for-ages-4-to-10">Adjust it for ages 4 to 10</h2>
+<ul>
+  <li><strong>Ages 4 and 5:</strong> keep each activity to about 20 minutes, do it alongside them, and choose
+  simple coloring pages with thick lines.</li>
+  <li><strong>Ages 6 to 8:</strong> let them read the day's plan, gather what they need and lead the activity for a
+  younger sibling.</li>
+  <li><strong>Ages 9 and 10:</strong> hand over the planning. They can run the obstacle course timing, write the
+  puppet show script or make a word search for the family with names from the break.</li>
+</ul>
+
+<h2 id="if-you-are-working-during-the-break">If you are working during the break</h2>
+<ul>
+  <li><strong>Get things ready the night before:</strong> one basket with everything for tomorrow's activity, so
+  children can start without you.</li>
+  <li><strong>Give the first ten minutes,</strong> then step away. Children who have started well keep going far
+  longer.</li>
+  <li><strong>Swap the messy days</strong> (salt dough, ice rescue) to a day off and keep the quiet ones for work
+  days.</li>
+  <li><strong>Repeat the favorites.</strong> If the reading den or the puppets were a hit, do them again. The plan
+  is a starting point, not a rule.</li>
+  <li><strong>Skip a day without guilt.</strong> A lazy pajama morning is part of a good holiday too.</li>
+</ul>
+
+<h2 id="print-the-free-pages">Print the free pages</h2>
+<p>Our free bug word search for kids and farm word search for kids suit Days 2, 4 and 7, each with an answer key,
+and the ladybug and puppy and kitten coloring pages are just right for the quiet hour in the reading den. They
+print on US Letter paper; on A4, choose "Fit" in the print settings. For the whole break, Cute Bug Days and Cute
+Farm Days have a page for every quiet hour, and Bug Hunt and Life on the Farm keep young puzzlers busy with fun
+facts on the way.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="christmas-around-the-world-game-for-kids.html"><small>← Older</small>Christmas Around the World: Turn a Word Search Into a Geography Game for Kids</a><span></span></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#a-simple-daily-rhythm">A simple daily rhythm</a></li><li><a href="#the-10-day-plan">The 10-day plan</a></li><li><a href="#adjust-it-for-ages-4-to-10">Adjust it for ages 4 to 10</a></li><li><a href="#if-you-are-working-during-the-break">If you are working during the break</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="christmas-around-the-world-game-for-kids.html">Christmas Around the World: Turn a Word Search Into a Geography Game for Kids</a></li><li><a href="christmas-traditions-canada-kids.html">Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt</a></li><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li><li><a href="christmas-in-india-classroom.html">Teaching Christmas in India: Stars, Diyas and Plum Cake, a Ready Classroom Activity With Free Printable</a></li><li><a href="christmas-classroom-party-printables.html">Christmas Classroom Party Ideas Teachers Can Print in 5 Minutes</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-bug-word-search-for-kids.html">
+  <img src="media/printables/bug-hunt.jpg" alt="Free Printable Bug Word Search for Kids (Color the Letters)" loading="lazy">
+  <span>Bug Word Search for Kids</span>
+</a>
+<a class="printable" href="free-printable-farm-word-search-for-kids.html">
+  <img src="media/printables/life-on-the-farm.jpg" alt="Free Printable Farm Word Search for Kids (Highland Cow)" loading="lazy">
+  <span>Farm Word Search for Kids</span>
+</a>
+<a class="printable" href="free-printable-ladybug-coloring-page.html">
+  <img src="media/printables/cute-bug-days.jpg" alt="Free Printable Ladybug Coloring Page for Kids" loading="lazy">
+  <span>Ladybug Coloring Page</span>
+</a>
+<a class="printable" href="free-printable-puppy-kitten-coloring-page.html">
+  <img src="media/printables/cute-farm-days.jpg" alt="Free Printable Puppy and Kitten Coloring Page for Kids" loading="lazy">
+  <span>Puppy &amp; Kitten Coloring Page</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cute-bug-days-coloring-book.html"><img src="covers/cute-bug-days.jpg" alt="Cover of Cute Bug Days Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cute-bug-days-coloring-book.html">Cute Bug Days Coloring Book</a></h3><p>50 cute bugs and insects to color, with a fun fact on every page</p><a class="btn" href="https://www.amazon.com/dp/B0HNTC7ZBX?maas=maas_adg_FDB5427D858CB9934AC12DB09F648D26_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cute-farm-days-coloring-book.html"><img src="covers/cute-farm-days.jpg" alt="Cover of Cute Farm Days Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cute-farm-days-coloring-book.html">Cute Farm Days Coloring Book</a></h3><p>Adorable farm animals with easy designs and fun facts</p><a class="btn" href="https://www.amazon.com/dp/B0FBM7X2HR?maas=maas_adg_6766C58EB9AC47922609E11660172170_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="bug-hunt-word-search-coloring-book.html"><img src="covers/bug-hunt.jpg" alt="Cover of Bug Hunt Word Search Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="bug-hunt-word-search-coloring-book.html">Bug Hunt Word Search Coloring Book</a></h3><p>55 bug word searches with color-the-letters puzzles</p><a class="btn" href="https://www.amazon.com/dp/B0G3H1KJLN?maas=maas_adg_7403D2FB515E67684F72C1911B5214AC_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="life-on-the-farm-word-search-for-kids.html"><img src="covers/life-on-the-farm.jpg" alt="Cover of Life on the Farm Word Search for Kids" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="life-on-the-farm-word-search-for-kids.html">Life on the Farm Word Search for Kids</a></h3><p>50 farm-themed puzzles with fun facts about animals and activities</p><a class="btn" href="https://www.amazon.com/dp/B0FHKMG9KK?maas=maas_adg_507E178E1CEC72097815B99F74A7A5B6_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
