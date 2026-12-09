@@ -2218,10 +2218,12 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-nostalgic-mom-kitchen-phone": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-09T12:03:00-05:00",
     "first_planned": "2026-12-09T12:03:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/DgvF_2_obGg/",
+    "published_at": "2026-12-09T12:15-05:00"
   },
   "pin-nostalgic-grandpa-tree-on-the-wagon-scene": {
     "status": "published",
