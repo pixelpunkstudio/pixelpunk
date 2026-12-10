@@ -3575,10 +3575,12 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "ig-christmas-around-the-world-game-for-kids": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-10T12:03:00-05:00",
     "first_planned": "2026-12-10T12:03:00-05:00",
-    "approved": "article rule 2026-11-18 (hand-placed, December full) swap: took ig-coloring-teen-exam-week slot"
+    "approved": "article rule 2026-11-18 (hand-placed, December full) swap: took ig-coloring-teen-exam-week slot",
+    "url": "https://www.instagram.com/p/DgxqzLQlJ4Z/",
+    "published_at": "2026-12-10T12:15-05:00"
   },
   "pin-screen-free-winter-break-for-kids": {
     "status": "scheduled",
