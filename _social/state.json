@@ -3332,10 +3332,12 @@
     "approved": "2026-11-13T12:12:58"
   },
   "tt-coloring-night-shift-nurse": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-10T11:00:00-05:00",
     "first_planned": "2026-12-10T11:00:00-05:00",
-    "approved": "2026-11-13T12:23:35"
+    "approved": "2026-11-13T12:23:35",
+    "url": "tiktok inbox draft p_inbox_url~v2.7717706077055338518 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-10T11:01-05:00"
   },
   "tt-cozy-christmas-new-neighbors": {
     "status": "scheduled",
