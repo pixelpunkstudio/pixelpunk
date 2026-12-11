@@ -3320,10 +3320,12 @@
     "published_at": "2026-12-09T11:15-05:00"
   },
   "tt-nostalgic-dad-diner-1958": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-11T11:37:00-05:00",
     "first_planned": "2026-12-11T11:37:00-05:00",
-    "approved": "2026-11-13T12:12:58"
+    "approved": "2026-11-13T12:12:58",
+    "url": "tiktok inbox draft p_inbox_url~v2.7718088570875660310 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-11T11:45-05:00"
   },
   "tt-hygge-cabin-no-wifi": {
     "status": "scheduled",
