@@ -4419,5 +4419,29 @@
     "first_planned": "2027-01-15T12:02:00-05:00",
     "approved": "article rule 2026-12-08T03:39:46-05:00",
     "note": "article held (one article a week, 2026-12-08)"
+  },
+  "pin-new-year-puzzle-habit": {
+    "status": "scheduled",
+    "when": "2027-01-10T14:07:00-05:00",
+    "first_planned": "2027-01-10T14:07:00-05:00",
+    "approved": "article rule 2026-12-11T04:54:29-05:00"
+  },
+  "pin-new-year-puzzle-habit-2": {
+    "status": "scheduled",
+    "when": "2027-01-22T14:04:00-05:00",
+    "first_planned": "2027-01-22T14:04:00-05:00",
+    "approved": "article rule 2026-12-11T04:54:29-05:00"
+  },
+  "pin-new-year-puzzle-habit-3": {
+    "status": "scheduled",
+    "when": "2027-01-29T14:19:00-05:00",
+    "first_planned": "2027-01-29T14:19:00-05:00",
+    "approved": "article rule 2026-12-11T04:54:29-05:00"
+  },
+  "ig-new-year-puzzle-habit": {
+    "status": "scheduled",
+    "when": "2027-01-08T12:14:00-05:00",
+    "first_planned": "2027-01-08T12:14:00-05:00",
+    "approved": "article rule 2026-12-11T04:54:29-05:00"
   }
 }

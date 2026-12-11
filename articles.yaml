@@ -3,6 +3,140 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: new-year-puzzle-habit
+    title: "Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You'll Keep"
+    description: >-
+      Big New Year's resolutions fade by February, but a small daily habit can last all year. How to build a
+      10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after a missed
+      day and keep going past the winter slump, with free printable puzzles to start on 1 January.
+    date: 2026-12-30
+    topics: [Puzzle tips, Seasonal ideas]
+    photos:
+      - slot: hero
+        query: winter sunrise frost field
+        wide_focus: [0.5, 0.5]
+        alt: A lone tree covered in frost on a snowy field under a soft pink winter sunrise sky
+      - slot: routine
+        after: Build your 10-minute routine, step by step
+        query: reading nook armchair window
+        alt: A green wingback armchair with a footstool, an orange cushion and a small side table by a bright window
+    related: [cozy-winter-hygge, winter-snowy-days, art-lovers-word-search, mystery-pictures-1]
+    printables: [free-printable-hygge-word-search, free-printable-winter-word-search]
+    social:
+      tags: "#newyearhabits #dailyroutine #wordsearch #screenfree #printables"
+      pins:
+        - {photo: hero, design: top, kicker: "New year, one small habit", headline: "How to Build a 10-Minute Puzzle Routine You'll Keep"}
+        - {photo: routine, design: list, kicker: "A habit that lasts", headline: "Your Daily Puzzle Routine", from: "Build your 10-minute routine, step by step"}
+        - design: pages
+          kicker: "Free puzzles to start today"
+          headline: "Free Printable Word Search Puzzles to Start Your Habit"
+          pages: [{page: cozy-winter-hygge, label: Hygge}, {page: winter-snowy-days, label: Winter}, {page: art-lovers-word-search, label: Art}]
+      instagram:
+        headline: Resolutions fade. Small habits stay.
+        list_title: Your 10-minute routine
+        from: "Build your 10-minute routine, step by step"
+        caption: |-
+          Big resolutions are hard to keep. Ten quiet minutes with a puzzle is easy, and it feels good every single day 🧩
+          Our new article shows how to build a puzzle routine step by step, what to do after a missed day and how to keep it going past February.
+          Read it and print free puzzles to start on 1 January: link in bio 👉 pixelpunkstudio.shop
+          #newyearhabits #dailyroutine #wordsearch #screenfree #printables
+    body: |
+      <p>Every January starts with big plans: a new diet, a gym membership, a language app, a book a week. By the
+      middle of the month most of them are already slipping, and by February many are forgotten. The plans weren't
+      bad. They were simply too big to fit into an ordinary, tired Tuesday. A habit that lasts is usually much
+      smaller: something you can do in ten minutes, that you look forward to, and that you can pick up again after a
+      bad day. A daily puzzle fits that perfectly. Here is how to turn it into a routine you'll still enjoy in
+      December.</p>
+
+      <h2>Why big resolutions fade (and small habits don't)</h2>
+      <ul>
+        <li><strong>They ask for too much at once.</strong> An hour a day is a whole new lifestyle. Ten minutes fits
+        between the things you already do.</li>
+        <li><strong>They depend on motivation.</strong> Motivation is high on 1 January and low on a rainy 20 January.
+        A small habit works even on low days.</li>
+        <li><strong>They have no fixed moment.</strong> "Sometime today" usually becomes "tomorrow". A habit tied to a
+        set moment happens almost by itself.</li>
+        <li><strong>One missed day feels like failure.</strong> All-or-nothing plans collapse after the first break.
+        A small habit is easy to restart.</li>
+      </ul>
+
+      <h2>Why a puzzle makes a good daily habit</h2>
+      <ul>
+        <li><strong>It is short and finishable.</strong> One word search or one coloring section takes about ten
+        minutes, and you end each session with something done.</li>
+        <li><strong>It is screen-free.</strong> Paper and pencil are a real break from phones and email, with no
+        notifications pulling you away.</li>
+        <li><strong>It needs no special kit.</strong> A book, a pencil and a bit of light. It works at home, on the
+        train or in a waiting room.</li>
+        <li><strong>It suits any age.</strong> Children, teens, parents and grandparents can all keep the same habit,
+        and even do it together.</li>
+        <li><strong>It is pleasant.</strong> A habit you enjoy doesn't need willpower. You come back because you want
+        to.</li>
+      </ul>
+
+      <h2>Build your 10-minute routine, step by step</h2>
+      <ol>
+        <li><strong>Choose your anchor.</strong> Attach the puzzle to something you already do every day: after
+        breakfast, after the school run, before the evening news or once the children are in bed. "After I clear the
+        breakfast table, I do one puzzle" is a plan you can keep.</li>
+        <li><strong>Set up a puzzle spot.</strong> Keep the book, a sharp pencil and your glasses in one place, next to
+        the chair you sit in at that moment. If you have to look for them, the habit waits.</li>
+        <li><strong>Start smaller than ten minutes.</strong> For the first week, aim for just five words or one corner
+        of a coloring page. Showing up every day matters more than finishing.</li>
+        <li><strong>Stop while it is still fun.</strong> End before you get bored or stuck. Leaving a few words for
+        tomorrow makes you want to come back.</li>
+        <li><strong>Track your days.</strong> Put a tick on a calendar, in the book's contents or on a sticky note
+        inside the cover. A row of ticks is surprisingly motivating.</li>
+        <li><strong>Review after two weeks.</strong> Is the moment right? Is the puzzle too easy or too hard? Change
+        one thing and carry on.</li>
+      </ol>
+
+      <h2>Pick the right puzzle for your moment</h2>
+      <ul>
+        <li><strong>Morning, with energy to spare:</strong> a harder word search with diagonal and backwards words, or
+        a sudoku, to wake the mind up gently.</li>
+        <li><strong>Evening, winding down:</strong> a large print word search with a calm theme, or a coloring page,
+        where nothing needs to be solved quickly.</li>
+        <li><strong>Busy days:</strong> a quick puzzle you can finish in one go, or a few squares of a color-by-number
+        picture.</li>
+        <li><strong>With the family:</strong> one puzzle shared between two, one person finding words and the other
+        circling them.</li>
+      </ul>
+      <p>Not sure which level suits you? Our guide to <a href="word-search-difficulty-levels.html">word search
+      difficulty levels</a> explains the differences, and our tips on <a
+      href="how-to-solve-word-search-puzzles.html">how to solve word search puzzles</a> help when a grid feels
+      stubborn.</p>
+
+      <h2>When you miss a day</h2>
+      <ul>
+        <li><strong>Never miss twice.</strong> One missed day is normal. Just make sure the next day happens, even if
+        it is short.</li>
+        <li><strong>Keep a two-minute version.</strong> On a hectic day, find three words and close the book. The
+        habit stays alive, and that is the point.</li>
+        <li><strong>Carry a spare.</strong> Fold a printable puzzle into your bag or coat pocket for trains, queues and
+        waiting rooms.</li>
+        <li><strong>Don't punish yourself.</strong> No "double session" tomorrow to make up for it. Simply pick up
+        where you left off.</li>
+      </ul>
+
+      <h2>Keep it going past February</h2>
+      <ul>
+        <li><strong>Change the theme with the seasons.</strong> A winter book in January, spring flowers in March,
+        art or travel when you want something new. Fresh topics keep the habit interesting.</li>
+        <li><strong>Share it with someone.</strong> Tell a friend or a grandchild about your daily puzzle, compare
+        progress on the phone or do the same page at the same time.</li>
+        <li><strong>Set a small monthly goal.</strong> Twenty puzzles in February, one finished book by Easter. Small
+        goals give the habit a direction.</li>
+        <li><strong>Celebrate the finished book.</strong> Write the date on the last page, then choose the next one as
+        your reward.</li>
+      </ul>
+
+      <h2>Free puzzles to start on 1 January</h2>
+      <p>You don't need to wait for a new book to begin. Print our free hygge word search and our free winter word
+      search, put them by your chair with a pencil and do the first one on New Year's Day. If you enjoy the habit,
+      Cozy Winter Hygge Word Search and Snowy Days Winter Word Search each have 55 large print puzzles, one for almost
+      every day of January and February. For something different, Art Lover's Word Search pairs every puzzle with a
+      famous painting, and 100 Monochrome Color by Number turns a few minutes a day into a hidden picture, revealed with one pen.</p>
   - slug: little-christmas-ireland
     title: "Little Christmas (Nollaig na mBan) on 6 January: Calm Ways to Treat the Women Who Did All the Work"
     description: >-

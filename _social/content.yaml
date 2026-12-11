@@ -7418,3 +7418,97 @@ items:
     #nollaignamban #womenschristmas #littlechristmas #ireland #printables'
   start: '2026-12-29'
   priority: 3
+- key: pin-new-year-puzzle-habit
+  platform: pinterest
+  kind: article
+  book: new-year-puzzle-habit
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/new-year-puzzle-habit.html
+  title: How to Build a 10-Minute Puzzle Routine You'll Keep
+  alt: A lone tree covered in frost on a snowy field under a soft pink winter sunrise sky
+  description: 'Big New Year''s resolutions fade by February, but a small daily habit can last all year. How to
+    build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after
+    a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January. #newyearhabits
+    #dailyroutine #wordsearch #screenfree #printables'
+  design: top
+  photo: hero
+  kicker: New year, one small habit
+  items: []
+  start: '2026-12-30'
+  priority: 3
+- key: pin-new-year-puzzle-habit-2
+  platform: pinterest
+  kind: article
+  book: new-year-puzzle-habit
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/new-year-puzzle-habit.html
+  title: Your Daily Puzzle Routine
+  alt: A green wingback armchair with a footstool, an orange cushion and a small side table by a bright window
+  description: 'Big New Year''s resolutions fade by February, but a small daily habit can last all year. How to
+    build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after
+    a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January. #newyearhabits
+    #dailyroutine #wordsearch #screenfree #printables'
+  design: list
+  photo: routine
+  kicker: A habit that lasts
+  items:
+  - Choose your anchor
+  - Set up a puzzle spot
+  - Start smaller than ten minutes
+  - Stop while it is still fun
+  - Track your days
+  - Review after two weeks
+  start: '2027-01-06'
+  priority: 3
+- key: pin-new-year-puzzle-habit-3
+  platform: pinterest
+  kind: article
+  book: new-year-puzzle-habit
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/new-year-puzzle-habit.html
+  title: Free Printable Word Search Puzzles to Start Your Habit
+  alt: A lone tree covered in frost on a snowy field under a soft pink winter sunrise sky
+  description: 'Big New Year''s resolutions fade by February, but a small daily habit can last all year. How to
+    build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after
+    a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January. #newyearhabits
+    #dailyroutine #wordsearch #screenfree #printables'
+  design: pages
+  photo: hero
+  kicker: Free puzzles to start today
+  items: []
+  pages:
+  - page: cozy-winter-hygge
+    label: Hygge
+  - page: winter-snowy-days
+    label: Winter
+  - page: art-lovers-word-search
+    label: Art
+  start: '2027-01-13'
+  priority: 3
+- key: ig-new-year-puzzle-habit
+  platform: instagram
+  kind: article carousel
+  book: new-year-puzzle-habit
+  link: https://pixelpunkstudio.shop/new-year-puzzle-habit.html
+  title: Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You'll Keep
+  headline: Resolutions fade. Small habits stay.
+  kicker: New on the blog
+  items:
+  - Choose your anchor
+  - Set up a puzzle spot
+  - Start smaller than ten minutes
+  - Stop while it is still fun
+  - Track your days
+  - Review after two weeks
+  list_title: Your 10-minute routine
+  caption: 'Big resolutions are hard to keep. Ten quiet minutes with a puzzle is easy, and it feels good every single
+    day 🧩
+
+    Our new article shows how to build a puzzle routine step by step, what to do after a missed day and how to keep
+    it going past February.
+
+    Read it and print free puzzles to start on 1 January: link in bio 👉 pixelpunkstudio.shop
+
+    #newyearhabits #dailyroutine #wordsearch #screenfree #printables'
+  start: '2026-12-30'
+  priority: 3

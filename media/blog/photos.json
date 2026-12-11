@@ -862,6 +862,31 @@
    "width": 1000
   }
  },
+ "new-year-puzzle-habit": {
+  "hero": {
+   "file": "media/blog/new-year-puzzle-habit-hero.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/tree-snow-nature-winter-cold-1336789/",
+   "pixabay_id": 1336789,
+   "puzzle": false,
+   "query": "winter sunrise frost field",
+   "user": "Philippedelavie",
+   "user_page": "https://pixabay.com/users/Philippedelavie-2385047/",
+   "wide": "media/blog/new-year-puzzle-habit-hero-wide.jpg",
+   "width": 1000
+  },
+  "routine": {
+   "file": "media/blog/new-year-puzzle-habit-routine.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/real-estate-interior-house-luxury-9108350/",
+   "pixabay_id": 9108350,
+   "puzzle": false,
+   "query": "reading nook armchair window",
+   "user": "23555986",
+   "user_page": "https://pixabay.com/users/23555986-23555986/",
+   "width": 1000
+  }
+ },
  "new-years-eve-with-kids": {
   "countdown": {
    "file": "media/blog/new-years-eve-with-kids-countdown.jpg",
