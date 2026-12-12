@@ -2160,10 +2160,12 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-cozy-christmas-sister-swap": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-12T12:44:00-05:00",
     "first_planned": "2026-12-12T12:44:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/Dg2308ij0G3/",
+    "published_at": "2026-12-12T12:45-05:00"
   },
   "pin-coloring-no-more-tiny-mandalas-scene": {
     "status": "published",
