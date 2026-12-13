@@ -2092,10 +2092,12 @@
     "moves": 2
   },
   "ig-jumbo-grandpa-wont-admit": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-13T12:54:00-05:00",
     "first_planned": "2026-12-13T12:54:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/Dg5eYucFkD9/",
+    "published_at": "2026-12-13T13:01-05:00"
   },
   "pin-jumbo-quiet-days-assisted-living-scene": {
     "status": "published",
