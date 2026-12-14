@@ -3147,7 +3147,7 @@
     ]
   },
   "pin-christmas-around-the-world-quiz-3": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-14T14:39:00-05:00",
     "first_planned": "2026-12-13T17:36:00-05:00",
     "approved": "article rule 2026-11-13T12:00:00-05:00",
@@ -3163,7 +3163,9 @@
         "moved_to": "2026-12-14T14:39:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "url": "https://www.pinterest.com/pin/1127166613028107792/",
+    "published_at": "2026-12-14T14:45-05:00"
   },
   "ig-christmas-around-the-world-quiz": {
     "status": "published",
