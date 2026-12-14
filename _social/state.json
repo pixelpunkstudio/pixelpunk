@@ -3362,10 +3362,12 @@
     "published_at": "2026-12-13T11:45-05:00"
   },
   "tt-jumbo-grandpa-eye-doctor": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-14T11:33:00-05:00",
     "first_planned": "2026-12-14T11:33:00-05:00",
-    "approved": "2026-11-14T18:51:20"
+    "approved": "2026-11-14T18:51:20",
+    "url": "tiktok inbox draft p_inbox_url~v2.7719201825525696534 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-14T11:45-05:00"
   },
   "pin-christmas-in-india-classroom": {
     "status": "expired",
