@@ -2289,10 +2289,12 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-nostalgic-visit-small-talk": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-15T12:01:00-05:00",
     "first_planned": "2026-12-15T12:01:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/Dg-ivxJF42w/",
+    "published_at": "2026-12-15T12:15-05:00"
   },
   "pin-art-mom-every-museum-scene": {
     "status": "published",
