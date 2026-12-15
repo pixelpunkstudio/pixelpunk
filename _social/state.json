@@ -3523,10 +3523,12 @@
     "approved": "article rule 2026-11-16T07:30:21-05:00"
   },
   "tt-retirement-first-december-free": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-15T11:56:00-05:00",
     "first_planned": "2026-12-15T11:56:00-05:00",
-    "approved": "2026-11-16T16:53:09"
+    "approved": "2026-11-16T16:53:09",
+    "url": "tiktok inbox draft p_inbox_url~v2.7719576864653740054 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-15T12:00-05:00"
   },
   "tt-cutefarm-wants-a-puppy": {
     "status": "scheduled",
