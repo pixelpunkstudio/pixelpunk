@@ -6011,6 +6011,7 @@ items:
   book: vintage-recipe-word-search
   link: https://pixelpunkstudio.shop/free-printable-gingerbread-word-search.html
   priority: 2
+  start: '2026-12-27'
 - key: pin-literature-lovers-word-search-cover
   platform: pinterest
   kind: book cover
@@ -6070,6 +6071,7 @@ items:
   book: literature-lovers-word-search
   link: https://pixelpunkstudio.shop/free-printable-jane-austen-word-search.html
   priority: 2
+  start: '2027-01-14'
 - key: pin-opera-lovers-word-search-cover
   platform: pinterest
   kind: book cover
@@ -6128,6 +6130,7 @@ items:
   book: opera-lovers-word-search
   link: https://pixelpunkstudio.shop/free-printable-mozart-word-search.html
   priority: 2
+  start: '2027-01-14'
 - key: pin-christmas-eve-quiet-games
   platform: pinterest
   kind: article
@@ -7512,3 +7515,832 @@ items:
     #newyearhabits #dailyroutine #wordsearch #screenfree #printables'
   start: '2026-12-30'
   priority: 3
+- key: pin-back-to-school-after-winter-break
+  platform: pinterest
+  kind: article
+  book: back-to-school-after-winter-break
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/back-to-school-after-winter-break.html
+  title: 6 Calm Activities for Kids Going Back to School
+  alt: A school backpack
+  description: 'Tired, teary or wound up after the first day back? Why the first week after winter break is so hard,
+    how to reset over the last weekend, 6 calm activities for the days that follow, better questions than "How was
+    school?" and free printable pages for the quiet moments. #backtoschool #winterbreak #parentingtips #kidsactivities
+    #printables'
+  design: top
+  photo: hero
+  kicker: The first week after winter break
+  items: []
+  start: '2027-01-03'
+  priority: 3
+- key: pin-back-to-school-after-winter-break-2
+  platform: pinterest
+  kind: article
+  book: back-to-school-after-winter-break
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/back-to-school-after-winter-break.html
+  title: Calm Ideas for the First Week Back
+  alt: School supplies
+  description: 'Tired, teary or wound up after the first day back? Why the first week after winter break is so hard,
+    how to reset over the last weekend, 6 calm activities for the days that follow, better questions than "How was
+    school?" and free printable pages for the quiet moments. #backtoschool #winterbreak #parentingtips #kidsactivities
+    #printables'
+  design: list
+  photo: activities
+  kicker: Back to school, gently
+  items:
+  - 'Sunday: draw the first day'
+  - A quiet landing after school
+  - The weather report
+  - A "my class" word search
+  - One page before bed
+  - 'Friday: a family puzzle night'
+  start: '2027-01-10'
+  priority: 3
+- key: pin-back-to-school-after-winter-break-3
+  platform: pinterest
+  kind: article
+  book: back-to-school-after-winter-break
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/back-to-school-after-winter-break.html
+  title: Free Kids' Word Searches and Coloring Pages
+  alt: A school backpack
+  description: 'Tired, teary or wound up after the first day back? Why the first week after winter break is so hard,
+    how to reset over the last weekend, 6 calm activities for the days that follow, better questions than "How was
+    school?" and free printable pages for the quiet moments. #backtoschool #winterbreak #parentingtips #kidsactivities
+    #printables'
+  design: pages
+  photo: hero
+  kicker: Free pages for tired kids
+  items: []
+  pages:
+  - page: life-on-the-farm
+    label: Farm
+  - page: bug-hunt
+    label: Bugs
+  - page: cute-bug-days
+    label: Coloring
+  start: '2027-01-17'
+  priority: 3
+- key: ig-back-to-school-after-winter-break
+  platform: instagram
+  kind: article carousel
+  book: back-to-school-after-winter-break
+  link: https://pixelpunkstudio.shop/back-to-school-after-winter-break.html
+  title: Kids Back to School After Winter Break? 6 Calm Activities for That Difficult First Week
+  headline: The first week back is tough
+  kicker: New on the blog
+  items:
+  - 'Sunday: draw the first day'
+  - A quiet landing after school
+  - The weather report
+  - A "my class" word search
+  - One page before bed
+  - 'Friday: a family puzzle night'
+  list_title: 6 calm ideas for the first week
+  caption: 'Back to school after winter break, and by 4 pm they''re tired, teary or wound up? You''re not alone
+    🎒
+
+    Our new article shows how to reset over the last weekend, 6 calm activities for the first week back and better
+    questions than "How was school?"
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #backtoschool #winterbreak #parentingtips #kidsactivities #printables'
+  start: '2027-01-03'
+  priority: 3
+- key: pin-find-your-quiet-hobby-puzzles
+  platform: pinterest
+  kind: article
+  book: find-your-quiet-hobby-puzzles
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/find-your-quiet-hobby-puzzles.html
+  title: Sudoku, Word Search or Coloring? Find the Quiet Hobby That Fits You
+  alt: Colored pencils
+  description: 'You want calmer evenings and less screen time this year, but which quiet hobby will you actually
+    keep? A six-question quiz to find your match, what sudoku, word search and coloring each feel like and who they
+    suit, how to start each one, and a one-week taste test with free printable pages. #quiethobbies #screenfree
+    #sudoku #wordsearch #adultcoloring'
+  design: top
+  photo: hero
+  kicker: A calmer new year
+  items: []
+  start: '2027-01-02'
+  priority: 3
+- key: pin-find-your-quiet-hobby-puzzles-2
+  platform: pinterest
+  kind: article
+  book: find-your-quiet-hobby-puzzles
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/find-your-quiet-hobby-puzzles.html
+  title: Try All Three in One Week
+  alt: A window seat
+  description: 'You want calmer evenings and less screen time this year, but which quiet hobby will you actually
+    keep? A six-question quiz to find your match, what sudoku, word search and coloring each feel like and who they
+    suit, how to start each one, and a one-week taste test with free printable pages. #quiethobbies #screenfree
+    #sudoku #wordsearch #adultcoloring'
+  design: list
+  photo: tastetest
+  kicker: Can't choose a hobby?
+  items:
+  - 'Monday: a very easy sudoku'
+  - 'Tuesday: a slightly harder sudoku'
+  - 'Wednesday: an easy word search'
+  - 'Thursday: a word search on the sofa'
+  - 'Friday: one coloring page'
+  - 'Weekend: repeat your favorite'
+  start: '2027-01-09'
+  priority: 3
+- key: pin-find-your-quiet-hobby-puzzles-3
+  platform: pinterest
+  kind: article
+  book: find-your-quiet-hobby-puzzles
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/find-your-quiet-hobby-puzzles.html
+  title: Free Sudoku, Word Search and Coloring Pages to Print
+  alt: Colored pencils
+  description: 'You want calmer evenings and less screen time this year, but which quiet hobby will you actually
+    keep? A six-question quiz to find your match, what sudoku, word search and coloring each feel like and who they
+    suit, how to start each one, and a one-week taste test with free printable pages. #quiethobbies #screenfree
+    #sudoku #wordsearch #adultcoloring'
+  design: pages
+  photo: hero
+  kicker: Free pages to try
+  items: []
+  pages:
+  - page: sudoku-of-love
+    label: Sudoku
+  - page: cozy-winter-hygge
+    label: Word search
+  - page: national-parks-coloring
+    label: Coloring
+  start: '2027-01-16'
+  priority: 3
+- key: ig-find-your-quiet-hobby-puzzles
+  platform: instagram
+  kind: article carousel
+  book: find-your-quiet-hobby-puzzles
+  link: https://pixelpunkstudio.shop/find-your-quiet-hobby-puzzles.html
+  title: Sudoku, Word Search or Coloring? How to Find the Quiet Hobby That Fits You
+  headline: Sudoku, word search or coloring?
+  kicker: New on the blog
+  items:
+  - 'Monday: a very easy sudoku'
+  - 'Tuesday: a slightly harder sudoku'
+  - 'Wednesday: an easy word search'
+  - 'Thursday: a word search on the sofa'
+  - 'Friday: one coloring page'
+  - 'Weekend: repeat your favorite'
+  list_title: Try all three in one week
+  caption: 'Fewer evenings on the phone this year? Good plan. But which quiet hobby will you actually keep? 🧩✏️🎨
+
+    Our new article has a six-question quiz to find your match, what sudoku, word search and coloring each feel
+    like, and a one-week taste test to try all three.
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #quiethobbies #screenfree #sudoku #wordsearch #adultcoloring'
+  start: '2027-01-02'
+  priority: 3
+- key: pin-hygge-cabin-no-wifi-scene
+  platform: pinterest
+  kind: photo scene
+  board: Word Search Puzzle Books
+  title: A weekend in a cabin with no wifi? Pack this | Cozy Winter Hygge Word Search
+  hook: A weekend in a cabin with no wifi? Pack this
+  description: 'A weekend in a cabin with no wifi? Pack this. 55 relaxing large print word searches inspired by
+    hygge, the Scandinavian art of cozy living: candlelit evenings, knitting by the fire, the northern lights and
+    Swedish fika. 1,650 words that never repeat, one puzzle per page. Try a free hygge puzzle on our website. #hygge
+    #wordsearch #largeprint #cozywinter #puzzlebook'
+  alt: Cozy Winter Hygge Word Search, on a sheepskin rug on the wooden floor of a log cabin in front of a stone
+    fireplace with a small fire, a folded wool blanket and an old metal lantern beside it. No cups, mugs or glasses
+    anywhere
+  book: cozy-winter-hygge
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: hygge-cabin-no-wifi
+- key: pin-hygge-cabin-no-wifi-open
+  platform: pinterest
+  kind: photo open
+  board: Word Search Puzzle Books
+  title: 55 cozy puzzles, from cabins in the snow to sauna evenings | Cozy Winter Hygge Word Search
+  hook: 55 cozy puzzles, from cabins in the snow to sauna evenings
+  description: 'A real page from Cozy Winter Hygge Word Search. 55 cozy puzzles, from cabins in the snow to sauna
+    evenings. 55 relaxing large print word searches inspired by hygge, the Scandinavian art of cozy living: candlelit
+    evenings, knitting by the fire, the northern lights and Swedish fika. 1,650 words that never repeat, one puzzle
+    per page. Try a free hygge puzzle on our website. #hygge #wordsearch #largeprint #cozywinter #puzzlebook'
+  alt: Cozy Winter Hygge Word Search lying open at a real page
+  book: cozy-winter-hygge
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: hygge-cabin-no-wifi
+- key: ig-hygge-cabin-no-wifi
+  platform: instagram
+  kind: photo carousel
+  title: Cozy Winter Hygge Word Search
+  hook: A weekend in a cabin with no wifi? Pack this
+  caption: 'A cabin weekend, no wifi, and my sister panicked. By Sunday she''d stopped checking for signal. Mostly
+    🌲
+
+    Cozy Winter Hygge Word Search: 55 large print puzzles, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-hygge-word-search.html
+
+    #hygge #wordsearch #cabinweekend #digitaldetox #largeprint'
+  book: cozy-winter-hygge
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: hygge-cabin-no-wifi
+  start: '2027-01-14'
+- key: pin-cutefarm-wants-a-puppy-scene
+  platform: pinterest
+  kind: photo scene
+  board: Kids Coloring & Activity Books
+  title: Four years old and asking for a puppy for Christmas? Santa negotiated | Cute Farm Days Coloring Book
+  hook: Four years old and asking for a puppy for Christmas? Santa negotiated
+  description: 'Four years old and asking for a puppy for Christmas? Santa negotiated. Adorable farm animals with
+    bold, easy lines for little hands and a "Did you know?" fun fact on every page. Single-sided pages and a story
+    page beside every drawing. Try a free coloring page on our website. #coloringbook #kidscoloring #farmanimals
+    #kidsactivities #toddleractivities'
+  alt: Cute Farm Days Coloring Book, on a child's bed with a colorful patchwork quilt, a small red Christmas stocking
+    and a few chunky crayons, daylight. No cups, mugs or glasses anywhere
+  book: cute-farm-days
+  link: https://pixelpunkstudio.shop/free-printable-puppy-kitten-coloring-page.html
+  priority: 4
+  needs_amazon: true
+  tiktok: cutefarm-wants-a-puppy
+- key: pin-cutefarm-wants-a-puppy-open
+  platform: pinterest
+  kind: photo open
+  board: Kids Coloring & Activity Books
+  title: Puppies, piglets and calves to color, with a fun fact on every page | Cute Farm Days Coloring Book
+  hook: Puppies, piglets and calves to color, with a fun fact on every page
+  description: 'A real page from Cute Farm Days Coloring Book. Puppies, piglets and calves to color, with a fun
+    fact on every page. Adorable farm animals with bold, easy lines for little hands and a "Did you know?" fun fact
+    on every page. Single-sided pages and a story page beside every drawing. Try a free coloring page on our website.
+    #coloringbook #kidscoloring #farmanimals #kidsactivities #toddleractivities'
+  alt: Cute Farm Days Coloring Book lying open at a real page
+  book: cute-farm-days
+  link: https://pixelpunkstudio.shop/free-printable-puppy-kitten-coloring-page.html
+  priority: 4
+  needs_amazon: true
+  tiktok: cutefarm-wants-a-puppy
+- key: ig-cutefarm-wants-a-puppy
+  platform: instagram
+  kind: photo carousel
+  title: Cute Farm Days Coloring Book
+  hook: Four years old and asking for a puppy for Christmas? Santa negotiated
+  caption: 'Four years old and asking for a puppy for Christmas, every day, loudly. Santa negotiated. The dog page
+    is done, in purple, "like a real one" 🐶🖍️
+
+    Cute Farm Days Coloring Book, ages 4-8: adorable animals with fun facts, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-puppy-kitten-coloring-page.html
+
+    #coloringbook #kidsactivities #christmasgifts #stockingstuffer #farmanimals'
+  book: cute-farm-days
+  link: https://pixelpunkstudio.shop/free-printable-puppy-kitten-coloring-page.html
+  priority: 4
+  needs_amazon: true
+  tiktok: cutefarm-wants-a-puppy
+  until: '2026-12-23'
+- key: pin-coloring-white-elephant-scene
+  platform: pinterest
+  kind: photo scene
+  board: Cozy Activities for Adults
+  title: The office gift swap present that got stolen three times | Cozy Christmas Coloring Book
+  hook: The office gift swap present that got stolen three times
+  description: 'The office gift swap present that got stolen three times. 50 peaceful holiday scenes drawn in bold,
+    easy lines for adults and seniors: cozy cottages, cardinals at the feeder, gingerbread houses and sleepy cats
+    by the fire. Single-sided pages and a "Did you know?" fun fact beside every picture. Try a free cardinal coloring
+    page on our website. #adultcoloring #christmascoloring #boldandeasy #coloringforseniors #cozychristmas'
+  alt: Cozy Christmas Coloring Book for Adults and Seniors, on an office desk with a small potted succulent and
+    a strand of silver tinsel, a keyboard softly out of focus behind, office daylight. No cups, mugs or glasses
+    anywhere
+  book: cozy-christmas-coloring
+  link: https://pixelpunkstudio.shop/free-printable-cardinal-christmas-coloring-page.html
+  priority: 2
+  needs_amazon: true
+  tiktok: coloring-white-elephant
+  until: '2026-12-22'
+- key: pin-coloring-white-elephant-open
+  platform: pinterest
+  kind: photo open
+  board: Cozy Activities for Adults
+  title: 50 bold, easy Christmas scenes, with a fun fact beside each one | Cozy Christmas Coloring Book
+  hook: 50 bold, easy Christmas scenes, with a fun fact beside each one
+  description: 'A real page from Cozy Christmas Coloring Book for Adults and Seniors. 50 bold, easy Christmas scenes,
+    with a fun fact beside each one. 50 peaceful holiday scenes drawn in bold, easy lines for adults and seniors:
+    cozy cottages, cardinals at the feeder, gingerbread houses and sleepy cats by the fire. Single-sided pages and
+    a "Did you know?" fun fact beside every picture. Try a free cardinal coloring page on our website. #adultcoloring
+    #christmascoloring #boldandeasy #coloringforseniors #cozychrist'
+  alt: Cozy Christmas Coloring Book for Adults and Seniors lying open at a real page
+  book: cozy-christmas-coloring
+  link: https://pixelpunkstudio.shop/free-printable-cardinal-christmas-coloring-page.html
+  priority: 2
+  needs_amazon: true
+  tiktok: coloring-white-elephant
+  until: '2026-12-22'
+- key: ig-coloring-white-elephant
+  platform: instagram
+  kind: photo carousel
+  title: Cozy Christmas Coloring Book for Adults and Seniors
+  hook: The office gift swap present that got stolen three times
+  caption: 'Office gift swap, $20 limit, and this was the gift everyone kept stealing. The winner colors on her
+    lunch break now 🎁
+
+    Cozy Christmas Coloring Book: 50 bold and easy holiday scenes, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-cardinal-christmas-coloring-page.html
+
+    #coloringbook #whiteelephant #officeparty #adultcoloring #christmasgifts'
+  book: cozy-christmas-coloring
+  link: https://pixelpunkstudio.shop/free-printable-cardinal-christmas-coloring-page.html
+  priority: 2
+  needs_amazon: true
+  tiktok: coloring-white-elephant
+  until: '2026-12-22'
+- key: pin-nostalgic-aunt-store-windows-scene
+  platform: pinterest
+  kind: photo scene
+  board: Cozy Activities for Adults
+  title: For the aunt who still remembers every Christmas store window of 1956
+  hook: For the aunt who still remembers every Christmas store window of 1956
+  description: 'For the aunt who still remembers every Christmas store window of 1956. 50 bold and easy Christmas
+    scenes from the 1950s and 60s: bubble lights, a station wagon bringing home the tree, milk bottles on the porch
+    and the family television. Single-sided pages, with a fun fact and a memory question beside every picture to
+    start conversations across the generations. Try a free vintage Christmas TV coloring page on our website. #nostalgicchristmas
+    #coloringforseniors #boldandeasy #vintagechristmas #gif'
+  alt: Nostalgic Christmas Coloring Book for Seniors, on a small round wooden table by a window in an apartment
+    at dusk, a pair of leather gloves and a small brass lamp glowing, city lights soft behind. No cups, mugs or
+    glasses anywhere
+  book: nostalgic-christmas-coloring
+  link: https://pixelpunkstudio.shop/free-printable-vintage-christmas-tv-coloring-page.html
+  priority: 2
+  needs_amazon: true
+  tiktok: nostalgic-aunt-store-windows
+  until: '2026-12-22'
+- key: pin-nostalgic-aunt-store-windows-open
+  platform: pinterest
+  kind: photo open
+  board: Cozy Activities for Adults
+  title: Store windows, tin toys and bubble lights, 50 scenes from a 1950s childhood
+  hook: Store windows, tin toys and bubble lights, 50 scenes from a 1950s childhood
+  description: 'A real page from Nostalgic Christmas Coloring Book for Seniors. Store windows, tin toys and bubble
+    lights, 50 scenes from a 1950s childhood. 50 bold and easy Christmas scenes from the 1950s and 60s: bubble lights,
+    a station wagon bringing home the tree, milk bottles on the porch and the family television. Single-sided pages,
+    with a fun fact and a memory question beside every picture to start conversations across the generations. Try
+    a free vintage Christmas TV coloring page on our website. #nost'
+  alt: Nostalgic Christmas Coloring Book for Seniors lying open at a real page
+  book: nostalgic-christmas-coloring
+  link: https://pixelpunkstudio.shop/free-printable-vintage-christmas-tv-coloring-page.html
+  priority: 2
+  needs_amazon: true
+  tiktok: nostalgic-aunt-store-windows
+  until: '2026-12-22'
+- key: ig-nostalgic-aunt-store-windows
+  platform: instagram
+  kind: photo carousel
+  title: Nostalgic Christmas Coloring Book for Seniors
+  hook: For the aunt who still remembers every Christmas store window of 1956
+  caption: 'My aunt colored the store window first, then told us what was in the real one, downtown, Christmas 1956
+    🎁
+
+    Nostalgic Christmas Coloring Book for Seniors: 50 bold and easy 1950s scenes, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-vintage-christmas-tv-coloring-page.html
+
+    #coloringbook #nostalgia #1950s #giftsforaunt #christmasgifts'
+  book: nostalgic-christmas-coloring
+  link: https://pixelpunkstudio.shop/free-printable-vintage-christmas-tv-coloring-page.html
+  priority: 2
+  needs_amazon: true
+  tiktok: nostalgic-aunt-store-windows
+  until: '2026-12-22'
+- key: pin-winter-snowed-in-break-scene
+  platform: pinterest
+  kind: photo scene
+  board: Word Search Puzzle Books
+  title: Snowed in over winter break? A survival kit for the whole family | Snowy Days Winter Word Search
+  hook: Snowed in over winter break? A survival kit for the whole family
+  description: 'Snowed in over winter break? A survival kit for the whole family. 55 winter activity puzzles, from
+    building snowmen to sipping hot cocoa. Large print word searches for teens, adults and seniors, with solutions.
+    Try a free winter puzzle on our website. #winterwordsearch #wordsearch #largeprint #winteractivities #puzzlebook'
+  alt: Snowy Days Winter Word Search, on a wooden bench in a mudroom, a pair of wet wool mittens and a knit hat
+    beside the book, snow boots on the floor below. No cups, mugs or glasses anywhere
+  book: winter-snowy-days
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: winter-snowed-in-break
+  until: '2027-02-20'
+- key: pin-winter-snowed-in-break-open
+  platform: pinterest
+  kind: photo open
+  board: Word Search Puzzle Books
+  title: 55 winter puzzles in large print, one per page | Snowy Days Winter Word Search
+  hook: 55 winter puzzles in large print, one per page
+  description: 'A real page from Snowy Days Winter Word Search. 55 winter puzzles in large print, one per page.
+    55 winter activity puzzles, from building snowmen to sipping hot cocoa. Large print word searches for teens,
+    adults and seniors, with solutions. Try a free winter puzzle on our website. #winterwordsearch #wordsearch #largeprint
+    #winteractivities #puzzlebook'
+  alt: Snowy Days Winter Word Search lying open at a real page
+  book: winter-snowy-days
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: winter-snowed-in-break
+  until: '2027-02-20'
+- key: ig-winter-snowed-in-break
+  platform: instagram
+  kind: photo carousel
+  title: Snowy Days Winter Word Search
+  hook: Snowed in over winter break? A survival kit for the whole family
+  caption: 'Day 5 of being snowed in with the whole family. Puzzle 22, and nobody''s fighting. A small miracle ❄️
+
+    Snowy Days Winter Word Search: 55 large print puzzles, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-winter-word-search.html
+
+    #wordsearch #snowedin #winterbreak #familytime #largeprint'
+  book: winter-snowy-days
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: winter-snowed-in-break
+  until: '2027-01-15'
+  start: '2026-12-26'
+- key: pin-bughunt-magnifying-glass-scene
+  platform: pinterest
+  kind: photo scene
+  board: Kids Coloring & Activity Books
+  title: Got a magnifying glass for Christmas? Give it something worth inspecting
+  hook: Got a magnifying glass for Christmas? Give it something worth inspecting
+  description: 'Got a magnifying glass for Christmas? Give it something worth inspecting. 55 bug word searches for
+    kids ages 4 to 10, with color-the-letters puzzles: find each word, then color it in. Fun, screen-free practice
+    for spelling and focus. Try a free bug puzzle on our website. #wordsearchforkids #bugs #kidsactivities #preschool
+    #screenfree'
+  alt: Bug Hunt Word Search Coloring Book, on a child's wooden table, the same big magnifying glass as in the other
+    photo (round brass rim, black handle, not a toy), a few chunky crayons and a small potted plant, daylight. No
+    cups, mugs or glasses anywhere
+  book: bug-hunt
+  link: https://pixelpunkstudio.shop/free-printable-bug-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  tiktok: bughunt-magnifying-glass
+- key: pin-bughunt-magnifying-glass-open
+  platform: pinterest
+  kind: photo open
+  board: Kids Coloring & Activity Books
+  title: 55 bug word searches. Find the words, then color in the letters | Bug Hunt Word Search Coloring Book
+  hook: 55 bug word searches. Find the words, then color in the letters
+  description: 'A real page from Bug Hunt Word Search Coloring Book. 55 bug word searches. Find the words, then
+    color in the letters. 55 bug word searches for kids ages 4 to 10, with color-the-letters puzzles: find each
+    word, then color it in. Fun, screen-free practice for spelling and focus. Try a free bug puzzle on our website.
+    #wordsearchforkids #bugs #kidsactivities #preschool #screenfree'
+  alt: Bug Hunt Word Search Coloring Book lying open at a real page
+  book: bug-hunt
+  link: https://pixelpunkstudio.shop/free-printable-bug-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  tiktok: bughunt-magnifying-glass
+- key: ig-bughunt-magnifying-glass
+  platform: instagram
+  kind: photo carousel
+  title: Bug Hunt Word Search Coloring Book
+  hook: Got a magnifying glass for Christmas? Give it something worth inspecting
+  caption: 'Santa brought a magnifying glass, and the cat, the houseplants and Mom have all been inspected. Now
+    there are bugs to find instead 🐞🔍
+
+    Bug Hunt Word Search Coloring Book for kids: 55 puzzles, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-bug-word-search-for-kids.html
+
+    #wordsearch #kidsactivities #bugs #screenfree #winterbreak'
+  book: bug-hunt
+  link: https://pixelpunkstudio.shop/free-printable-bug-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  tiktok: bughunt-magnifying-glass
+  start: '2026-12-26'
+  until: '2027-01-15'
+- key: pin-hygge-between-the-holidays-scene
+  platform: pinterest
+  kind: photo scene
+  board: Word Search Puzzle Books
+  title: That week between Christmas and New Year when nobody knows what day it is
+  hook: That week between Christmas and New Year when nobody knows what day it is
+  description: 'That week between Christmas and New Year when nobody knows what day it is. 55 relaxing large print
+    word searches inspired by hygge, the Scandinavian art of cozy living: candlelit evenings, knitting by the fire,
+    the northern lights and Swedish fika. 1,650 words that never repeat, one puzzle per page. Try a free hygge puzzle
+    on our website. #hygge #wordsearch #largeprint #cozywinter #puzzlebook'
+  alt: Cozy Winter Hygge Word Search, on a wide window seat with a grey wool blanket, a frosty forest outside the
+    window, a pencil beside the book, soft daylight. No cups, mugs or glasses anywhere
+  book: cozy-winter-hygge
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: hygge-between-the-holidays
+- key: pin-hygge-between-the-holidays-open
+  platform: pinterest
+  kind: photo open
+  board: Word Search Puzzle Books
+  title: 55 cozy large print puzzles. No alarms, no plans | Cozy Winter Hygge Word Search
+  hook: 55 cozy large print puzzles. No alarms, no plans
+  description: 'A real page from Cozy Winter Hygge Word Search. 55 cozy large print puzzles. No alarms, no plans.
+    55 relaxing large print word searches inspired by hygge, the Scandinavian art of cozy living: candlelit evenings,
+    knitting by the fire, the northern lights and Swedish fika. 1,650 words that never repeat, one puzzle per page.
+    Try a free hygge puzzle on our website. #hygge #wordsearch #largeprint #cozywinter #puzzlebook'
+  alt: Cozy Winter Hygge Word Search lying open at a real page
+  book: cozy-winter-hygge
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: hygge-between-the-holidays
+- key: ig-hygge-between-the-holidays
+  platform: instagram
+  kind: photo carousel
+  title: Cozy Winter Hygge Word Search
+  hook: That week between Christmas and New Year when nobody knows what day it is
+  caption: 'That week between Christmas and New Year. Is it Tuesday? Doesn''t matter. Puzzle 12 ❄️
+
+    Cozy Winter Hygge Word Search: 55 large print puzzles, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-hygge-word-search.html
+
+    #hygge #wordsearch #slowliving #holidayweek #largeprint'
+  book: cozy-winter-hygge
+  link: https://pixelpunkstudio.shop/free-printable-hygge-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: hygge-between-the-holidays
+  start: '2026-12-26'
+  until: '2026-12-31'
+- key: pin-cutebug-blanket-fort-scene
+  platform: pinterest
+  kind: photo scene
+  board: Kids Coloring & Activity Books
+  title: Grandkids staying for the holidays? One cute bug to color every afternoon
+  hook: Grandkids staying for the holidays? One cute bug to color every afternoon
+  description: 'Grandkids staying for the holidays? One cute bug to color every afternoon. 50 adorable bugs and
+    insects to color, each in its own natural home, with a "Did you know?" fun fact on every page. Bold, thick lines,
+    single-sided pages and a story page beside every drawing. Try a free ladybug coloring page on our website. #coloringbook
+    #kidscoloring #bugs #insects #kidsactivities'
+  alt: Cute Bug Days Coloring Book, on a low play table inside a blanket fort, warm fairy lights above, a few chunky
+    crayons, soft light through the blankets. No cups, mugs or glasses anywhere
+  book: cute-bug-days
+  link: https://pixelpunkstudio.shop/free-printable-ladybug-coloring-page.html
+  priority: 3
+  needs_amazon: true
+  tiktok: cutebug-blanket-fort
+- key: pin-cutebug-blanket-fort-open
+  platform: pinterest
+  kind: photo open
+  board: Kids Coloring & Activity Books
+  title: 50 cute bugs to color, with a fun fact on every page | Cute Bug Days Coloring Book
+  hook: 50 cute bugs to color, with a fun fact on every page
+  description: 'A real page from Cute Bug Days Coloring Book. 50 cute bugs to color, with a fun fact on every page.
+    50 adorable bugs and insects to color, each in its own natural home, with a "Did you know?" fun fact on every
+    page. Bold, thick lines, single-sided pages and a story page beside every drawing. Try a free ladybug coloring
+    page on our website. #coloringbook #kidscoloring #bugs #insects #kidsactivities'
+  alt: Cute Bug Days Coloring Book lying open at a real page
+  book: cute-bug-days
+  link: https://pixelpunkstudio.shop/free-printable-ladybug-coloring-page.html
+  priority: 3
+  needs_amazon: true
+  tiktok: cutebug-blanket-fort
+- key: ig-cutebug-blanket-fort
+  platform: instagram
+  kind: photo carousel
+  title: Cute Bug Days Coloring Book
+  hook: Grandkids staying for the holidays? One cute bug to color every afternoon
+  caption: 'The grandkids are here until New Year''s, and quiet time is now "bug time" in the blanket fort. Grandpa
+    colored one too, outside the lines (on purpose, he says) 🐞
+
+    Cute Bug Days Coloring Book for ages 3-10: 50 bugs, a fun fact on every page, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-ladybug-coloring-page.html
+
+    #coloringbook #kidsactivities #grandpa #blanketfort #bugs'
+  book: cute-bug-days
+  link: https://pixelpunkstudio.shop/free-printable-ladybug-coloring-page.html
+  priority: 3
+  needs_amazon: true
+  tiktok: cutebug-blanket-fort
+  start: '2026-12-26'
+  until: '2027-01-01'
+- key: pin-retirement-first-january-scene
+  platform: pinterest
+  kind: photo scene
+  board: Word Search Puzzle Books
+  title: The first January in years with no going back to work | Retirement Word Search
+  hook: The first January in years with no going back to work
+  description: 'The first January in years with no going back to work. 55 fun puzzles inspired by hobbies, travel,
+    creativity and wellness. A large print word search book for a happy, active retirement, and a thoughtful retirement
+    gift. Try a free retirement puzzle on our website. #retirementgift #wordsearch #largeprint #retirement #giftsforseniors'
+  alt: Retirement Word Search, on a weathered wooden picnic table by a frozen lake, a camera and a wool scarf beside
+    the book, frost and morning sun. No cups, mugs or glasses anywhere
+  book: retirement
+  link: https://pixelpunkstudio.shop/free-printable-retirement-word-search.html
+  priority: 4
+  needs_amazon: true
+  tiktok: retirement-first-january
+- key: pin-retirement-first-january-open
+  platform: pinterest
+  kind: photo open
+  board: Word Search Puzzle Books
+  title: 55 large print puzzles about hobbies, travel, creativity and wellness | Retirement Word Search
+  hook: 55 large print puzzles about hobbies, travel, creativity and wellness
+  description: 'A real page from Retirement Word Search. 55 large print puzzles about hobbies, travel, creativity
+    and wellness. 55 fun puzzles inspired by hobbies, travel, creativity and wellness. A large print word search
+    book for a happy, active retirement, and a thoughtful retirement gift. Try a free retirement puzzle on our website.
+    #retirementgift #wordsearch #largeprint #retirement #giftsforseniors'
+  alt: Retirement Word Search lying open at a real page
+  book: retirement
+  link: https://pixelpunkstudio.shop/free-printable-retirement-word-search.html
+  priority: 4
+  needs_amazon: true
+  tiktok: retirement-first-january
+- key: ig-retirement-first-january
+  platform: instagram
+  kind: photo carousel
+  title: Retirement Word Search
+  hook: The first January in years with no going back to work
+  caption: 'First January of retirement, and Dad''s resolution is to learn photography. He started with the photography
+    puzzle 📷
+
+    Retirement Word Search: 55 large print puzzles, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-retirement-word-search.html
+
+    #retirement #wordsearch #newyear #giftsfordad #largeprint'
+  book: retirement
+  link: https://pixelpunkstudio.shop/free-printable-retirement-word-search.html
+  priority: 4
+  needs_amazon: true
+  tiktok: retirement-first-january
+  start: '2027-01-01'
+  until: '2027-01-20'
+- key: pin-art-museum-resolution-scene
+  platform: pinterest
+  kind: photo scene
+  board: Word Search Puzzle Books
+  title: 'A New Year''s resolution for art lovers: one museum a month | Art Lover''s Word Search'
+  hook: 'A New Year''s resolution for art lovers: one museum a month'
+  description: 'A New Year''s resolution for art lovers: one museum a month. A gallery tour through six centuries
+    of art: every puzzle faces a famous painting, the painter''s story and a surprising fun fact, from the day the
+    Mona Lisa was stolen to the story behind The Starry Night. 55 large print word searches and 1,650 words that
+    never repeat. A thoughtful gift for art lovers. Try a free Leonardo da Vinci puzzle on our website. #artlovers
+    #arthistory #wordsearch #largeprint #giftsforartlovers'
+  alt: Art Lover's Word Search, on a pale wooden table by a window, a pair of reading glasses and a wool beret beside
+    the book, winter daylight. No cups, mugs or glasses anywhere
+  book: art-lovers-word-search
+  link: https://pixelpunkstudio.shop/free-printable-leonardo-da-vinci-word-search.html
+  priority: 2
+  needs_amazon: true
+  tiktok: art-museum-resolution
+- key: pin-art-museum-resolution-open
+  platform: pinterest
+  kind: photo open
+  board: Word Search Puzzle Books
+  title: 55 great painters, the story behind each painting, and a large print puzzle
+  hook: 55 great painters, the story behind each painting, and a large print puzzle
+  description: 'A real page from Art Lover''s Word Search. 55 great painters, the story behind each painting, and
+    a large print puzzle. A gallery tour through six centuries of art: every puzzle faces a famous painting, the
+    painter''s story and a surprising fun fact, from the day the Mona Lisa was stolen to the story behind The Starry
+    Night. 55 large print word searches and 1,650 words that never repeat. A thoughtful gift for art lovers. Try
+    a free Leonardo da Vinci puzzle on our website. #artlovers #arthistory #w'
+  alt: Art Lover's Word Search lying open at a real page
+  book: art-lovers-word-search
+  link: https://pixelpunkstudio.shop/free-printable-leonardo-da-vinci-word-search.html
+  priority: 2
+  needs_amazon: true
+  tiktok: art-museum-resolution
+- key: ig-art-museum-resolution
+  platform: instagram
+  kind: photo carousel
+  title: Art Lover's Word Search
+  hook: 'A New Year''s resolution for art lovers: one museum a month'
+  caption: 'Mom''s resolution this year is one museum a month. She did the Friedrich puzzle first, so at the museum
+    she gave ME the tour 🖼️
+
+    Art Lover''s Word Search: 55 large print puzzles about great painters, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-leonardo-da-vinci-word-search.html
+
+    #wordsearch #arthistory #newyearresolution #museum #largeprint'
+  book: art-lovers-word-search
+  link: https://pixelpunkstudio.shop/free-printable-leonardo-da-vinci-word-search.html
+  priority: 2
+  needs_amazon: true
+  tiktok: art-museum-resolution
+  start: '2027-01-01'
+  until: '2027-01-31'
+- key: pin-farm-back-to-school-brain-scene
+  platform: pinterest
+  kind: photo scene
+  board: Kids Coloring & Activity Books
+  title: Last days of winter break? Time to find that school brain again | Life on the Farm Word Search
+  hook: Last days of winter break? Time to find that school brain again
+  description: 'Last days of winter break? Time to find that school brain again. 50 farm-themed word searches with
+    fun facts about animals and activities, for kids ages 6 to 10. Screen-free fun that builds vocabulary and spelling.
+    Try a free farm puzzle on our website. #wordsearchforkids #farmanimals #kidsactivities #homeschool #screenfree'
+  alt: Life on the Farm Word Search for Kids, on a breakfast table by a window with snow outside, a bowl of oranges
+    and a pencil beside the book, morning light. No cups, mugs or glasses anywhere
+  book: life-on-the-farm
+  link: https://pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  tiktok: farm-back-to-school-brain
+- key: pin-farm-back-to-school-brain-open
+  platform: pinterest
+  kind: photo open
+  board: Kids Coloring & Activity Books
+  title: 50 farm word searches for kids, each one with a fun fact | Life on the Farm Word Search for Kids
+  hook: 50 farm word searches for kids, each one with a fun fact
+  description: 'A real page from Life on the Farm Word Search for Kids. 50 farm word searches for kids, each one
+    with a fun fact. 50 farm-themed word searches with fun facts about animals and activities, for kids ages 6 to
+    10. Screen-free fun that builds vocabulary and spelling. Try a free farm puzzle on our website. #wordsearchforkids
+    #farmanimals #kidsactivities #homeschool #screenfree'
+  alt: Life on the Farm Word Search for Kids lying open at a real page
+  book: life-on-the-farm
+  link: https://pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  tiktok: farm-back-to-school-brain
+- key: ig-farm-back-to-school-brain
+  platform: instagram
+  kind: photo carousel
+  title: Life on the Farm Word Search for Kids
+  hook: Last days of winter break? Time to find that school brain again
+  caption: 'One farm puzzle every morning of the first week back. By Monday my son was telling his teacher that
+    goats can talk. School brain, found 🐐
+
+    Life on the Farm Word Search for Kids, ages 6-10: 50 puzzles with fun facts, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+
+    #wordsearch #kidsactivities #backtoschool #screenfree #farmanimals'
+  book: life-on-the-farm
+  link: https://pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+  priority: 4
+  needs_amazon: true
+  tiktok: farm-back-to-school-brain
+  start: '2027-01-01'
+  until: '2027-01-08'
+- key: pin-winter-dad-curling-fan-scene
+  platform: pinterest
+  kind: photo scene
+  board: Word Search Puzzle Books
+  title: For the dad who discovered curling on TV and yells "SWEEP!" at the screen
+  hook: For the dad who discovered curling on TV and yells "SWEEP!" at the screen
+  description: 'For the dad who discovered curling on TV and yells "SWEEP!" at the screen. 55 winter activity puzzles,
+    from building snowmen to sipping hot cocoa. Large print word searches for teens, adults and seniors, with solutions.
+    Try a free winter puzzle on our website. #winterwordsearch #wordsearch #largeprint #winteractivities #puzzlebook'
+  alt: Snowy Days Winter Word Search, on a coffee table in front of a sofa, a bowl of popcorn beside the book, a
+    television glowing softly out of focus behind. No cups, mugs or glasses anywhere
+  book: winter-snowy-days
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: winter-dad-curling-fan
+  until: '2027-02-20'
+- key: pin-winter-dad-curling-fan-open
+  platform: pinterest
+  kind: photo open
+  board: Word Search Puzzle Books
+  title: 55 winter puzzles in large print, curling included | Snowy Days Winter Word Search
+  hook: 55 winter puzzles in large print, curling included
+  description: 'A real page from Snowy Days Winter Word Search. 55 winter puzzles in large print, curling included.
+    55 winter activity puzzles, from building snowmen to sipping hot cocoa. Large print word searches for teens,
+    adults and seniors, with solutions. Try a free winter puzzle on our website. #winterwordsearch #wordsearch #largeprint
+    #winteractivities #puzzlebook'
+  alt: Snowy Days Winter Word Search lying open at a real page
+  book: winter-snowy-days
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: winter-dad-curling-fan
+  until: '2027-02-20'
+- key: ig-winter-dad-curling-fan
+  platform: instagram
+  kind: photo carousel
+  title: Snowy Days Winter Word Search
+  hook: For the dad who discovered curling on TV and yells "SWEEP!" at the screen
+  caption: 'Dad discovered curling on TV this winter. Now he says "hammer" and "house" like he invented them 🥌
+
+    Snowy Days Winter Word Search: 55 large print puzzles, on Amazon.
+
+    Try a free page at home: link in bio 👉 pixelpunkstudio.shop/free-printable-winter-word-search.html
+
+    #wordsearch #curling #giftsfordad #winter #largeprint'
+  book: winter-snowy-days
+  link: https://pixelpunkstudio.shop/free-printable-winter-word-search.html
+  priority: 3
+  needs_amazon: true
+  tiktok: winter-dad-curling-fan
+  until: '2027-02-20'
+  start: '2027-01-04'

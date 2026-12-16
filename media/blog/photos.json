@@ -35,6 +35,25 @@
    "width": 1000
   }
  },
+ "back-to-school-after-winter-break": {
+  "activities": {
+   "file": "media/blog/back-to-school-after-winter-break-activities.jpg",
+   "height": 1500,
+   "prompt": "A quiet after-school corner at a wooden kitchen table on a gray winter afternoon: an open tin of chunky crayons, a few colored pencils, a sheet of paper with a child's simple crayon drawing of a snowy house and a tree (only pictures, no words), a small plate of apple slices, and a warm table lamp switched on. A window behind with soft gray daylight and a snowy yard, out of focus. Cozy, calm, unhurried. Photorealistic photo, natural light, vertical 2:3 portrait format. Keep the main subject in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows it whole. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people or hands. No cups, mugs or drinks. No puzzles, grids or printed pages.",
+   "puzzle": false,
+   "source": "codex",
+   "width": 1000
+  },
+  "hero": {
+   "file": "media/blog/back-to-school-after-winter-break-hero.jpg",
+   "height": 1500,
+   "prompt": "A home entryway on an early winter school morning: a child's small plain navy backpack hanging on a wooden wall hook, a red knitted hat and a pair of mittens on the hook next to it, small snow boots side by side on a doormat below, a painted white wall, and soft blue morning light coming from a frosty window beside the door. Calm, tidy, a fresh start. Photorealistic photo, natural light, vertical 2:3 portrait format. Keep the main subject in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows it whole. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people or hands. No cups, mugs or drinks. No puzzles, grids or printed pages.",
+   "puzzle": false,
+   "source": "codex",
+   "wide": "media/blog/back-to-school-after-winter-break-hero-wide.jpg",
+   "width": 1000
+  }
+ },
  "boxing-day-at-home": {
   "hero": {
    "file": "media/blog/boxing-day-at-home-hero.jpg",
@@ -551,6 +570,25 @@
    "user": "ArtTower",
    "user_page": "https://pixabay.com/users/ArtTower-5337/",
    "wide": "media/blog/fall-activities-for-seniors-indoors-hero-wide.jpg",
+   "width": 1000
+  }
+ },
+ "find-your-quiet-hobby-puzzles": {
+  "hero": {
+   "file": "media/blog/find-your-quiet-hobby-puzzles-hero.jpg",
+   "height": 1500,
+   "prompt": "A calm still life on a light oak table beside a large window on a winter afternoon: a small glass jar full of well-used colored pencils in soft colors, a few loose graphite pencils, a little brass pencil sharpener with curled wood shavings, a closed plain sage-green linen sketchbook, and a sprig of eucalyptus in a small ceramic vase. Through the window, a snowy garden softly out of focus. Soft side light, gentle shadows, shallow depth of field, quiet and uncluttered, plenty of empty table. Photorealistic photo, natural light, vertical 2:3 portrait format. Keep the main subject in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows it whole. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people or hands. No cups, mugs or drinks. No puzzles, grids or printed pages.",
+   "puzzle": false,
+   "source": "codex",
+   "wide": "media/blog/find-your-quiet-hobby-puzzles-hero-wide.jpg",
+   "width": 1000
+  },
+  "tastetest": {
+   "file": "media/blog/find-your-quiet-hobby-puzzles-tastetest.jpg",
+   "height": 1500,
+   "prompt": "A cozy window seat in a home on a winter afternoon: a deep window bench with a cream cushion, two linen pillows in muted rust and oatmeal, a folded chunky knit blanket, and a small woven basket holding a few pencils and a closed plain notebook. A trailing houseplant on the sill. Outside the window, bare birch trees and light snow, softly blurred. Warm low sunlight across the cushions, calm and inviting, nobody there. Photorealistic photo, natural light, vertical 2:3 portrait format. Keep the main subject in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows it whole. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people or hands. No cups, mugs or drinks. No puzzles, grids or printed pages.",
+   "puzzle": false,
+   "source": "codex",
    "width": 1000
   }
  },

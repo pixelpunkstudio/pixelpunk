@@ -4469,5 +4469,161 @@
     "when": "2027-01-08T12:14:00-05:00",
     "first_planned": "2027-01-08T12:14:00-05:00",
     "approved": "article rule 2026-12-11T04:54:29-05:00"
+  },
+  "pin-back-to-school-after-winter-break": {
+    "status": "draft"
+  },
+  "pin-back-to-school-after-winter-break-2": {
+    "status": "draft"
+  },
+  "pin-back-to-school-after-winter-break-3": {
+    "status": "draft"
+  },
+  "ig-back-to-school-after-winter-break": {
+    "status": "draft"
+  },
+  "pin-find-your-quiet-hobby-puzzles": {
+    "status": "draft"
+  },
+  "pin-find-your-quiet-hobby-puzzles-2": {
+    "status": "draft"
+  },
+  "pin-find-your-quiet-hobby-puzzles-3": {
+    "status": "draft"
+  },
+  "ig-find-your-quiet-hobby-puzzles": {
+    "status": "draft"
+  },
+  "pin-hygge-cabin-no-wifi-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-hygge-cabin-no-wifi-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-hygge-cabin-no-wifi": {
+    "status": "draft"
+  },
+  "pin-cutefarm-wants-a-puppy-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-cutefarm-wants-a-puppy-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-cutefarm-wants-a-puppy": {
+    "status": "draft"
+  },
+  "pin-coloring-white-elephant-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-coloring-white-elephant-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-coloring-white-elephant": {
+    "status": "draft"
+  },
+  "pin-nostalgic-aunt-store-windows-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-nostalgic-aunt-store-windows-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-nostalgic-aunt-store-windows": {
+    "status": "draft"
+  },
+  "pin-winter-snowed-in-break-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-winter-snowed-in-break-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-winter-snowed-in-break": {
+    "status": "draft"
+  },
+  "pin-bughunt-magnifying-glass-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-bughunt-magnifying-glass-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-bughunt-magnifying-glass": {
+    "status": "draft"
+  },
+  "pin-hygge-between-the-holidays-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-hygge-between-the-holidays-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-hygge-between-the-holidays": {
+    "status": "draft"
+  },
+  "pin-cutebug-blanket-fort-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-cutebug-blanket-fort-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-cutebug-blanket-fort": {
+    "status": "draft"
+  },
+  "pin-retirement-first-january-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-retirement-first-january-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-retirement-first-january": {
+    "status": "draft"
+  },
+  "pin-art-museum-resolution-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-art-museum-resolution-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-art-museum-resolution": {
+    "status": "draft"
+  },
+  "pin-farm-back-to-school-brain-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-farm-back-to-school-brain-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-farm-back-to-school-brain": {
+    "status": "draft"
+  },
+  "pin-winter-dad-curling-fan-scene": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "pin-winter-dad-curling-fan-open": {
+    "status": "stopped",
+    "note": "IG only: photo pins stopped since 2026-12-08 (value pins rule), added 2026-12-14"
+  },
+  "ig-winter-dad-curling-fan": {
+    "status": "draft"
   }
 }
