@@ -2075,7 +2075,7 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "pin-jumbo-grandpa-wont-admit-open": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-16T14:10:00-05:00",
     "first_planned": "2026-12-18T14:10:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2091,7 +2091,9 @@
         "moved_to": "2026-12-16T14:10:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "url": "https://www.pinterest.com/pin/1127166613028249443/",
+    "published_at": "2026-12-16T14:15-05:00"
   },
   "ig-jumbo-grandpa-wont-admit": {
     "status": "published",
