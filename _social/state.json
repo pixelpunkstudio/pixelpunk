@@ -3420,10 +3420,12 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-christmas-in-india-classroom": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-16T12:37:00-05:00",
     "first_planned": "2026-12-16T12:37:00-05:00",
-    "approved": "article rule 2026-11-15 (swap out book posts, as on 2026-11-13)"
+    "approved": "article rule 2026-11-15 (swap out book posts, as on 2026-11-13)",
+    "url": "https://www.instagram.com/p/DhBLAxhDxUa/",
+    "published_at": "2026-12-16T12:45-05:00"
   },
   "pin-christmas-traditions-canada-kids": {
     "status": "published",
