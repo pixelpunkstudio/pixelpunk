@@ -814,6 +814,25 @@
    "width": 1000
   }
  },
+ "long-winter-evenings-activities": {
+  "hero": {
+   "file": "media/blog/long-winter-evenings-activities-hero.jpg",
+   "height": 1500,
+   "prompt": "A quiet living room corner on a winter evening just after dark: a comfortable upholstered armchair in a soft rust or ochre fabric with a chunky knitted throw over one arm, a brass floor lamp beside it casting a warm pool of light, a small round wooden side table with a closed hardback book and a pair of reading glasses, a wicker basket of yarn balls with knitting needles on the floor. Behind the chair a tall window shows the deep blue dusk outside, bare trees and a snowy garden faintly visible, the room warm and golden against the cold blue window. Calm, uncluttered, homely, plenty of empty floor and wall. Photorealistic interior photo, natural warm lamplight, gentle shadows, vertical 2:3 portrait format. Keep the armchair and lamp in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows them whole. Nothing written anywhere: no words, letters, numbers, labels, logos or brands, the book spine and cover plain. No people, faces or hands. No cups, mugs, glasses of drink or candles. No puzzles, grids or printed pages. No television or screens.",
+   "puzzle": false,
+   "source": "codex",
+   "wide": "media/blog/long-winter-evenings-activities-hero-wide.jpg",
+   "width": 1000
+  },
+  "share": {
+   "file": "media/blog/long-winter-evenings-activities-share.jpg",
+   "height": 1500,
+   "prompt": "A quiet residential street on a winter evening at blue hour: a row of three or four small old houses with snow on the roofs and front gardens, every house with warm yellow light glowing in its windows, a lamp post with a soft light, a cleared path and low picket fences, bare trees, fresh snow on the ground, deep blue sky with the last light of dusk. The feeling of neighbors at home on a cold night, calm and welcoming. Photorealistic photo, natural light, vertical 2:3 portrait format. Keep the lit houses in the middle of the frame vertically, with calm sky above and snow below, so a wide horizontal crop through the middle still shows them. Nothing written anywhere: no words, letters, house numbers, signs, logos or brands. No people, no cars. No snowflakes falling.",
+   "puzzle": false,
+   "source": "codex",
+   "width": 1000
+  }
+ },
  "make-printable-puzzles-last": {
   "hero": {
    "file": "media/blog/make-printable-puzzles-last-hero.jpg",

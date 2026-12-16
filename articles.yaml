@@ -3,6 +3,144 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: long-winter-evenings-activities
+    title: "Long Winter Evenings Feel Endless? 12 Calm Indoor Activities for Adults and Seniors"
+    description: >-
+      Dark by five and nothing but TV until bedtime? Why winter evenings feel so long after the holidays, a simple
+      way to give them a shape, 12 calm indoor activities for adults and seniors (six for evenings on your own, six to
+      share, even from afar) and free printable puzzles for tonight.
+    date: 2027-01-09
+    topics: [Activity ideas, Seasonal ideas, Seniors & groups]
+    photos:
+      - slot: hero
+        query: reading lamp armchair evening
+        wide_focus: [0.5, 0.55]
+        alt: A rust armchair with a knitted throw beside a brass floor lamp, a basket of yarn and a small table, snowy garden at dusk outside the window
+      - slot: share
+        after: 6 ways to share a winter evening, even from afar
+        query: snowy street houses evening lights
+        alt: A row of red, yellow, green and white wooden houses with lit windows on a snowy evening, a street lamp glowing at blue hour
+    related: [winter-snowy-days, cozy-winter-hygge, nostalgia-trivia, art-lovers-word-search]
+    printables: [free-printable-winter-word-search, free-printable-hygge-word-search, free-printable-1950s-trivia-for-seniors, free-printable-leonardo-da-vinci-word-search]
+    social:
+      tags: "#winterevenings #indooractivities #activitiesforseniors #wordsearch #printables"
+      pins:
+        - {photo: hero, design: top, kicker: "Long winter evenings", headline: "12 Calm Indoor Activities for Winter Evenings"}
+        - {photo: share, design: list, kicker: "Quiet evenings alone?", headline: "6 Ways to Share a Winter Evening", from: "6 ways to share a winter evening, even from afar"}
+        - design: pages
+          kicker: "Print one tonight"
+          headline: "Free Winter Puzzles to Print for Long Evenings"
+          pages: [{page: cozy-winter-hygge, label: Hygge}, {page: winter-snowy-days, label: Winter}, {page: nostalgia-trivia, label: Trivia}]
+      instagram:
+        headline: Winter evenings feel endless?
+        list_title: Calm ideas for a quiet evening
+        from: "6 calm things to do on your own"
+        caption: |-
+          Dark by five, the visitors gone home and four long hours until bedtime? 🌙
+          Our new article explains why winter evenings drag after the holidays and shares 12 calm indoor activities for adults and seniors: six for evenings on your own, six to share, even from afar.
+          Read it and print a free puzzle for tonight: link in bio 👉 pixelpunkstudio.shop
+          #winterevenings #indooractivities #activitiesforseniors #wordsearch #printables
+    body: |
+      <p>In December the evenings fill themselves: visits, cooking, wrapping, phone calls. Then January arrives, the
+      visitors go home, and it is dark by five o'clock again. From dinner to bedtime there are four or five long hours,
+      it is too cold to go out, and the television fills them without making them feel any shorter. If you live alone,
+      the quiet can feel even bigger. You don't need a busy schedule to change that, just a few calm things that make
+      an evening feel like your own. Here is why winter evenings drag after the holidays, a simple way to give them a
+      shape, and 12 indoor activities for adults and seniors: six for evenings on your own and six to share, even with
+      people who live far away.</p>
+
+      <h2>Why winter evenings feel so long after the holidays</h2>
+      <ul>
+        <li><strong>It gets dark so early.</strong> When the sun sets before five, the evening starts in the middle of
+        the afternoon and seems to go on forever.</li>
+        <li><strong>The house goes quiet.</strong> After weeks of visits and cooking for others, the sudden calm can feel
+        more like emptiness than rest.</li>
+        <li><strong>The cold keeps you in.</strong> The evening walk, the club or the visit to a neighbor all feel like too
+        much effort on an icy night.</li>
+        <li><strong>The TV fills the gap.</strong> It passes the hours, but many people go to bed feeling restless rather
+        than relaxed.</li>
+      </ul>
+
+      <h2>Give the evening a simple shape</h2>
+      <p>An evening with no plan feels longer than one with a beginning, a middle and an end. You don't need a
+      timetable, just three small anchors:</p>
+      <ul>
+        <li><strong>Start the evening on purpose.</strong> When it gets dark, draw the curtains, switch on the lamps, put
+        on some music and decide what tonight is for.</li>
+        <li><strong>Something for your hands or your head after dinner.</strong> This is the time for the activities
+        below: a puzzle, a craft, a call.</li>
+        <li><strong>A slow last hour.</strong> Softer light, the TV off, one easy puzzle or a few pages of a book, the
+        same small routine every night, so the evening has a clear end.</li>
+      </ul>
+
+      <h2>6 calm things to do on your own</h2>
+      <ol>
+        <li><strong>One puzzle a night, from page one.</strong> Start a winter puzzle book at the first page, solve one
+        puzzle every evening and write the date beside it. The dated pages pile up quickly, and that small streak is
+        surprisingly satisfying. Our free <a href="free-printable-winter-word-search.html">stargazing word search</a>
+        makes a good first evening.</li>
+        <li><strong>Coloring with an audiobook.</strong> Put on an audiobook or a radio play and color a bold, easy page
+        while you listen. Your hands are busy, your ears follow the story, and an hour passes gently. Many libraries
+        lend audiobooks for free through an app.</li>
+        <li><strong>One craft for the whole winter.</strong> Choose a single project that lasts until spring: a scarf in
+        simple stitches, a granny-square blanket, a model ship or a cross-stitch. Twenty minutes a night, and by March
+        you have something finished to show.</li>
+        <li><strong>A museum from your armchair.</strong> Pick one famous painting each evening, look at it closely in a
+        library book or on a tablet, and read its story. Our free
+        <a href="free-printable-leonardo-da-vinci-word-search.html">Leonardo da Vinci word search</a> tells the story of
+        the Mona Lisa beside the puzzle, and <a href="art-lovers-word-search.html">Art Lover's Word Search</a> puts a
+        famous painting and its story beside each of its 55 puzzles.</li>
+        <li><strong>Plan your spring garden.</strong> January is when the seed catalogs arrive. Leaf through them with a
+        pencil, sketch the beds or the balcony pots and make a list of what to sow. Spring feels much closer once it's on
+        paper.</li>
+        <li><strong>Write one story a night.</strong> Keep a notebook for the family and write down one memory each
+        evening: your first job, a winter from your childhood, the day you met someone special. A few lines are enough,
+        and one day the grandchildren will be glad you did.</li>
+      </ol>
+
+      <h2>6 ways to share a winter evening, even from afar</h2>
+      <ol start="7">
+        <li><strong>Solve the same puzzle on the phone.</strong> Print the same free word search as a friend or a
+        grandchild, call at an agreed time and race each other, or take turns reading out the words you find. The call
+        has a topic, and nobody has to fill the silence.</li>
+        <li><strong>A trivia evening with neighbors.</strong> Invite two or three neighbors for an hour, one week at your
+        place and the next at theirs. Our free <a href="free-printable-1950s-trivia-for-seniors.html">1950s trivia
+        quiz</a> gets the stories flowing, from hula hoops to TV dinners. Keep the snacks simple.</li>
+        <li><strong>Film night at a distance.</strong> Choose an old film with a friend who lives far away, press play at
+        the same time and call each other afterwards, or text during the best scenes.</li>
+        <li><strong>Join one evening group.</strong> Libraries, community centers, choirs and churches run book clubs,
+        card evenings and craft circles all winter. Pick one, go every week, and ask whether someone can give you a lift
+        if you'd rather not drive in the dark.</li>
+        <li><strong>Make something for someone else.</strong> Knit hats for a hospital or a shelter, or write cards for
+        the residents of a local care home (call first to ask what they need). A quiet evening feels different when it
+        is working toward a gift.</li>
+        <li><strong>Mail a homemade word search.</strong> Hide family names, pets and favorite places in a grid, mail it
+        to a grandchild and ask for one back. Our guide shows how to
+        <a href="make-your-own-word-search.html">make your own word search by hand</a> in about 15 minutes.</li>
+      </ol>
+
+      <h2>When the house still feels too quiet</h2>
+      <ul>
+        <li><strong>Put a lamp on a timer</strong> so you never come home to a dark house.</li>
+        <li><strong>Keep a short list of people to call</strong> by the phone, and ring one of them when an evening
+        drags. Most people are glad to hear from you.</li>
+        <li><strong>Say yes to small invitations,</strong> even when the sofa is tempting. You can always leave
+        early.</li>
+        <li><strong>Ask about friendly-call services.</strong> In many towns, volunteers phone people who live alone for a
+        weekly chat. Your library, community center or doctor's office can usually tell you who runs one nearby.</li>
+        <li><strong>Talk to someone</strong> (a friend, your family or your doctor) if the quiet still feels heavy after a
+        few weeks. You don't have to wait for spring.</li>
+      </ul>
+
+      <h2>Print a winter puzzle for tonight</h2>
+      <p>Four free pages are ready to print with their answer keys: a large print word search about stargazing on
+      clear winter nights, a cozy hygge word search called Candlelit Evenings, a 1950s trivia quiz to share with
+      neighbors and the Leonardo da Vinci word search for your armchair museum. They print on US Letter paper; on A4,
+      choose "Fit" in the print settings. For a whole winter of evenings, Snowy Days Winter Word Search and Cozy Winter
+      Hygge Word Search each have 55 large print puzzles, Memory Lane Trivia for Seniors has 600 questions from the
+      1950s to the 1990s with a fun fact for every answer, and Art Lover's Word Search pairs each puzzle with a famous
+      painting.</p>
+
   - slug: back-to-school-after-winter-break
     title: "Kids Back to School After Winter Break? 6 Calm Activities for That Difficult First Week"
     description: >-
@@ -2840,6 +2978,7 @@ articles:
       Your Christmas page came out flat, loud or muddy? How to pick a small, warm holiday palette, six cozy color
       schemes to try, a two-minute test before you start, and quick fixes for a page that went wrong.
     date: 2026-11-29
+    updated: 2026-12-16
     topics: [Seasonal ideas, Kids & coloring]
     photos:
       - slot: hero
@@ -2863,6 +3002,21 @@ articles:
           pages:
             - {page: cozy-christmas-coloring, label: Cozy scenes}
             - {page: nostalgic-christmas-coloring, label: Vintage Christmas}
+        # added 2026-12-16 (user: palettes need their hex codes, like Pinterest palette pins)
+        - design: palette
+          board: cozy  # adult coloring, not the kids board
+          art: social/art/palette-pin-garland.png
+          kicker: With hex codes for adult coloring
+          image_title: "6 Cozy Christmas Color Palettes"
+          headline: "6 Cozy Christmas Color Palettes with Hex Codes"
+          from: "6 cozy Christmas palettes to try"
+          description: >-
+            Six cozy Christmas color palettes with hex codes: soft cranberry and pine, candlelight amber, Nordic slate
+            blue, woodland moss and rust, vintage 1950s pink and aqua, and a snowy evening navy. Three colors and one
+            accent each, a winter color palette for every coloring page, coloring app or holiday craft.
+          alt: >-
+            Six Christmas color palettes with hex codes, each a strip of four color swatches, under a watercolor
+            garland of pine branches, berries, orange slices and a red cardinal
       instagram:
         headline: Christmas coloring looks messy?
         list_title: 6 cozy palettes to try
@@ -2885,16 +3039,27 @@ articles:
       Cozy pages do the opposite. They use a few colors, softened a little, with clear lights and darks.</p>
 
       <h2>6 cozy Christmas palettes to try</h2>
-      <ul>
-        <li><strong>Classic, but softer:</strong> cranberry instead of fire-engine red, deep pine instead of grass
-        green, plus cream and a touch of gold.</li>
-        <li><strong>Candlelight:</strong> amber, honey yellow, warm brown and one deep red. Perfect for windows,
-        fireplaces and evening scenes.</li>
-        <li><strong>Nordic:</strong> muted red, slate blue, light gray and lots of white paper left showing.</li>
-        <li><strong>Woodland:</strong> moss green, rust orange, bark brown and berry red, like a winter walk.</li>
-        <li><strong>Vintage 1950s:</strong> soft pink, aqua, mint and silver gray, for retro ornaments and old TVs.</li>
-        <li><strong>Snowy evening:</strong> navy, lavender, pale blue and one warm yellow for the lit windows.</li>
+      <p>Each palette below has three main colors and one accent (marked with a star), with the hex code of every
+      color.</p>
+      <ul class="palettes">
+        <li data-use="cardinals, wreaths and bows"><strong>Classic, but softer:</strong> cranberry instead of fire-engine red, deep pine instead of grass
+        green, plus cream and a touch of gold.
+        <span class="swatches"><span class="sw"><i style="background:#9B2D3A"></i>Cranberry<code>#9B2D3A</code></span><span class="sw"><i style="background:#2F4A3A"></i>Deep pine<code>#2F4A3A</code></span><span class="sw"><i style="background:#F1E6CF"></i>Cream<code>#F1E6CF</code></span><span class="sw accent"><i style="background:#C9A04F"></i>Gold<code>#C9A04F</code></span></span></li>
+        <li data-use="windows, fireplaces, evening scenes"><strong>Candlelight:</strong> amber, honey yellow, warm brown and one deep red. Perfect for windows,
+        fireplaces and evening scenes.
+        <span class="swatches"><span class="sw"><i style="background:#D4872C"></i>Amber<code>#D4872C</code></span><span class="sw"><i style="background:#EBC25F"></i>Honey yellow<code>#EBC25F</code></span><span class="sw"><i style="background:#6F4A2F"></i>Warm brown<code>#6F4A2F</code></span><span class="sw accent"><i style="background:#8C2531"></i>Deep red<code>#8C2531</code></span></span></li>
+        <li data-use="leave lots of white paper"><strong>Nordic:</strong> muted red, slate blue, light gray and lots of white paper left showing.
+        <span class="swatches"><span class="sw"><i style="background:#5A6F84"></i>Slate blue<code>#5A6F84</code></span><span class="sw"><i style="background:#D5D7D9"></i>Light gray<code>#D5D7D9</code></span><span class="sw"><i style="background:#FAF7F1"></i>Paper white<code>#FAF7F1</code></span><span class="sw accent"><i style="background:#B0544B"></i>Muted red<code>#B0544B</code></span></span></li>
+        <li data-use="like a winter walk"><strong>Woodland:</strong> moss green, rust orange, bark brown and berry red, like a winter walk.
+        <span class="swatches"><span class="sw"><i style="background:#6A7A3B"></i>Moss green<code>#6A7A3B</code></span><span class="sw"><i style="background:#B35A2C"></i>Rust orange<code>#B35A2C</code></span><span class="sw"><i style="background:#594034"></i>Bark brown<code>#594034</code></span><span class="sw accent"><i style="background:#A2283E"></i>Berry red<code>#A2283E</code></span></span></li>
+        <li data-use="retro ornaments, old TVs"><strong>Vintage 1950s:</strong> soft pink, aqua, mint and silver gray, for retro ornaments and old TVs.
+        <span class="swatches"><span class="sw"><i style="background:#E8B4BC"></i>Soft pink<code>#E8B4BC</code></span><span class="sw"><i style="background:#4FA9A8"></i>Aqua<code>#4FA9A8</code></span><span class="sw"><i style="background:#B6DEC6"></i>Mint<code>#B6DEC6</code></span><span class="sw accent"><i style="background:#9AA1A7"></i>Silver gray<code>#9AA1A7</code></span></span></li>
+        <li data-use="lit windows on a blue night"><strong>Snowy evening:</strong> navy, lavender, pale blue and one warm yellow for the lit windows.
+        <span class="swatches"><span class="sw"><i style="background:#1F2D4C"></i>Navy<code>#1F2D4C</code></span><span class="sw"><i style="background:#A89BC8"></i>Lavender<code>#A89BC8</code></span><span class="sw"><i style="background:#C8DBEA"></i>Pale blue<code>#C8DBEA</code></span><span class="sw accent"><i style="background:#F1C04F"></i>Warm yellow<code>#F1C04F</code></span></span></li>
       </ul>
+      <p><strong>Using the hex codes:</strong> coloring on a tablet? Type the code into your app's color picker. With
+      pencils or markers, hold each one next to its swatch and pick the closest in your set. Screens show colors a
+      little brighter than paper, so when in doubt, choose the softer pencil.</p>
 
       <h2>How to make a page look cozy, not messy</h2>
       <ol>

@@ -8344,3 +8344,212 @@ items:
   tiktok: winter-dad-curling-fan
   until: '2027-02-20'
   start: '2027-01-04'
+- key: pin-long-winter-evenings-activities
+  platform: pinterest
+  kind: article
+  book: long-winter-evenings-activities
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/long-winter-evenings-activities.html
+  title: 12 Calm Indoor Activities for Winter Evenings
+  alt: A rust armchair with a knitted throw beside a brass floor lamp, a basket of yarn and a small table, snowy
+    garden at dusk outside the window
+  description: 'Dark by five and nothing but TV until bedtime? Why winter evenings feel so long after the holidays,
+    a simple way to give them a shape, 12 calm indoor activities for adults and seniors (six for evenings on your
+    own, six to share, even from afar) and free printable puzzles for tonight. #winterevenings #indooractivities
+    #activitiesforseniors #wordsearch #printables'
+  design: top
+  photo: hero
+  kicker: Long winter evenings
+  items: []
+  start: '2027-01-09'
+  priority: 3
+- key: pin-long-winter-evenings-activities-2
+  platform: pinterest
+  kind: article
+  book: long-winter-evenings-activities
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/long-winter-evenings-activities.html
+  title: 6 Ways to Share a Winter Evening
+  alt: A row of red, yellow, green and white wooden houses with lit windows on a snowy evening, a street lamp glowing
+    at blue hour
+  description: 'Dark by five and nothing but TV until bedtime? Why winter evenings feel so long after the holidays,
+    a simple way to give them a shape, 12 calm indoor activities for adults and seniors (six for evenings on your
+    own, six to share, even from afar) and free printable puzzles for tonight. #winterevenings #indooractivities
+    #activitiesforseniors #wordsearch #printables'
+  design: list
+  photo: share
+  kicker: Quiet evenings alone?
+  items:
+  - Solve the same puzzle on the phone
+  - A trivia evening with neighbors
+  - Film night at a distance
+  - Join one evening group
+  - Make something for someone else
+  - Mail a homemade word search
+  start: '2027-01-16'
+  priority: 3
+- key: pin-long-winter-evenings-activities-3
+  platform: pinterest
+  kind: article
+  book: long-winter-evenings-activities
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/long-winter-evenings-activities.html
+  title: Free Winter Puzzles to Print for Long Evenings
+  alt: A rust armchair with a knitted throw beside a brass floor lamp, a basket of yarn and a small table, snowy
+    garden at dusk outside the window
+  description: 'Dark by five and nothing but TV until bedtime? Why winter evenings feel so long after the holidays,
+    a simple way to give them a shape, 12 calm indoor activities for adults and seniors (six for evenings on your
+    own, six to share, even from afar) and free printable puzzles for tonight. #winterevenings #indooractivities
+    #activitiesforseniors #wordsearch #printables'
+  design: pages
+  photo: hero
+  kicker: Print one tonight
+  items: []
+  pages:
+  - page: cozy-winter-hygge
+    label: Hygge
+  - page: winter-snowy-days
+    label: Winter
+  - page: nostalgia-trivia
+    label: Trivia
+  start: '2027-01-23'
+  priority: 3
+- key: ig-long-winter-evenings-activities
+  platform: instagram
+  kind: article carousel
+  book: long-winter-evenings-activities
+  link: https://pixelpunkstudio.shop/long-winter-evenings-activities.html
+  title: Long Winter Evenings Feel Endless? 12 Calm Indoor Activities for Adults and Seniors
+  headline: Winter evenings feel endless?
+  kicker: New on the blog
+  items:
+  - One puzzle a night, from page one
+  - Coloring with an audiobook
+  - One craft for the whole winter
+  - A museum from your armchair
+  - Plan your spring garden
+  - Write one story a night
+  list_title: Calm ideas for a quiet evening
+  caption: 'Dark by five, the visitors gone home and four long hours until bedtime? 🌙
+
+    Our new article explains why winter evenings drag after the holidays and shares 12 calm indoor activities for
+    adults and seniors: six for evenings on your own, six to share, even from afar.
+
+    Read it and print a free puzzle for tonight: link in bio 👉 pixelpunkstudio.shop
+
+    #winterevenings #indooractivities #activitiesforseniors #wordsearch #printables'
+  start: '2027-01-09'
+  priority: 3
+- key: pin-christmas-coloring-color-choices-4
+  platform: pinterest
+  kind: article
+  book: christmas-coloring-color-choices
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/christmas-coloring-color-choices.html
+  title: 6 Cozy Christmas Color Palettes with Hex Codes
+  alt: Six Christmas color palettes with hex codes, each a strip of four color swatches, under a watercolor garland
+    of pine branches, berries, orange slices and a red cardinal
+  description: 'Six cozy Christmas color palettes with hex codes: soft cranberry and pine, candlelight amber, Nordic
+    slate blue, woodland moss and rust, vintage 1950s pink and aqua, and a snowy evening navy. Three colors and
+    one accent each, a winter color palette for every coloring page, coloring app or holiday craft. #christmascoloring
+    #adultcoloring #coloringtips #colorpalette #coloringpages'
+  design: palette
+  photo: hero
+  kicker: With hex codes for adult coloring
+  items: []
+  art: social/art/palette-pin-garland.png
+  palettes:
+  - name: Classic, but softer
+    use: cardinals, wreaths and bows
+    colors:
+    - name: Cranberry
+      hex: '#9B2D3A'
+      accent: false
+    - name: Deep pine
+      hex: '#2F4A3A'
+      accent: false
+    - name: Cream
+      hex: '#F1E6CF'
+      accent: false
+    - name: Gold
+      hex: '#C9A04F'
+      accent: true
+  - name: Candlelight
+    use: windows, fireplaces, evening scenes
+    colors:
+    - name: Amber
+      hex: '#D4872C'
+      accent: false
+    - name: Honey yellow
+      hex: '#EBC25F'
+      accent: false
+    - name: Warm brown
+      hex: '#6F4A2F'
+      accent: false
+    - name: Deep red
+      hex: '#8C2531'
+      accent: true
+  - name: Nordic
+    use: leave lots of white paper
+    colors:
+    - name: Slate blue
+      hex: '#5A6F84'
+      accent: false
+    - name: Light gray
+      hex: '#D5D7D9'
+      accent: false
+    - name: Paper white
+      hex: '#FAF7F1'
+      accent: false
+    - name: Muted red
+      hex: '#B0544B'
+      accent: true
+  - name: Woodland
+    use: like a winter walk
+    colors:
+    - name: Moss green
+      hex: '#6A7A3B'
+      accent: false
+    - name: Rust orange
+      hex: '#B35A2C'
+      accent: false
+    - name: Bark brown
+      hex: '#594034'
+      accent: false
+    - name: Berry red
+      hex: '#A2283E'
+      accent: true
+  - name: Vintage 1950s
+    use: retro ornaments, old TVs
+    colors:
+    - name: Soft pink
+      hex: '#E8B4BC'
+      accent: false
+    - name: Aqua
+      hex: '#4FA9A8'
+      accent: false
+    - name: Mint
+      hex: '#B6DEC6'
+      accent: false
+    - name: Silver gray
+      hex: '#9AA1A7'
+      accent: true
+  - name: Snowy evening
+    use: lit windows on a blue night
+    colors:
+    - name: Navy
+      hex: '#1F2D4C'
+      accent: false
+    - name: Lavender
+      hex: '#A89BC8'
+      accent: false
+    - name: Pale blue
+      hex: '#C8DBEA'
+      accent: false
+    - name: Warm yellow
+      hex: '#F1C04F'
+      accent: true
+  image_title: 6 Cozy Christmas Color Palettes
+  start: '2026-12-20'
+  priority: 2
+  until: '2026-12-22'
