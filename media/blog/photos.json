@@ -1205,6 +1205,39 @@
    "width": 1000
   }
  },
+ "valentines-puzzle-card-secret-message": {
+  "give": {
+   "file": "media/blog/valentines-puzzle-card-secret-message-give.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/letter-envelope-pink-carnations-1390586/",
+   "pixabay_id": 1390586,
+   "puzzle": false,
+   "query": "red envelope heart",
+   "user": "Pezibear",
+   "user_page": "https://pixabay.com/users/Pezibear-526143/",
+   "width": 1000
+  },
+  "hero": {
+   "file": "media/blog/valentines-puzzle-card-secret-message-hero.jpg",
+   "height": 1500,
+   "prompt": "Photorealistic overhead photo (camera straight above, top-down flat lay), portrait 2:3, of a tabletop for Valentine's Day. Surface: a soft blush-pink linen tablecloth with a fine natural weave, lit by soft daylight from a window on the left, gentle natural shadows.\n\nThe middle of the picture is EMPTY plain linen: a wide horizontal rectangle from 8% to 92% of the width and from 24% to 66% of the height must stay completely empty, nothing on it (a card will be placed there later).\n\nProps only around that empty area, all at true size for a frame about 12 inches (30 cm) wide:\n- bottom: three fresh red tulips with green stems and leaves, lying diagonally from the bottom-right corner toward the lower middle; each tulip head about 2 inches long (about one fifth of the image width).\n- bottom-left: one plain natural-wood pencil, sharpened, no writing or brand on it, lying slightly diagonal; its length about 60% of the image width.\n- top-left corner: three small red paper hearts cut from card stock, each about 1 inch wide (about one twelfth of the image width).\n- top-right corner: the corner of a plain kraft-paper envelope peeking in from the edge, with a short piece of red-and-white baker's twine.\n\nNo text, no letters, no logos, no cups, no mugs, no people, no hands, no paper card or notebook in the middle. Sharp focus everywhere, natural colors, high detail.",
+   "puzzle": true,
+   "source": "codex",
+   "wide": "media/blog/valentines-puzzle-card-secret-message-hero-wide.jpg",
+   "width": 1000
+  },
+  "ideas": {
+   "file": "media/blog/valentines-puzzle-card-secret-message-ideas.jpg",
+   "height": 1500,
+   "page": "https://pixabay.com/photos/heart-love-i-love-you-8545742/",
+   "pixabay_id": 8545742,
+   "puzzle": false,
+   "query": "love letters ribbon",
+   "user": "Mylene2401",
+   "user_page": "https://pixabay.com/users/Mylene2401-10328767/",
+   "width": 1000
+  }
+ },
  "visiting-parent-assisted-living-activities": {
   "album": {
    "file": "media/blog/visiting-parent-assisted-living-activities-album.jpg",

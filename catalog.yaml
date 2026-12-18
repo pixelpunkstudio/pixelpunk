@@ -401,6 +401,23 @@ sections:
 
   - title: More Puzzle Books
     books:
+      - slug: hidden-message-love
+        title: Hidden Message Love Word Search
+        subtitle: 100 large print puzzles whose leftover letters reveal a romantic quote, a sweet gift for couples
+        tags: [Large print, 6 x 9, Gift idea]
+        amazon:
+        inside_pdf: "books/hidden-message-love/output"   # Look inside: the real interior
+        inside: [49, 48, 229]                            # a grid, its message page, its solution (puzzle 22)
+        sample:
+          pdf: "books/hidden-message-love/output/free-sample.pdf"   # python -m kdp.lovesearch sample books/hidden-message-love 33
+          pages: [2, 3, 4]                # message page, grid, solution
+          label: Free printable puzzle
+          page: free-printable-love-word-search-hidden-message
+          seo_title: "Free Printable Love Word Search With a Hidden Message (Large Print)"
+          pin_title: "Love Word Search With a Hidden Message"
+          about: >-
+            Valentine's Day: a large print love word search with 19 words, from chocolates and bouquet to sweetheart. Circle them all, copy the letters left over into the boxes on the message page, and a love quote from a famous novel appears. The solution page tells you who wrote it.
+        more: There are 99 more hidden love quotes to reveal, each with its own page to write in, in Hidden Message Love Word Search.
       - slug: nostalgia-trivia
         title: Memory Lane Trivia for Seniors
         subtitle: 600 large print multiple choice questions from the 1950s to the 1990s, with a fun fact for every answer
@@ -512,3 +529,16 @@ printables:
       Christmas Eve at Home: 30 festive words, from stockings, tinsel and gingerbread to sleigh rides,
       carols and twinkle lights. A large print holiday puzzle with the full solution.
     more: Love winter puzzles? Snowy Days Winter Word Search has 55 more, from building snowmen to sipping hot cocoa.
+  - key: valentine-secret-message-card
+    page: free-printable-valentine-word-search-card
+    title: Valentine's Secret Message Word Search Cards
+    seo_title: "Free Printable Valentine's Word Search Card With a Secret Message"
+    pin_title: "Valentine's Secret Message Card"
+    source: valentine-cards
+    builder: cards                # kdp/cards.py: two cards per sheet, answers, a make-your-own card
+    related: [sudoku-of-love, literature-lovers-word-search]
+    about: >-
+      Two Valentine's word search cards with a secret message: the letters left over spell it once every word is
+      found. One card for your Valentine, one for family and friends, the answers on a separate page, plus a blank
+      card with five steps to hide your own message.
+    more: Love puzzles? Sudoku of Love has 500+ heart-themed sudoku puzzles, from very easy to hard, with all the solutions.

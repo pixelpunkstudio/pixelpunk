@@ -3,6 +3,136 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: valentines-puzzle-card-secret-message
+    title: "Tired of Store-Bought Valentine's Cards? Make a Puzzle Card With a Secret Message Inside"
+    description: >-
+      Shop cards all say the same thing, and a blank card is hard to fill? Make a Valentine's word search card that
+      hides a secret message in its leftover letters: two free printable cards, how to make your own step by step,
+      message ideas and the best ways to give it.
+    date: 2027-01-07
+    topics: [Seasonal ideas, Activity ideas, Puzzle tips]
+    photos:
+      - slot: hero
+        query: pink background top view copy space
+        wide_focus: [0.5, 0.5]
+        # Codex backgrounds (2026-12-16, card was too small on Pixabay tulips): portrait scale = mean of pencil 0.28 in,
+        # tulip heads ~2 in, paper hearts ~1 in; wide = pencil 33 px / 0.28 in
+        compose: {pdf: books/valentine-cards/progress.pdf, page: 1, crop: [0, 0, 1, 0.49], scale: [103, 1], at: [0.5, 0.44], angle: -3, color: 1.0,
+                  shadow: [0.6, 0.6]}
+        wide_compose: {scale: [118, 1], at: [0.44, 0.53]}
+        alt: Our secret message word search card, half solved in pencil, on pink linen with red tulips, paper hearts and a pencil
+      - slot: ideas
+        after: Secret message ideas
+        query: love letters ribbon
+        alt: A red felt heart on gold glitter paper with letter beads spelling I LOVE YOU
+      - slot: give
+        after: How to give it
+        query: red envelope heart
+        alt: Pink carnations lying on an old handwritten letter with vintage stamps
+    related: [sudoku-of-love, literature-lovers-word-search, art-lovers-word-search, cozy-winter-hygge]
+    printables: [free-printable-valentine-word-search-card, free-printable-easy-sudoku-puzzles, free-printable-jane-austen-word-search]
+    social:
+      tags: "#valentinesday #diyvalentine #valentinescard #wordsearch #printables"
+      until: 2027-02-13
+      pins:
+        - {photo: hero, design: top, kicker: "DIY Valentine's card", headline: "Hide a Secret Message in a Valentine's Word Search Card"}
+        - {photo: ideas, design: list, kicker: "Make your own", headline: "How to Hide a Message in a Word Search", from: "Make your own secret message card, step by step"}
+        - {photo: give, design: top, kicker: "Valentine's Day idea", headline: "A Valentine's Card They Have to Solve to Read"}
+      instagram:
+        headline: A card they have to solve to read
+        list_title: Secret message ideas
+        from: "Secret message ideas"
+        caption: |-
+          Every card in the shop says the same thing. This one hides your message inside a word search ❤️✏️
+          Our new article shows how to make a Valentine's puzzle card with a secret message in its leftover letters, step by step, with message ideas and two free printable cards.
+          Read it and print the free cards: link in bio 👉 pixelpunkstudio.shop
+          #valentinesday #diyvalentine #valentinescard #wordsearch #printables
+    body: |
+      <p>In January the card aisle turns into a wall of red: hundreds of cards, and every verse sounds the same. A
+      blank card is no easier, because "Happy Valentine's Day, love you" looks thin under all that white space. A
+      puzzle card fixes both. You hide a short message inside a word search, and it only appears once every word is
+      found: the letters left over, read from left to right and top to bottom, spell it out. It takes one evening to
+      make, it says something nobody else could have written, and your Valentine has to earn the last line.</p>
+
+      <h2>How a secret message word search works</h2>
+      <p>A normal word search fills its empty squares with random letters. A secret message word search fills them
+      with a sentence instead. The solver circles every word on the list, then reads the squares that are still
+      free, row by row, and the message appears. On our free card for a Valentine, the leftover letters spell YOU
+      ARE MY FAVORITE PUZZLE; on the card for family and friends, YOU ARE LOVED MORE THAN CHOCOLATE. A row of boxes
+      under the word list shows how many letters each word of the message has, which helps once the solver is
+      close.</p>
+
+      <h2>What you need</h2>
+      <ul>
+        <li><strong>Our free printable cards,</strong> or the blank card in the same PDF if you want to write your own
+        message.</li>
+        <li><strong>Printer paper or light card stock.</strong> Each card is half a US Letter sheet, 8.5 x 5.5 in
+        (21.6 x 14 cm).</li>
+        <li><strong>A pencil, an eraser and a fine black pen</strong> for a homemade card.</li>
+        <li><strong>Scissors, and a glue stick</strong> if you want to mount the puzzle on the front of a folded
+        card.</li>
+        <li><strong>An envelope:</strong> an A9 envelope takes the card flat; folded in half, it fits a standard A2
+        card envelope.</li>
+      </ul>
+
+      <h2>Make your own secret message card, step by step</h2>
+      <ol>
+        <li><strong>Choose your message.</strong> Keep it between 15 and 30 letters (spaces don't count): YOU ARE MY
+        FAVORITE PUZZLE has 22. A longer message leaves fewer squares to fill with words, so it is actually easier to
+        build.</li>
+        <li><strong>Pick 8 to 12 words.</strong> Words about the two of you work best: a pet name, the town of your
+        first date, a favorite dish, the dog's name. In a 9 x 9 grid, keep each word to 9 letters or fewer.</li>
+        <li><strong>Pencil in the words.</strong> Start with the longest along an edge or a diagonal, then fit the
+        others across, down or diagonally. Let two words cross where they share a letter: it saves squares and
+        makes the grid harder to read at a glance.</li>
+        <li><strong>Count the empty squares.</strong> You need exactly one empty square for each letter of your
+        message. With 22 letters, your words must cover 59 of the 81 squares (a shared letter counts once). Too many
+        empty squares: add a word. Too few: swap a long word for a shorter one.</li>
+        <li><strong>Fill in the message.</strong> Write it into the empty squares from left to right and top to
+        bottom, one letter per square. List your words under FIND THESE WORDS and draw one box per letter of the
+        message.</li>
+        <li><strong>Check it, then ink it.</strong> Solve it once yourself: make sure no word appears twice by accident
+        and that the leftover letters spell the message with nothing missing. Then go over every letter in pen and
+        erase the pencil.</li>
+      </ol>
+
+      <h2>Secret message ideas</h2>
+      <ul>
+        <li><strong>YOU ARE MY FAVORITE PUZZLE</strong> or STILL CRAZY ABOUT YOU, for your partner.</li>
+        <li><strong>DINNER FRIDAY MY TREAT,</strong> a date invitation. Book the table before you hand it over.</li>
+        <li><strong>LOOK UNDER YOUR PILLOW,</strong> a treasure hunt with a small gift waiting there.</li>
+        <li><strong>GRANDMA IS MY VALENTINE,</strong> from a grandchild, who will love choosing the words. YOU ARE LOVED
+        MORE THAN CHOCOLATE works for the whole family.</li>
+        <li><strong>THANKS FOR ALWAYS BEING THERE,</strong> for a good friend.</li>
+        <li><strong>WILL YOU MARRY ME,</strong> the big one. It is a little short, so add one more word to the list,
+        and have the ring ready before the last word is circled.</li>
+      </ul>
+
+      <h2>Words that make it personal</h2>
+      <p>The word list is where the card becomes yours. Mix two or three classic Valentine's words (HEART, ROSES,
+      CUPID) with words only the two of you understand: the street where you met, the nickname nobody else uses,
+      the band from your first concert, the name of the cat. For a child's card to a grandparent, let the child
+      choose: a favorite game, the cookies you bake together, a place you visit. Spell the inside jokes the way the
+      solver would, so they smile when they find them instead of hunting for a spelling.</p>
+
+      <h2>How to give it</h2>
+      <ul>
+        <li><strong>At breakfast:</strong> leave it by their plate with a sharpened pencil.</li>
+        <li><strong>In the mail:</strong> a real letter in the mailbox is a surprise of its own.</li>
+        <li><strong>In a lunch box or a work bag,</strong> for a puzzle on the lunch break.</li>
+        <li><strong>With the answers sealed:</strong> fold the answer key into a small envelope marked "Only if you're
+        stuck".</li>
+        <li><strong>As a race:</strong> print two copies and solve side by side. The first to read the message
+        chooses dessert.</li>
+      </ul>
+
+      <h2>Print the free cards</h2>
+      <p>Our free PDF has two ready-made cards, one for your Valentine and one for family and friends, their answers
+      on a separate page, and a blank card with the steps to hide your own message. It prints on US Letter paper; on
+      A4, choose "Fit" in the print settings. If your Valentine loves puzzles, Sudoku of Love has more than 500
+      heart-themed sudoku, from very easy to hard, and it makes a sweet gift to solve together on the sofa, one
+      pencil each.</p>
+
   - slug: long-winter-evenings-activities
     title: "Long Winter Evenings Feel Endless? 12 Calm Indoor Activities for Adults and Seniors"
     description: >-
