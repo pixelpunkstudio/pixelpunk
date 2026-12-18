@@ -2459,7 +2459,7 @@
   },
   "pin-winter-snow-day-cancelled-scene": {
     "status": "scheduled",
-    "when": "2027-01-08T14:21:00-05:00",
+    "when": "2027-02-14T14:21:00-05:00",
     "first_planned": "2026-12-20T11:21:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2472,9 +2472,14 @@
         "replanned": "2027-01-04T14:21:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-08T14:21:00-05:00"
+      },
+      {
+        "replanned": "2027-01-08T14:21:00-05:00",
+        "noticed": "2026-12-18T16:29-05:00",
+        "moved_to": "2027-02-14T14:21:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-winter-snow-day-cancelled-open": {
     "status": "scheduled",
@@ -2503,7 +2508,7 @@
   },
   "pin-retirement-dad-my-garage-scene": {
     "status": "scheduled",
-    "when": "2027-01-20T14:14:00-05:00",
+    "when": "2027-02-17T14:14:00-05:00",
     "first_planned": "2026-12-21T14:14:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2516,9 +2521,14 @@
         "replanned": "2027-01-14T08:14:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-20T14:14:00-05:00"
+      },
+      {
+        "replanned": "2027-01-20T14:14:00-05:00",
+        "noticed": "2026-12-18T16:29-05:00",
+        "moved_to": "2027-02-17T14:14:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-retirement-dad-my-garage-open": {
     "status": "stopped",
@@ -2787,7 +2797,7 @@
   },
   "pin-bugs-road-trip-no-tablet-scene": {
     "status": "scheduled",
-    "when": "2027-01-15T14:37:00-05:00",
+    "when": "2027-02-15T14:37:00-05:00",
     "first_planned": "2026-12-12T11:37:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2800,9 +2810,14 @@
         "replanned": "2027-01-06T08:37:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-15T14:37:00-05:00"
+      },
+      {
+        "replanned": "2027-01-15T14:37:00-05:00",
+        "noticed": "2026-12-18T16:29-05:00",
+        "moved_to": "2027-02-15T14:37:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-bugs-road-trip-no-tablet-open": {
     "status": "stopped",
@@ -4491,9 +4506,17 @@
   },
   "pin-new-year-puzzle-habit-2": {
     "status": "scheduled",
-    "when": "2027-01-22T14:04:00-05:00",
+    "when": "2027-01-20T14:04:00-05:00",
     "first_planned": "2027-01-22T14:04:00-05:00",
-    "approved": "article rule 2026-12-11T04:54:29-05:00"
+    "approved": "article rule 2026-12-11T04:54:29-05:00",
+    "history": [
+      {
+        "replanned": "2027-01-22T14:04:00-05:00",
+        "noticed": "2026-12-18T16:29-05:00",
+        "moved_to": "2027-01-20T14:04:00-05:00"
+      }
+    ],
+    "moves": 1
   },
   "pin-new-year-puzzle-habit-3": {
     "status": "scheduled",
@@ -4744,5 +4767,29 @@
     "when": "2026-12-19T14:52:00-05:00",
     "first_planned": "2026-12-19T14:52:00-05:00",
     "approved": "user request 2026-12-18T15:34:12-05:00"
+  },
+  "pin-thank-you-notes-puzzle-card": {
+    "status": "scheduled",
+    "when": "2027-01-08T14:37:00-05:00",
+    "first_planned": "2027-01-08T14:37:00-05:00",
+    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+  },
+  "pin-thank-you-notes-puzzle-card-2": {
+    "status": "scheduled",
+    "when": "2027-01-15T14:14:00-05:00",
+    "first_planned": "2027-01-15T14:14:00-05:00",
+    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+  },
+  "pin-thank-you-notes-puzzle-card-3": {
+    "status": "scheduled",
+    "when": "2027-01-22T14:52:00-05:00",
+    "first_planned": "2027-01-22T14:52:00-05:00",
+    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+  },
+  "ig-thank-you-notes-puzzle-card": {
+    "status": "scheduled",
+    "when": "2027-01-19T12:01:00-05:00",
+    "first_planned": "2027-01-19T12:01:00-05:00",
+    "approved": "user approved in chat 2026-12-18T16:29-05:00"
   }
 }

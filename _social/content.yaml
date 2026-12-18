@@ -8573,31 +8573,6 @@ items:
   start: '2027-01-07'
   priority: 2
   until: '2027-02-13'
-- key: pin-valentines-puzzle-card-secret-message-2
-  platform: pinterest
-  kind: article
-  book: valentines-puzzle-card-secret-message
-  board: Cozy Activities for Adults
-  link: https://pixelpunkstudio.shop/valentines-puzzle-card-secret-message.html
-  title: How to Hide a Message in a Word Search
-  alt: A red felt heart on gold glitter paper with letter beads spelling I LOVE YOU
-  description: 'Shop cards all say the same thing, and a blank card is hard to fill? Make a Valentine''s word search
-    card that hides a secret message in its leftover letters: two free printable cards, how to make your own step
-    by step, message ideas and the best ways to give it. #valentinesday #diyvalentine #valentinescard #wordsearch
-    #printables'
-  design: list
-  photo: ideas
-  kicker: Make your own
-  items:
-  - Choose your message
-  - Pick 8 to 12 words
-  - Pencil in the words
-  - Count the empty squares
-  - Fill in the message
-  - Check it, then ink it
-  start: '2027-01-14'
-  priority: 2
-  until: '2027-02-13'
 - key: pin-valentines-puzzle-card-secret-message-3
   platform: pinterest
   kind: article
@@ -8662,3 +8637,87 @@ items:
     left over: they spell your message. Print two ready-made cards, one for your Valentine and one for family and
     friends, plus a blank card to hide your own words. Answers included. #valentinesday #valentinecards #freeprintable
     #wordsearch #diyvalentine'
+- key: pin-thank-you-notes-puzzle-card
+  platform: pinterest
+  kind: article
+  book: thank-you-notes-puzzle-card
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/thank-you-notes-puzzle-card.html
+  title: Thank-You Notes Kids Will Actually Want to Make
+  alt: An open red mailbox with fresh snow on top, holding three envelopes, two of them decorated with a child's
+    crayon drawings
+  description: 'The presents are open, and the thank-you notes are still not written? Why kids stall, how to make
+    a puzzle card with a hidden thank you in 15 minutes, three short lines for the back, what each age can do, secret
+    message ideas and free printable thank-you cards. #thankyoucards #thankyounotes #kidsactivities #parentingtips
+    #printables'
+  design: top
+  photo: hero
+  kicker: After the presents
+  items: []
+  start: '2027-01-05'
+  priority: 3
+- key: pin-thank-you-notes-puzzle-card-2
+  platform: pinterest
+  kind: article
+  book: thank-you-notes-puzzle-card
+  board: Free Printable Puzzles
+  link: https://pixelpunkstudio.shop/thank-you-notes-puzzle-card.html
+  title: Thank-You Cards With a Secret Message for Grandma
+  alt: Our thank you word search card for Grandma and Grandpa on a green table, with colored pencils, scissors,
+    paper stars and an envelope
+  description: 'The presents are open, and the thank-you notes are still not written? Why kids stall, how to make
+    a puzzle card with a hidden thank you in 15 minutes, three short lines for the back, what each age can do, secret
+    message ideas and free printable thank-you cards. #thankyoucards #thankyounotes #kidsactivities #parentingtips
+    #printables'
+  design: top
+  photo: make
+  kicker: Free printable
+  items: []
+  start: '2027-01-12'
+  priority: 3
+- key: pin-thank-you-notes-puzzle-card-3
+  platform: pinterest
+  kind: article
+  book: thank-you-notes-puzzle-card
+  board: Kids Coloring & Activity Books
+  link: https://pixelpunkstudio.shop/thank-you-notes-puzzle-card.html
+  title: A Thank-You Card Grandma Will Keep
+  alt: An older woman's hands opening an envelope decorated with crayon flowers and a sun, African violets on the
+    windowsill
+  description: 'The presents are open, and the thank-you notes are still not written? Why kids stall, how to make
+    a puzzle card with a hidden thank you in 15 minutes, three short lines for the back, what each age can do, secret
+    message ideas and free printable thank-you cards. #thankyoucards #thankyounotes #kidsactivities #parentingtips
+    #printables'
+  design: top
+  photo: keep
+  kicker: From the grandkids
+  items: []
+  start: '2027-01-19'
+  priority: 3
+- key: ig-thank-you-notes-puzzle-card
+  platform: instagram
+  kind: article carousel
+  book: thank-you-notes-puzzle-card
+  link: https://pixelpunkstudio.shop/thank-you-notes-puzzle-card.html
+  title: Kids Dread Writing Thank-You Notes? Turn Them Into a Puzzle Card Grandma Will Keep
+  headline: Thank-you notes without the nagging
+  kicker: New on the blog
+  items:
+  - Print the cards
+  - Let them choose
+  - Color the frame
+  - Write three lines
+  - Sign the front
+  - Mail it together
+  list_title: A thank-you card in 15 minutes
+  caption: '"Have you written to Grandma yet?" If you have said it five times this week, try a puzzle card instead
+    💌
+
+    Our new article shows how kids can make a thank-you card with a hidden message in 15 minutes, with three short
+    lines to write on the back and free printable cards.
+
+    Read it and print the free cards: link in bio 👉 pixelpunkstudio.shop
+
+    #thankyoucards #thankyounotes #kidsactivities #parentingtips #printables'
+  start: '2027-01-05'
+  priority: 3

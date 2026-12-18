@@ -529,6 +529,19 @@ printables:
       Christmas Eve at Home: 30 festive words, from stockings, tinsel and gingerbread to sleigh rides,
       carols and twinkle lights. A large print holiday puzzle with the full solution.
     more: Love winter puzzles? Snowy Days Winter Word Search has 55 more, from building snowmen to sipping hot cocoa.
+  - key: thank-you-secret-message-cards
+    page: free-printable-thank-you-word-search-cards
+    title: Thank You Word Search Cards With a Secret Message
+    seo_title: "Free Printable Thank You Cards for Kids: Word Search With a Secret Message"
+    pin_title: "Secret Thank You Cards"
+    source: thank-you-cards
+    builder: cards                # kdp/cards.py, teal: two cards per sheet, answers, a make-your-own card
+    related: [life-on-the-farm, cute-farm-days]
+    about: >-
+      Two thank you cards that kids can send after Christmas or a birthday: a small word search whose leftover letters
+      spell a secret thank you. One card for Grandma and Grandpa, one for family and friends, the answers on a separate
+      page, plus a blank card with five steps to hide your own message.
+    more: Do your kids like word searches? Life on the Farm Word Search for Kids has 50 farm puzzles, each with a fun fact.
   - key: valentine-secret-message-card
     page: free-printable-valentine-word-search-card
     title: Valentine's Secret Message Word Search Cards

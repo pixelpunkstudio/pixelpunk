@@ -3,6 +3,147 @@
 # No health claims (no "prevents dementia", "improves memory"): keep it about relaxation and fun.
 
 articles:
+  - slug: thank-you-notes-puzzle-card
+    title: "Kids Dread Writing Thank-You Notes? Turn Them Into a Puzzle Card Grandma Will Keep"
+    description: >-
+      The presents are open, and the thank-you notes are still not written? Why kids stall, how to make a puzzle card
+      with a hidden thank you in 15 minutes, three short lines for the back, what each age can do, secret message ideas
+      and free printable thank-you cards.
+    date: 2027-01-05
+    topics: [Kids & coloring, Activity ideas, Seasonal ideas]
+    photos:
+      - slot: hero
+        query: red mailbox snow letters
+        wide_focus: [0.5, 0.56]
+        alt: An open red mailbox with fresh snow on top, holding three envelopes, two of them decorated with a child's crayon drawings
+      - slot: make
+        after: Make the card in 15 minutes
+        query: colored pencils envelope flat lay
+        # Codex table cropped to 900 x 1350; scale = colored pencil 590 px / 7 in
+        compose: {pdf: site/free/thank-you-secret-message-cards.pdf, page: 1, crop: [0, 0, 1, 0.49], scale: [590, 7], at: [0.5, 0.485], angle: -3, color: 1.0,
+                  shadow: [0.6, 0.6]}
+        alt: Our thank you word search card for Grandma and Grandpa on a green table, with colored pencils, scissors, paper stars and an envelope
+      - slot: keep
+        after: Why Grandma will keep it
+        query: grandmother opening letter window
+        alt: An older woman's hands opening an envelope decorated with crayon flowers and a sun, African violets on the windowsill
+    related: [life-on-the-farm, cute-farm-days, winter-snowy-days, nostalgia-trivia]
+    printables: [free-printable-thank-you-word-search-cards, free-printable-farm-word-search-for-kids, free-printable-puppy-kitten-coloring-page]
+    social:
+      tags: "#thankyoucards #thankyounotes #kidsactivities #parentingtips #printables"
+      pins:
+        - {photo: hero, design: top, kicker: "After the presents", headline: "Thank-You Notes Kids Will Actually Want to Make"}
+        - {photo: make, design: top, kicker: "Free printable", headline: "Thank-You Cards With a Secret Message for Grandma", board: free}
+        - {photo: keep, design: top, kicker: "From the grandkids", headline: "A Thank-You Card Grandma Will Keep"}
+      instagram:
+        headline: Thank-you notes without the nagging
+        list_title: A thank-you card in 15 minutes
+        from: "Make the card in 15 minutes"
+        caption: |-
+          "Have you written to Grandma yet?" If you have said it five times this week, try a puzzle card instead 💌
+          Our new article shows how kids can make a thank-you card with a hidden message in 15 minutes, with three short lines to write on the back and free printable cards.
+          Read it and print the free cards: link in bio 👉 pixelpunkstudio.shop
+          #thankyoucards #thankyounotes #kidsactivities #parentingtips #printables
+    body: |
+      <p>The presents are open, the paper is in the recycling, and somewhere on the kitchen table lies a list of people
+      to thank. You have asked three times. Your child has written "Dear Grandma" and gone to look for a better pencil.
+      Most kids are grateful, they just don't know how to fill an empty page. So give them something else to make: a
+      puzzle card. It is a small word search with a secret thank you hidden in the letters, it takes about 15 minutes,
+      and Grandma has to solve it to read it.</p>
+
+      <h2>Why kids stall over thank-you notes</h2>
+      <ul>
+        <li><strong>The page is empty.</strong> "Write something nice" is a hard task, even for adults.</li>
+        <li><strong>It feels like homework.</strong> Neat handwriting, correct spelling, no mistakes, and all of it
+        during the holidays.</li>
+        <li><strong>There are too many at once.</strong> Eight notes in one afternoon is a lot for a seven-year-old
+        hand.</li>
+        <li><strong>They have already said it.</strong> They hugged Grandpa on the day, so a letter seems to say the
+        same thing twice.</li>
+      </ul>
+      <p>A puzzle card helps with all four. Most of the card is already there, your child adds only a few words, and the
+      secret message makes it a surprise instead of a duty.</p>
+
+      <h2>Make the card in 15 minutes</h2>
+      <ol>
+        <li><strong>Print the cards.</strong> There are two on each sheet: one for Grandma and Grandpa, one for family
+        and friends. Cut along the dashed line.</li>
+        <li><strong>Let them choose.</strong> Who gets the first card? Which pencils? Small choices make it their
+        project instead of yours.</li>
+        <li><strong>Color the frame.</strong> The hearts, the border and the space around the title are theirs to
+        decorate. Keep the letters clear, so the puzzle stays easy to read.</li>
+        <li><strong>Write three lines.</strong> They go on the back of the card. You'll find a simple recipe for them
+        below.</li>
+        <li><strong>Sign the front.</strong> Fill in "To" and "From". A first name in wobbly letters is the part
+        grandparents like best.</li>
+        <li><strong>Mail it together.</strong> Let your child draw on the envelope, stick on the stamp and drop it in
+        the mailbox.</li>
+      </ol>
+      <p>Each card is half a US Letter sheet, 8.5 x 5.5 in (21.6 x 14 cm). Folded in half, it fits a standard A2 card
+      envelope. Keep the answer page at home, or tuck it into a second small envelope marked "Only if you're stuck".</p>
+
+      <h2>Three short lines for the back</h2>
+      <p>The puzzle says thank you. The back of the card says what for. Three lines are enough, and this recipe works for
+      every present:</p>
+      <ul>
+        <li><strong>Name the present.</strong> "Thank you for the dinosaur book."</li>
+        <li><strong>Say what you did with it.</strong> "I read the page about the T. rex to Dad, twice."</li>
+        <li><strong>Look ahead.</strong> "When you come in spring, I'll read it to you."</li>
+      </ul>
+      <p>If your child gets stuck on the second line, ask instead of dictating: "Where is it now?", "Who did you show it
+      to?", "What was the first thing you did with it?" Then write down the answer just as they said it. For money or a
+      gift card, the middle line is what they are saving for.</p>
+
+      <h2>What each age can do</h2>
+      <ul>
+        <li><strong>Ages 3 to 5:</strong> color the hearts, make a scribble or a handprint on the back and tell you one
+        sentence to write down, word for word. Add the date.</li>
+        <li><strong>Ages 6 to 8:</strong> color the frame, fill in "To" and "From" and write the three lines. Spelling
+        mistakes can stay. They are part of the charm.</li>
+        <li><strong>Ages 9 to 12:</strong> use the blank card to build their own puzzle, with a message only Grandma
+        will understand.</li>
+        <li><strong>Teens:</strong> let them invent a harder one, with family jokes in the word list. It's a nice
+        change from a text message.</li>
+      </ul>
+
+      <h2>Secret messages they can hide</h2>
+      <p>On our two ready-made cards, the leftover letters spell THANK YOU I LOVE YOU LOTS and THANKS FOR MAKING ME
+      SMILE. On the blank card, kids can hide their own. Between 15 and 30 letters works best, and spaces don't
+      count:</p>
+      <ul>
+        <li><strong>THANK YOU FOR MY NEW BIKE</strong> (20 letters), or any present with a short name.</li>
+        <li><strong>YOU ARE THE BEST GRANDMA</strong> (20 letters), which works for Grandpa too.</li>
+        <li><strong>I READ YOUR BOOK EVERY NIGHT</strong> (23 letters), for the person who always gives books.</li>
+        <li><strong>COME AND PLAY WITH ME SOON</strong> (21 letters), for the aunt or uncle who lives far away.</li>
+      </ul>
+      <p>For the word list, pick 8 to 12 words the two of them share: the dog's name, the cake they bake together, the
+      park near Grandma's house. The steps are printed under the blank card, and our guide to <a
+      href="make-your-own-word-search.html">making your own word search</a> has more help.</p>
+
+      <h2>No more nagging: a plan that works</h2>
+      <ul>
+        <li><strong>Do one card a day.</strong> One card after breakfast for a week is easier than seven on Sunday
+        afternoon.</li>
+        <li><strong>Sit down too.</strong> Write your own cards at the same table. It's company, not supervision.</li>
+        <li><strong>Start with the easiest person.</strong> The first card goes to whoever your child misses most.</li>
+        <li><strong>Let a photo help.</strong> Take a picture of your child with the present and slip it into the
+        envelope.</li>
+        <li><strong>Don't worry about being late.</strong> A card in the middle of January is still a lovely surprise,
+        perhaps even more so once the Christmas mail has stopped.</li>
+      </ul>
+
+      <h2>Why Grandma will keep it</h2>
+      <p>A quick "thanks!" on the phone is over in a second. A card she has to solve lasts a whole afternoon: she finds
+      the words, writes the leftover letters into the boxes and reads the message one letter at a time. After that it
+      goes on the fridge, with a handprint or a wobbly signature that will never look quite the same again. If she likes
+      the puzzle, your child can send another one for her birthday.</p>
+
+      <h2>Print the free cards</h2>
+      <p>Our free PDF has the two ready-made cards, their answers on a separate page, and a blank card with the five steps
+      to hide your own message. It prints on US Letter paper; on A4, choose "Fit" in the print settings. Light card stock
+      feels more like a real card, but plain paper works too. And if your child enjoys hiding and finding words, Life on
+      the Farm Word Search for Kids has 50 farm puzzles with big letters, each with a fun fact.</p>
+
   - slug: valentines-puzzle-card-secret-message
     title: "Tired of Store-Bought Valentine's Cards? Make a Puzzle Card With a Secret Message Inside"
     description: >-

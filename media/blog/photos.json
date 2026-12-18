@@ -1119,6 +1119,33 @@
    "width": 1000
   }
  },
+ "thank-you-notes-puzzle-card": {
+  "hero": {
+   "file": "media/blog/thank-you-notes-puzzle-card-hero.jpg",
+   "height": 1500,
+   "prompt": "Photorealistic outdoor photo, portrait 2:3 format, eye level. A classic red metal roadside mailbox on a wooden post, in front of a snowy garden on a bright, clear winter morning. Its door is open and three plain envelopes stand inside, sticking out toward the viewer: one white envelope decorated with a child's crayon drawing of a yellow sun and a simple blue flower, one kraft-paper envelope with a small green crayon tree, one plain cream envelope. The small metal flag on the side is raised. A little fresh snow on top of the mailbox and on the post. Behind, softly out of focus: snow-covered bushes, a white picket fence and bare trees in warm low sunlight, pale blue sky.\n\nThe mailbox is in the middle of the picture, about half the width. The top quarter of the picture is calm sky with nothing important in it.\n\nNo text, no letters, no numbers, no name on the mailbox, no stamps with writing, no logos, no people, no cars, no cups, no Christmas lights. Natural colors, realistic textures, sharp mailbox, not an illustration.",
+   "puzzle": false,
+   "source": "codex",
+   "wide": "media/blog/thank-you-notes-puzzle-card-hero-wide.jpg",
+   "width": 1000
+  },
+  "keep": {
+   "file": "media/blog/thank-you-notes-puzzle-card-keep.jpg",
+   "height": 1500,
+   "prompt": "Photorealistic indoor photo, portrait 2:3 format. Close view of an older woman's hands, in the sleeves of a soft lavender wool cardigan, opening a cream envelope that a child has decorated with crayon flowers and a yellow sun. She sits by a sunny window in winter; only her hands, forearms and part of the cardigan are visible, her face is outside the picture. On the white windowsill behind: two potted African violets with purple flowers and a pair of folded reading glasses. Soft snow light outside, out of focus.\n\nThe envelope is in the lower half of the picture, the top quarter is calm, bright window light.\n\nNatural hands with exactly five fingers each, correct anatomy. No text, no letters, no numbers, no stamps with writing, no logos, no face, no cups, no mugs, no food. Warm natural colors, shallow depth of field, not an illustration.",
+   "puzzle": false,
+   "source": "codex",
+   "width": 1000
+  },
+  "make": {
+   "file": "media/blog/thank-you-notes-puzzle-card-make.jpg",
+   "height": 1500,
+   "prompt": "colored pencils envelope flat lay",
+   "puzzle": true,
+   "source": "codex",
+   "width": 1000
+  }
+ },
  "thanksgiving-activities-for-seniors": {
   "hero": {
    "file": "media/blog/thanksgiving-activities-for-seniors-hero.jpg",
