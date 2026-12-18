@@ -2608,7 +2608,7 @@
   },
   "pin-cutefarm-rainy-saturday-scene": {
     "status": "scheduled",
-    "when": "2027-01-18T14:42:00-05:00",
+    "when": "2027-02-12T14:42:00-05:00",
     "first_planned": "2026-12-19T11:42:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2621,9 +2621,14 @@
         "replanned": "2027-01-12T08:42:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-18T14:42:00-05:00"
+      },
+      {
+        "replanned": "2027-01-18T14:42:00-05:00",
+        "noticed": "2026-12-18T15:53-05:00",
+        "moved_to": "2027-02-12T14:42:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-cutefarm-rainy-saturday-open": {
     "status": "stopped",
@@ -2723,7 +2728,7 @@
   },
   "pin-winter-ski-trip-non-skier-open": {
     "status": "scheduled",
-    "when": "2027-01-04T14:23:00-05:00",
+    "when": "2027-02-05T14:22:00-05:00",
     "first_planned": "2026-12-08T08:22:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2740,9 +2745,14 @@
       {
         "swapped": "2026-12-08",
         "why": "Boxing Day pin before 26 Dec"
+      },
+      {
+        "replanned": "2027-01-04T14:23:00-05:00",
+        "noticed": "2026-12-18T15:53-05:00",
+        "moved_to": "2027-02-05T14:22:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "ig-winter-ski-trip-non-skier": {
     "status": "scheduled",
@@ -2962,9 +2972,17 @@
   },
   "ig-coloring-teen-exam-week": {
     "status": "scheduled",
-    "when": "2027-01-04T12:03:00-05:00",
+    "when": "2027-01-14T12:03:00-05:00",
     "first_planned": "2026-12-10T12:03:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "history": [
+      {
+        "replanned": "2027-01-04T12:03:00-05:00",
+        "noticed": "2026-12-18T15:53-05:00",
+        "moved_to": "2027-01-14T12:03:00-05:00"
+      }
+    ],
+    "moves": 1
   },
   "pin-nativity-activities-sunday-school": {
     "status": "published",
@@ -4104,7 +4122,7 @@
   },
   "pin-snow-day-activity-pack": {
     "status": "scheduled",
-    "when": "2027-01-11T14:31:00-05:00",
+    "when": "2027-02-07T14:31:00-05:00",
     "first_planned": "2026-12-23T11:31:00-05:00",
     "approved": "article rule 2026-11-29T10:27:40-05:00",
     "history": [
@@ -4117,9 +4135,14 @@
         "replanned": "2027-01-03T08:31:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-11T14:31:00-05:00"
+      },
+      {
+        "replanned": "2027-01-11T14:31:00-05:00",
+        "noticed": "2026-12-18T15:53-05:00",
+        "moved_to": "2027-02-07T14:31:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-snow-day-activity-pack-2": {
     "status": "stopped",
@@ -4485,28 +4508,52 @@
     "approved": "article rule 2026-12-11T04:54:29-05:00"
   },
   "pin-back-to-school-after-winter-break": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-04T14:41:00-05:00",
+    "first_planned": "2027-01-04T14:41:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-back-to-school-after-winter-break-2": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-11T14:31:00-05:00",
+    "first_planned": "2027-01-11T14:31:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-back-to-school-after-winter-break-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-18T14:19:00-05:00",
+    "first_planned": "2027-01-18T14:19:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-back-to-school-after-winter-break": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-04T12:59:00-05:00",
+    "first_planned": "2027-01-04T12:59:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-find-your-quiet-hobby-puzzles": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-27T14:11:00-05:00",
+    "first_planned": "2027-01-27T14:11:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-find-your-quiet-hobby-puzzles-2": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-02-03T14:13:00-05:00",
+    "first_planned": "2027-02-03T14:13:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-find-your-quiet-hobby-puzzles-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-02-10T14:24:00-05:00",
+    "first_planned": "2027-02-10T14:24:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-find-your-quiet-hobby-puzzles": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-17T12:30:00-05:00",
+    "first_planned": "2027-01-17T12:30:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-hygge-cabin-no-wifi-scene": {
     "status": "stopped",
@@ -4641,16 +4688,28 @@
     "status": "draft"
   },
   "pin-long-winter-evenings-activities": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-25T14:00:00-05:00",
+    "first_planned": "2027-01-25T14:00:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-long-winter-evenings-activities-2": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-02-01T14:11:00-05:00",
+    "first_planned": "2027-02-01T14:11:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-long-winter-evenings-activities-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-02-08T14:06:00-05:00",
+    "first_planned": "2027-02-08T14:06:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-long-winter-evenings-activities": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-16T12:00:00-05:00",
+    "first_planned": "2027-01-16T12:00:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-christmas-coloring-color-choices-4": {
     "status": "scheduled",
@@ -4659,16 +4718,26 @@
     "approved": "article rule 2026-12-16T11:20:08-05:00"
   },
   "pin-valentines-puzzle-card-secret-message": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-24T14:50:00-05:00",
+    "first_planned": "2027-01-24T14:50:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-valentines-puzzle-card-secret-message-2": {
-    "status": "draft"
+    "status": "dropped",
+    "note": "rejected by the user in the review of 2026-12-16"
   },
   "pin-valentines-puzzle-card-secret-message-3": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-31T14:12:00-05:00",
+    "first_planned": "2027-01-31T14:12:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-valentines-puzzle-card-secret-message": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-18T12:04:00-05:00",
+    "first_planned": "2027-01-18T12:04:00-05:00",
+    "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-valentine-secret-message-card-free": {
     "status": "scheduled",

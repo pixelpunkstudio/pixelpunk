@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After the Presents: Quiet Christmas Afternoon Activities for the Whole Family | Pixel Punk Studio</title>
+<meta name="description" content="By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy squabbles and free printable Christmas puzzles and coloring pages.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/christmas-afternoon-activities.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="After the Presents: Quiet Christmas Afternoon Activities for the Whole Family | Pixel Punk Studio">
+<meta property="og:description" content="By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy squabbles and free printable Christmas puzzles and coloring pages.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/christmas-afternoon-activities.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/christmas-afternoon-activities-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="After the Presents: Quiet Christmas Afternoon Activities for the Whole Family | Pixel Punk Studio">
+<meta name="twitter:description" content="By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy squabbles and free printable Christmas puzzles and coloring pages.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/christmas-afternoon-activities-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=729cfac3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "After the Presents: Quiet Christmas Afternoon Activities for the Whole Family", "description": "By 3 pm the gifts are open, everyone is full and tired, and the house gets restless? Why Christmas afternoon goes flat, what to set up on Christmas Eve, 8 quiet activities for every age, how to calm new-toy squabbles and free printable Christmas puzzles and coloring pages.", "image": "https://pixelpunkstudio.shop/media/blog/christmas-afternoon-activities-hero.jpg", "url": "https://pixelpunkstudio.shop/christmas-afternoon-activities.html", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "keywords": "Seasonal ideas, Activity ideas, Kids & coloring", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "After the Presents: Quiet Christmas Afternoon Activities for the Whole Family", "item": "https://pixelpunkstudio.shop/christmas-afternoon-activities.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-christmas-afternoon-goes-flat">Why Christmas afternoon goes flat</a></li><li><a href="#set-it-up-on-christmas-eve">Set it up on Christmas Eve</a></li><li><a href="#8-quiet-activities-for-after-the-presents">8 quiet activities for after the presents</a></li><li><a href="#how-to-calm-new-toy-squabbles">How to calm new-toy squabbles</a></li><li><a href="#a-gentle-afternoon-2-pm-to-6-pm">A gentle afternoon, 2 pm to 6 pm</a></li><li><a href="#keep-the-cook-and-the-grandparents-in-it">Keep the cook and the grandparents in it</a></li><li><a href="#free-pages-for-christmas-afternoon">Free pages for Christmas afternoon</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="christmas-eve-quiet-games.html">Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a></li><li><a href="screen-free-winter-break-for-kids.html">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</a></li><li><a href="christmas-around-the-world-game-for-kids.html">Christmas Around the World: Turn a Word Search Into a Geography Game for Kids</a></li><li><a href="christmas-traditions-canada-kids.html">Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt</a></li><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#seasonal-ideas">Seasonal ideas</a></nav>
+<h1 class="page left">After the Presents: Quiet Christmas Afternoon Activities for the Whole Family</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/christmas-afternoon-activities-hero-wide.jpg" alt="A sleepy ginger cat wrapped in a gray blanket, with the golden lights of a Christmas tree glowing behind" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/cat-domestic-animal-anxious-4738444/" target="_blank" rel="noopener">Anrita1705 / Pixabay</a></figcaption></figure>
+<p class="small left">December 18, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-christmas-afternoon-goes-flat">Why Christmas afternoon goes flat</a></li><li><a href="#set-it-up-on-christmas-eve">Set it up on Christmas Eve</a></li><li><a href="#8-quiet-activities-for-after-the-presents">8 quiet activities for after the presents</a></li><li><a href="#how-to-calm-new-toy-squabbles">How to calm new-toy squabbles</a></li><li><a href="#a-gentle-afternoon-2-pm-to-6-pm">A gentle afternoon, 2 pm to 6 pm</a></li><li><a href="#keep-the-cook-and-the-grandparents-in-it">Keep the cook and the grandparents in it</a></li><li><a href="#free-pages-for-christmas-afternoon">Free pages for Christmas afternoon</a></li></ol></nav>
+<p>The morning is a whirl of paper, ribbon and squeals. Then lunch, the big meal, and by three o'clock it all
+goes quiet in the wrong way. The children are overexcited and tired at once, the new toys are causing the first
+arguments, the adults are full and sleepy, and the person who cooked would love to sit down for an hour. Nobody
+wants a busy program on Christmas afternoon. What helps is a few calm things to do, ready before the day, so the
+afternoon feels like part of the celebration instead of the slump after it.</p>
+
+<h2 id="why-christmas-afternoon-goes-flat">Why Christmas afternoon goes flat</h2>
+<ul>
+  <li><strong>The big moment is over.</strong> Weeks of waiting end in one exciting hour, and the drop after
+  it is real for children and adults alike.</li>
+  <li><strong>Too much, all at once.</strong> New toys, sweets, noise and visitors leave younger children
+  overloaded, which often shows up as tears or fights.</li>
+  <li><strong>Everyone is full and tired.</strong> An early start and a big lunch make the grown-ups slow down
+  just as the kids speed up.</li>
+  <li><strong>Nothing is planned.</strong> The day was built around the presents and the meal, and the hours
+  after them are empty.</li>
+</ul>
+
+<h2 id="set-it-up-on-christmas-eve">Set it up on Christmas Eve</h2>
+<p>Five minutes the evening before makes the afternoon much easier. Fill a basket and leave it near the tree.</p>
+<ul>
+  <li><strong>A stack of printed pages:</strong> Christmas word searches for readers, a jumbo print page for
+  grandparents and coloring pages for the youngest.</li>
+  <li><strong>Pencils, crayons and a sharpener</strong> in a tin, so they are never in another room.</li>
+  <li><strong>Batteries, tape and a small screwdriver,</strong> because half the new toys need them.</li>
+  <li><strong>A bag for paper and one for ribbons and bows,</strong> ready for the clear-up.</li>
+  <li><strong>A roll of plain paper</strong> (lining paper or the back of wrapping paper) for the best-moment
+  roll below.</li>
+</ul>
+
+<h2 id="8-quiet-activities-for-after-the-presents">8 quiet activities for after the presents</h2>
+<ol>
+  <li><strong>The paper chase.</strong> Turn the clear-up into a game: two minutes on a timer, one team saves
+  bows and ribbons for next year, the other fills the paper bag. The room is clear before anyone notices.</li>
+  <li><strong>A box workshop.</strong> The empty boxes are often the best present. With tape and markers they
+  become a castle, a rocket, a doll house or a garage for the new cars.</li>
+  <li><strong>The first chapter.</strong> If someone got a new book, a grown-up reads the first chapter aloud on
+  the sofa while everyone rests.</li>
+  <li><strong>Word search partners.</strong> Pair an older and a younger player on one Christmas word search:
+  the reader calls out the word, the younger one hunts for it. Grandparents and grandchildren make great
+  teams.</li>
+  <li><strong>One new game, played properly.</strong> Instead of opening every game at once, pick one, read the
+  rules slowly and play a full round with a grown-up as referee.</li>
+  <li><strong>A coloring hour with soft music.</strong> Christmas music low in the background, coloring pages
+  on the table, and nobody needs to talk.</li>
+  <li><strong>The best-moment roll.</strong> Unroll plain paper along the table. Everyone draws or writes their
+  favorite moment of the day and signs it with the date. Keep it with the decorations and unroll it next
+  year.</li>
+  <li><strong>Count the lights at dusk.</strong> In the northern hemisphere it gets dark early on Christmas Day.
+  Stand at the window or on the doorstep and count the lit trees and windows on your street.</li>
+</ol>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="how-to-calm-new-toy-squabbles">How to calm new-toy squabbles</h2>
+<ul>
+  <li><strong>A tray or corner for each child,</strong> so new things with small pieces don't mix and go
+  missing.</li>
+  <li><strong>A kitchen timer for turns</strong> on the toy everyone wants. The timer decides, not the
+  loudest voice.</li>
+  <li><strong>One toy assembled at a time,</strong> by one grown-up, so nobody waits for an hour with a box
+  they can't open.</li>
+  <li><strong>A "resting shelf"</strong> for any toy that causes a fight. It comes back after a calm
+  activity.</li>
+  <li><strong>A quiet corner</strong> with cushions and a coloring page for a child who has simply had too
+  much.</li>
+</ul>
+
+<h2 id="a-gentle-afternoon-2-pm-to-6-pm">A gentle afternoon, 2 pm to 6 pm</h2>
+<ol>
+  <li><strong>The paper chase</strong> at 2 pm, so the room is calm again.</li>
+  <li><strong>The quiet hour</strong> at 2:30, with the first chapter, puzzles and coloring.</li>
+  <li><strong>One new game</strong> at 3:30, played properly.</li>
+  <li><strong>Lights at dusk</strong> around 4:15, then a light snack.</li>
+  <li><strong>The best-moment roll</strong> at 5 pm, on the table.</li>
+  <li><strong>Leftovers and pajamas</strong> at 6 pm, for an early, easy evening.</li>
+</ol>
+<figure class="photo tall"><img src="media/blog/christmas-afternoon-activities-afternoon.jpg" alt="Two white wooden rocking horses painted with red hearts and stripes, beside a Christmas tree" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/horse-rocking-horse-toy-wood-3818260/" target="_blank" rel="noopener">stux / Pixabay</a></figcaption></figure>
+
+<h2 id="keep-the-cook-and-the-grandparents-in-it">Keep the cook and the grandparents in it</h2>
+<p>Whoever cooked the meal has earned the afternoon off: the clear-up belongs to everyone else, and the cook
+gets the best chair and the first pick of the puzzles. Grandparents often sit on the edge of a busy room, unable
+to hear over the noise. Bring the calm activities to them: a jumbo print word search to share with a
+grandchild, a coloring page at the table or a first chapter read aloud in the chair next to theirs.</p>
+
+<h2 id="free-pages-for-christmas-afternoon">Free pages for Christmas afternoon</h2>
+<p>Print a few pages on Christmas Eve and put them in the basket. Our free Christmas word search, jumbo print
+Christmas word search and cardinals at the bird feeder coloring page cover readers, grandparents and young
+colorists. If they are a hit, Cozy Christmas Word Search has 55 puzzles to share all season, Jumbo Christmas
+Word Search for Seniors has extra large print for older eyes, and Cozy Christmas Coloring Book has 50 bold and
+easy scenes for a quiet hour.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="christmas-eve-quiet-games.html"><small>← Older</small>Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a><span></span></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-christmas-afternoon-goes-flat">Why Christmas afternoon goes flat</a></li><li><a href="#set-it-up-on-christmas-eve">Set it up on Christmas Eve</a></li><li><a href="#8-quiet-activities-for-after-the-presents">8 quiet activities for after the presents</a></li><li><a href="#how-to-calm-new-toy-squabbles">How to calm new-toy squabbles</a></li><li><a href="#a-gentle-afternoon-2-pm-to-6-pm">A gentle afternoon, 2 pm to 6 pm</a></li><li><a href="#keep-the-cook-and-the-grandparents-in-it">Keep the cook and the grandparents in it</a></li><li><a href="#free-pages-for-christmas-afternoon">Free pages for Christmas afternoon</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#kids-coloring">Kids &amp; coloring</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="christmas-eve-quiet-games.html">Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a></li><li><a href="screen-free-winter-break-for-kids.html">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</a></li><li><a href="christmas-around-the-world-game-for-kids.html">Christmas Around the World: Turn a Word Search Into a Geography Game for Kids</a></li><li><a href="christmas-traditions-canada-kids.html">Christmas Traditions in Canada Kids Love: Mummering, Réveillon and a Snow-Day Puzzle Hunt</a></li><li><a href="printable-puzzle-gift.html">Need a Stocking Stuffer Tonight? Turn Printable Puzzles Into a Thoughtful Gift</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-christmas-word-search.html">
+  <img src="media/printables/christmas-word-search.jpg" alt="Free Printable Christmas Word Search for Adults (Large Print)" loading="lazy">
+  <span>Christmas Word Search</span>
+</a>
+<a class="printable" href="free-printable-jumbo-christmas-word-search.html">
+  <img src="media/printables/jumbo-christmas.jpg" alt="Free Printable Jumbo Christmas Word Search for Seniors (Extra Large Print)" loading="lazy">
+  <span>Jumbo Christmas Word Search</span>
+</a>
+<a class="printable" href="free-printable-cardinal-christmas-coloring-page.html">
+  <img src="media/printables/cozy-christmas-coloring.jpg" alt="Free Printable Cardinal Christmas Coloring Page for Adults (Bold and Easy)" loading="lazy">
+  <span>Cardinals Christmas Coloring Page</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="jumbo-christmas-word-search-for-seniors.html"><img src="covers/jumbo-christmas.jpg" alt="Cover of Jumbo Christmas Word Search for Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="jumbo-christmas-word-search-for-seniors.html">Jumbo Christmas Word Search for Seniors</a></h3><p>100 extra large print Christmas puzzles in font size 30, with a fun fact beside every puzzle</p><a class="btn" href="https://www.amazon.com/dp/B0HPL7DGYX?maas=maas_adg_63FE62C1DFEACA62DA22BA153CA3CA29_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cozy-christmas-coloring-book-for-adults-and-seniors.html"><img src="covers/cozy-christmas-coloring.jpg" alt="Cover of Cozy Christmas Coloring Book for Adults and Seniors" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-coloring-book-for-adults-and-seniors.html">Cozy Christmas Coloring Book for Adults and Seniors</a></h3><p>50 peaceful holiday scenes in bold and easy large print designs, with a fun fact beside every page</p><a class="btn" href="https://www.amazon.com/dp/B0HPLFLS75?maas=maas_adg_62A3E2888CCC0EB9B1DC00947A828A85_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cute-bug-days-coloring-book.html"><img src="covers/cute-bug-days.jpg" alt="Cover of Cute Bug Days Coloring Book" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cute-bug-days-coloring-book.html">Cute Bug Days Coloring Book</a></h3><p>50 cute bugs and insects to color, with a fun fact on every page</p><a class="btn" href="https://www.amazon.com/dp/B0HNTC7ZBX?maas=maas_adg_FDB5427D858CB9934AC12DB09F648D26_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
