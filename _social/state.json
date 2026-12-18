@@ -3802,7 +3802,7 @@
     "status": "draft"
   },
   "pin-christmas-eve-quiet-games": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-18T14:02:00-05:00",
     "first_planned": "2026-12-17T08:01:00-05:00",
     "approved": "article rule 2026-11-20T05:02:40-05:00",
@@ -3822,7 +3822,9 @@
         "why": "article re-dated (one a week)"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "url": "https://www.pinterest.com/pin/1127166613028397945/",
+    "published_at": "2026-12-18T14:15-05:00"
   },
   "pin-christmas-eve-quiet-games-2": {
     "status": "stopped",
