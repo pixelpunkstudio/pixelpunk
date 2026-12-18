@@ -3553,10 +3553,12 @@
     "published_at": "2026-12-17T11:15-05:00"
   },
   "tt-nostalgic-aunt-store-windows": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-18T11:11:00-05:00",
     "first_planned": "2026-12-18T11:11:00-05:00",
-    "approved": "2026-11-16T16:53:09"
+    "approved": "2026-11-16T16:53:09",
+    "url": "tiktok inbox draft p_inbox_url~v2.7720678377858172951 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-18T11:15-05:00"
   },
   "pin-christmas-around-the-world-game-for-kids": {
     "status": "published",
