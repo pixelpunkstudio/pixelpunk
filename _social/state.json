@@ -4672,8 +4672,8 @@
   },
   "pin-valentine-secret-message-card-free": {
     "status": "scheduled",
-    "when": "2027-01-24T14:52:00-05:00",
-    "first_planned": "2027-01-24T14:52:00-05:00",
+    "when": "2026-12-19T14:52:00-05:00",
+    "first_planned": "2026-12-19T14:52:00-05:00",
     "approved": "user request 2026-12-18T15:34:12-05:00"
   }
 }
