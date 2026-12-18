@@ -8643,3 +8643,21 @@ items:
   start: '2027-01-07'
   priority: 2
   until: '2027-02-13'
+- key: pin-valentine-secret-message-card-free
+  platform: pinterest
+  kind: free printable
+  book: valentine-secret-message-card
+  board: Free Printable Puzzles
+  link: https://pixelpunkstudio.shop/free-printable-valentine-word-search-card.html
+  priority: 1
+  start: '2027-01-07'
+  until: '2027-02-13'
+  title: Free Printable Valentine Cards With a Secret Message (Word Search)
+  alt: Two printable Valentine word search cards with red hearts on a pale blue table, one for a Valentine and one
+    for family and friends, each with boxes for the secret message its leftover letters spell.
+  photo: social/art/valentine-cards-pin.jpg
+  image_title: Free Printable Valentine Cards With a Secret Message
+  description: 'Free printable Valentine cards with a secret message inside. Find every word, then read the letters
+    left over: they spell your message. Print two ready-made cards, one for your Valentine and one for family and
+    friends, plus a blank card to hide your own words. Answers included. #valentinesday #valentinecards #freeprintable
+    #wordsearch #diyvalentine'
