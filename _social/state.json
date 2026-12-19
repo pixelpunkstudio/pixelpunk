@@ -4767,10 +4767,12 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-valentine-secret-message-card-free": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-19T14:52:00-05:00",
     "first_planned": "2026-12-19T14:52:00-05:00",
-    "approved": "user request 2026-12-18T15:34:12-05:00"
+    "approved": "user request 2026-12-18T15:34:12-05:00",
+    "url": "https://www.pinterest.com/pin/1127166613028484318/",
+    "published_at": "2026-12-19T15:00-05:00"
   },
   "pin-thank-you-notes-puzzle-card": {
     "status": "scheduled",
