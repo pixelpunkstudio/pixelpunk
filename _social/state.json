@@ -2130,10 +2130,12 @@
     ]
   },
   "ig-jumbo-quiet-days-assisted-living": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-19T12:57:00-05:00",
     "first_planned": "2026-12-19T12:57:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "url": "https://www.instagram.com/p/DhI7HnPDfLV/",
+    "published_at": "2026-12-19T13:00-05:00"
   },
   "pin-cozy-christmas-sister-swap-scene": {
     "status": "stopped",
