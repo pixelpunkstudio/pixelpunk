@@ -562,3 +562,4 @@
 2026-12-19 13:01 NY  published ig-jumbo-quiet-days-assisted-living -> https://www.instagram.com/p/DhI7HnPDfLV/
 2026-12-19 15:00 NY  published pin-valentine-secret-message-card-free -> https://www.pinterest.com/pin/1127166613028484318/
 2026-12-20 12:01 NY  published tt-jumbo-snowbird-grandpa -> tiktok inbox draft p_inbox_url~v2.7721432329872689174 (SEND_TO_USER_INBOX)
+2026-12-20 14:16 NY  FAILED pin-jumbo-grandma-small-print-scene: GET /boards: sandbox 401: {"code":2,"message":"Authentication failed.","status":"failure"}

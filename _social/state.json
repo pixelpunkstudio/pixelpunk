@@ -1945,7 +1945,7 @@
     "published_at": "2026-11-24T11:15-05:00"
   },
   "pin-jumbo-grandma-small-print-scene": {
-    "status": "scheduled",
+    "status": "failed",
     "when": "2026-12-20T14:16:00-05:00",
     "first_planned": "2026-12-14T08:16:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -1961,7 +1961,8 @@
         "moved_to": "2026-12-20T14:16:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "error": "GET /boards: sandbox 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}"
   },
   "pin-jumbo-grandma-small-print-open": {
     "status": "published",
