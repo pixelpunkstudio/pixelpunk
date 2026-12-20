@@ -4827,7 +4827,10 @@
     "approved": "2026-12-20T12:44:41.367Z"
   },
   "ig-hidden-message-love": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2026-12-26T12:54:00-05:00",
+    "first_planned": "2026-12-26T12:54:00-05:00",
+    "approved": "2026-12-20T13:09:52.773Z"
   },
   "pin-hidden-message-love-challenge": {
     "status": "scheduled",
@@ -4842,9 +4845,15 @@
     "approved": "2026-12-20T12:44:41.367Z"
   },
   "ig-hidden-message-love-challenge": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-20T12:16:00-05:00",
+    "first_planned": "2027-01-20T12:16:00-05:00",
+    "approved": "2026-12-20T13:09:52.773Z"
   },
   "ig-hidden-message-love-date-night": {
-    "status": "draft"
+    "status": "scheduled",
+    "when": "2027-01-26T12:31:00-05:00",
+    "first_planned": "2027-01-26T12:31:00-05:00",
+    "approved": "2026-12-20T13:09:52.773Z"
   }
 }
