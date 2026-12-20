@@ -51,7 +51,7 @@ RULES = {
 # Saving each new pin to 2 more topic boards within seconds (API) is the suspected trigger of the Nov-Dec 2026 hold,
 # so it is off (user, 2026-12-08); `--boards` still does it by hand, a few at a time. The bot no longer creates boards.
 TOPIC_SAVES = False
-LAUNCH_KINDS = ("book cover", "peek inside", "free printable")
+LAUNCH_KINDS = ("book cover", "peek inside", "free printable", "mini challenge", "book photo")  # last two: social/launches.yaml
 LAUNCH_DAYS = 30
 
 

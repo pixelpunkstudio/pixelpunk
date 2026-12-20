@@ -8721,3 +8721,190 @@ items:
     #thankyoucards #thankyounotes #kidsactivities #parentingtips #printables'
   start: '2027-01-05'
   priority: 3
+- key: pin-hidden-message-love-cover
+  platform: pinterest
+  kind: book cover
+  board: Word Search Puzzle Books
+  needs_amazon: true
+  title: 'Valentine''s Gift for Word Lovers: Hidden Message Love Word Search'
+  description: 'A Valentine''s gift with a secret in every puzzle: circle the words, and the leftover letters spell
+    a love quote by Jane Austen, Shakespeare, Emily Dickinson and more. 100 large print word searches, each with
+    a page to write the message and a full solution page. Sweet for couples, newlyweds and book lovers. Try a free
+    puzzle on our website. #valentinesgift #wordsearch #lovequotes #largeprint #giftsforcouples'
+  alt: The Hidden Message Love Word Search book on brown wrapping paper, with a coral ribbon, freesias and a pencil
+  book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+  design: photo
+  photo: social/art/hml-gift.png
+  kicker: A gift with a secret
+  hook: A Valentine’s gift with 100 hidden love quotes
+- key: pin-hidden-message-love-inside
+  platform: pinterest
+  kind: peek inside
+  board: Word Search Puzzle Books
+  needs_amazon: true
+  title: 'How a Hidden Message Word Search Works: Look Inside the Book'
+  description: 'How it works: find the words, write the leftover letters in the boxes, and a love quote appears.
+    Guess who said it, then meet the author on the solution page. These are real pages from Hidden Message Love
+    Word Search: 100 large print puzzles and 100 quotes from classic literature, poetry and the Bible. Try a free
+    puzzle on our website. #wordsearch #lovequotes #largeprint #puzzlebook #giftsforcouples'
+  alt: Three real pages of Hidden Message Love Word Search, the puzzle, the page for the message and the revealed
+    quote
+  book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+  design: steps
+  kicker: Peek inside
+  hook: A word search with a love quote hidden in every puzzle
+- key: pin-hidden-message-love-free
+  platform: pinterest
+  kind: free printable
+  board: Free Printable Puzzles
+  title: Free Printable Love Word Search With a Hidden Message (Large Print)
+  description: 'Free printable love word search with a secret: find 19 Valentine''s words, from chocolates to sweetheart,
+    then copy the leftover letters into the boxes. They spell a love quote from a famous novel. Large print, with
+    a message page and the solution. Print it for a card, a party table or a quiet evening. #valentineswordsearch
+    #freeprintable #wordsearch #largeprint #valentinesday'
+  alt: Free Printable Love Word Search With a Hidden Message (Large Print)
+  image: media/pins/hidden-message-love.jpg
+  book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  needs_amazon: true
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+- key: ig-hidden-message-love
+  platform: instagram
+  kind: carousel
+  needs_amazon: true
+  title: Hidden Message Love Word Search
+  caption: 'New: a word search that keeps a secret 💌
+
+    Circle all the words, and the letters nobody used spell a love quote. Write it in the boxes, then guess who
+    said it before you peek at the solution.
+
+    Hidden Message Love Word Search: 100 large print puzzles, 100 love quotes, on Amazon.
+
+    Try a free puzzle at home: link in bio 👉 pixelpunkstudio.shop
+
+    #wordsearch #lovequotes #puzzlebook #largeprint #booklovers'
+  book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  launch: true
+  slides:
+  - photo
+  - steps
+  photo: social/art/hml-gift.png
+  kicker: New book
+  hook: A word search with a love quote hidden in every puzzle
+- book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  needs_amazon: true
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+  key: pin-hidden-message-love-challenge
+  platform: pinterest
+  kind: mini challenge
+  board: Word Search Puzzle Books
+  design: challenge
+  kicker: Mini love puzzle
+  hook: Find 10 words. The leftover letters spell a secret message
+  title: Can You Find the Secret Love Message? A Mini Word Search to Solve Now
+  description: 'Find the 10 love words, then read the letters left over, row by row: they spell a secret message
+    in five words. Copy it into a Valentine''s card, or send the puzzle to someone you love. Want a bigger one?
+    Print our free large print love word search with a hidden quote, solution included. #wordsearch #valentinesday
+    #lovepuzzle #secretmessage #puzzletime'
+  alt: A small love word search with 10 words to find and boxes for the secret message its leftover letters spell
+- book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  needs_amazon: true
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+  key: pin-hidden-message-love-date-night
+  platform: pinterest
+  kind: book photo
+  board: Cozy Activities for Adults
+  design: photo
+  photo: social/art/hml-date-night.png
+  kicker: Date night at home
+  hook: One finds the words, the other writes the secret message
+  title: 'Date Night at Home Idea: A Word Search Game for Two With a Hidden Love Quote'
+  description: 'An easy date night at home: one of you finds the words, the other writes down the leftover letters.
+    They spell a love quote. Read it out loud and guess who said it before you look at the solution. Print a free
+    puzzle to try it tonight, or play all 100 in Hidden Message Love Word Search. #datenightathome #datenightideas
+    #couplesgames #wordsearch #valentinesday'
+  alt: The Hidden Message Love Word Search book on a dark wooden table in the evening, with two pencils and chocolates
+- book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  needs_amazon: true
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+  key: ig-hidden-message-love-challenge
+  platform: instagram
+  kind: mini challenge
+  slides:
+  - challenge
+  - answer
+  kicker: Mini love puzzle
+  hook: Find 10 words. The leftover letters spell a secret message
+  title: 'Mini challenge: find the secret love message'
+  caption: 'Can you read the secret message? ❤️✏️
+
+    Find the 10 words, then read the letters left over, row by row. Swipe for the answer, and send this to someone
+    who should read it.
+
+    Hidden Message Love Word Search: 100 large print puzzles with 100 hidden love quotes, on Amazon.
+
+    Print a free one at home: link in bio 👉 pixelpunkstudio.shop
+
+    #wordsearch #puzzletime #secretmessage #valentinesday #lovequotes'
+- book: hidden-message-love
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  priority: 1
+  needs_amazon: true
+  launch: true
+  start: '2027-01-02'
+  until: '2027-02-12'
+  key: ig-hidden-message-love-date-night
+  platform: instagram
+  kind: book photo
+  slides:
+  - photo
+  - list
+  photo: social/art/hml-date-night.png
+  kicker: Date night at home
+  hook: One finds the words, the other writes the secret message
+  title: 'Date night at home: a word search for two'
+  list_title: How to play it together
+  list:
+  - Print the free love puzzle
+  - One of you finds the words
+  - One writes the unused letters
+  - Read the quote out loud
+  - Guess who wrote it
+  - Check the solution page
+  caption: 'Date night, no reservation needed 💕
+
+    One of you finds the words, the other writes down the leftover letters. They spell a love quote. Whoever guesses
+    the author picks the movie.
+
+    Hidden Message Love Word Search: 100 large print puzzles, 100 love quotes, on Amazon.
+
+    Print a free puzzle for tonight: link in bio 👉 pixelpunkstudio.shop
+
+    #datenightathome #couplesgames #valentinesday #wordsearch #datenightideas'

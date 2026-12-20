@@ -4807,5 +4807,44 @@
     "when": "2027-01-19T12:01:00-05:00",
     "first_planned": "2027-01-19T12:01:00-05:00",
     "approved": "user approved in chat 2026-12-18T16:29-05:00"
+  },
+  "pin-hidden-message-love-cover": {
+    "status": "scheduled",
+    "when": "2027-01-07T14:12:00-05:00",
+    "first_planned": "2027-01-07T14:12:00-05:00",
+    "approved": "2026-12-20T12:44:41.367Z"
+  },
+  "pin-hidden-message-love-inside": {
+    "status": "scheduled",
+    "when": "2027-01-21T14:22:00-05:00",
+    "first_planned": "2027-01-21T14:22:00-05:00",
+    "approved": "2026-12-20T12:44:41.367Z"
+  },
+  "pin-hidden-message-love-free": {
+    "status": "scheduled",
+    "when": "2027-01-16T14:46:00-05:00",
+    "first_planned": "2027-01-16T14:46:00-05:00",
+    "approved": "2026-12-20T12:44:41.367Z"
+  },
+  "ig-hidden-message-love": {
+    "status": "draft"
+  },
+  "pin-hidden-message-love-challenge": {
+    "status": "scheduled",
+    "when": "2027-01-02T14:27:00-05:00",
+    "first_planned": "2027-01-02T14:27:00-05:00",
+    "approved": "2026-12-20T12:44:41.367Z"
+  },
+  "pin-hidden-message-love-date-night": {
+    "status": "scheduled",
+    "when": "2027-01-12T14:43:00-05:00",
+    "first_planned": "2027-01-12T14:43:00-05:00",
+    "approved": "2026-12-20T12:44:41.367Z"
+  },
+  "ig-hidden-message-love-challenge": {
+    "status": "draft"
+  },
+  "ig-hidden-message-love-date-night": {
+    "status": "draft"
   }
 }
