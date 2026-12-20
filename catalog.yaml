@@ -405,7 +405,8 @@ sections:
         title: Hidden Message Love Word Search
         subtitle: 100 large print puzzles whose leftover letters reveal a romantic quote, a sweet gift for couples
         tags: [Large print, 6 x 9, Gift idea]
-        amazon:
+        amazon: B0HWT6PCNP
+        published: 2026-12-20
         inside_pdf: "books/hidden-message-love/output"   # Look inside: the real interior
         inside: [49, 48, 229]                            # a grid, its message page, its solution (puzzle 22)
         sample:
@@ -549,7 +550,7 @@ printables:
     pin_title: "Valentine's Secret Message Card"
     source: valentine-cards
     builder: cards                # kdp/cards.py: two cards per sheet, answers, a make-your-own card
-    related: [sudoku-of-love, literature-lovers-word-search]
+    related: [sudoku-of-love, hidden-message-love, literature-lovers-word-search]
     about: >-
       Two Valentine's word search cards with a secret message: the letters left over spell it once every word is
       found. One card for your Valentine, one for family and friends, the answers on a separate page, plus a blank

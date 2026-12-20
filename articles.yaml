@@ -170,7 +170,7 @@ articles:
         after: How to give it
         query: red envelope heart
         alt: Pink carnations lying on an old handwritten letter with vintage stamps
-    related: [sudoku-of-love, literature-lovers-word-search, art-lovers-word-search, cozy-winter-hygge]
+    related: [hidden-message-love, sudoku-of-love, literature-lovers-word-search, art-lovers-word-search]
     printables: [free-printable-valentine-word-search-card, free-printable-easy-sudoku-puzzles, free-printable-jane-austen-word-search]
     social:
       tags: "#valentinesday #diyvalentine #valentinescard #wordsearch #printables"
@@ -1209,8 +1209,7 @@ articles:
       Little ones crash by nine, teens are bored by ten and everyone is grumpy at midnight? How to pick the right
       midnight for your family, a calm countdown plan hour by hour, ideas for every age from toddlers to teens, and
       free printable puzzles for the quiet hours.
-    date: 2026-12-21
-    hold: true  # written; waits (one article a week since 2026-12-08)
+    date: 2026-12-25  # off hold, moved from Dec 21 (user, 2026-12-20)
     topics: [Seasonal ideas, Activity ideas, Kids & coloring]
     photos:
       - slot: hero
