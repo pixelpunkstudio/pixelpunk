@@ -3892,10 +3892,12 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "ig-christmas-eve-quiet-games": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-21T12:23:00-05:00",
     "first_planned": "2026-12-21T12:23:00-05:00",
-    "approved": "article rule 2026-11-20 (hand-placed before the holiday)"
+    "approved": "article rule 2026-11-20 (hand-placed before the holiday)",
+    "url": "https://www.instagram.com/p/DhOBS6Wj1wc/",
+    "published_at": "2026-12-21T12:31-05:00"
   },
   "pin-boxing-day-at-home": {
     "status": "stopped",

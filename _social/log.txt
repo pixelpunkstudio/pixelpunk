@@ -564,3 +564,4 @@
 2026-12-20 12:01 NY  published tt-jumbo-snowbird-grandpa -> tiktok inbox draft p_inbox_url~v2.7721432329872689174 (SEND_TO_USER_INBOX)
 2026-12-20 14:16 NY  FAILED pin-jumbo-grandma-small-print-scene: GET /boards: sandbox 401: {"code":2,"message":"Authentication failed.","status":"failure"}
 2026-12-21 11:15 NY  published tt-art-sister-has-everything -> tiktok inbox draft p_inbox_url~v2.7721790627846965270 (SEND_TO_USER_INBOX)
+2026-12-21 12:31 NY  published ig-christmas-eve-quiet-games -> https://www.instagram.com/p/DhOBS6Wj1wc/
