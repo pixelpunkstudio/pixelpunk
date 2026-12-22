@@ -4760,11 +4760,19 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-christmas-coloring-color-choices-4": {
-    "status": "failed",
-    "when": "2026-12-21T14:44:00-05:00",
+    "status": "scheduled",
+    "when": "2026-12-24T14:44:00-05:00",
     "first_planned": "2026-12-21T14:44:00-05:00",
     "approved": "article rule 2026-12-16T11:20:08-05:00",
-    "error": "GET /boards: sandbox 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}"
+    "history": [
+      {
+        "failed": "2026-12-21T14:44:00-05:00",
+        "error": "GET /boards: sandbox 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}",
+        "noticed": "2026-12-22T14:00-05:00",
+        "moved_to": "2026-12-24T14:44:00-05:00",
+        "by": "user OK 2026-12-22"
+      }
+    ]
   },
   "pin-valentines-puzzle-card-secret-message": {
     "status": "scheduled",
