@@ -4289,10 +4289,12 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "ig-christmas-afternoon-activities": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-23T12:33:00-05:00",
     "first_planned": "2026-12-23T12:33:00-05:00",
-    "approved": "article rule 2026-11-29T10:26:37-05:00"
+    "approved": "article rule 2026-11-29T10:26:37-05:00",
+    "url": "https://www.instagram.com/p/DhTMj-Liavq/",
+    "published_at": "2026-12-23T12:45-05:00"
   },
   "tt-hygge-between-the-holidays": {
     "status": "scheduled",
