@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Ate Grandma&#x27;s Apple Pie? A Mini Mystery Word Search | Pixel Punk Studio</title>
+<meta name="description" content="A mini mystery word search to solve in a few minutes: find 10 words, read the leftover letters and work out which of the four suspects ate the pie.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/who-ate-grandmas-pie.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Who Ate Grandma&#x27;s Apple Pie? A Mini Mystery Word Search | Pixel Punk Studio">
+<meta property="og:description" content="A mini mystery word search to solve in a few minutes: find 10 words, read the leftover letters and work out which of the four suspects ate the pie.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/who-ate-grandmas-pie.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/social/pins/pin-pie-thief.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Who Ate Grandma&#x27;s Apple Pie? A Mini Mystery Word Search | Pixel Punk Studio">
+<meta name="twitter:description" content="A mini mystery word search to solve in a few minutes: find 10 words, read the leftover letters and work out which of the four suspects ate the pie.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/social/pins/pin-pie-thief.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=8b7cbb19">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Who Ate Grandma's Apple Pie? A Mini Mystery Word Search", "description": "A mini mystery word search to solve in a few minutes: find 10 words, read the leftover letters and work out which of the four suspects ate the pie.", "url": "https://pixelpunkstudio.shop/who-ate-grandmas-pie.html", "image": "https://pixelpunkstudio.shop/media/social/pins/pin-pie-thief.jpg"}</script>
+<style>
+h1.page { text-wrap: balance; }
+.game { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 28px 32px; align-items: start; margin-top: 24px; }
+.game .g-puzzle { grid-column: 1; grid-row: 1 / span 2; }
+.game .g-case { grid-column: 2; grid-row: 1; }
+.game .pack-box { grid-column: 2; grid-row: 2; margin: 0; }
+.game .sheet { width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; box-shadow: 0 4px 20px rgba(35, 50, 74, .14); }
+.suspects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; list-style: none; margin: 0 0 20px; padding: 0; }
+.suspects li { background: var(--card); border-radius: 8px; padding: 6px 6px 10px; text-align: center; box-shadow: 0 2px 12px rgba(35, 50, 74, .1); }
+.suspects img { width: 100%; height: auto; display: block; border-radius: 5px; }
+.suspects strong { display: block; font: 700 .88rem/1.2 system-ui, sans-serif; margin-top: 8px; }
+.suspects span { display: block; font: .8rem/1.25 system-ui, sans-serif; color: var(--muted); margin-top: 2px; }
+.game summary { cursor: pointer; }
+.reveal summary { list-style: none; display: block; }
+.reveal summary::-webkit-details-marker { display: none; }
+.reveal[open] summary { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.reveal .hide, .reveal[open] .show { display: none; }
+.reveal[open] .hide { display: inline; }
+.culprit { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 18px; align-items: center; margin: 20px 0; }
+.culprit img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.culprit h2 { margin: 0 0 6px; font-size: 1.5rem; text-align: left; }
+.culprit p { margin: 0; }
+.hint { margin-top: 18px; }
+.hint summary { font: 600 .95rem/1.4 system-ui, sans-serif; color: var(--accent); }
+.hint p { margin: 8px 0 0; }
+@media (max-width: 760px) { .game { display: flex; flex-direction: column; align-items: stretch; gap: 24px; margin-top: 12px; }
+  .suspects { gap: 6px; } .suspects li { padding: 4px 4px 8px; } .suspects strong { font-size: .78rem; } .suspects span { font-size: .72rem; }
+  .culprit { grid-template-columns: 104px minmax(0, 1fr); gap: 14px; } }
+</style>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html">Blog</a></nav>
+  
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<h1 class="page">Who Ate Grandma&#x27;s Apple Pie?</h1>
+<section class="game">
+  <div class="g-case">
+    <p class="lead-left">Grandma&#x27;s pie was cooling in the kitchen. Now there are only crumbs, and four suspects. Find the 10 words in the puzzle: the letters left over, read line by line, spell the clue.</p>
+    <ul class="suspects">
+      <li><img src="media/games/pie-thief-suspect-1.jpg" alt="Photo of Grandpa" width="360" height="360"><strong>Grandpa</strong><span>and his hat</span></li>
+      <li><img src="media/games/pie-thief-suspect-2.jpg" alt="Photo of Aunt June" width="360" height="360"><strong>Aunt June</strong><span>and her handbag</span></li>
+      <li><img src="media/games/pie-thief-suspect-3.jpg" alt="Photo of Uncle Ray" width="360" height="360"><strong>Uncle Ray</strong><span>and his scarf</span></li>
+      <li><img src="media/games/pie-thief-suspect-4.jpg" alt="Photo of Biscuit" width="360" height="360"><strong>Biscuit</strong><span>and his basket</span></li>
+    </ul>
+    <details class="reveal">
+      <summary class="btn big"><span class="show">Show me who did it</span><span class="hide">Hide the answer</span></summary>
+      <div class="culprit">
+        <img src="media/games/pie-thief-suspect-2.jpg" alt="Aunt June" width="360" height="360" loading="lazy">
+        <div><h2>It was Aunt June!</h2>
+        <p>The leftover letters spell “Crumbs in the handbag”, and only one suspect has a handbag. Grandma says she knew it from the start.</p></div>
+      </div>
+      <img class="sheet" src="media/games/pie-thief-solved.png" width="848" height="1072" loading="lazy" alt="The solved puzzle: the leftover letters are highlighted and spell Crumbs in the handbag">
+    </details>
+  </div>
+  <div class="g-puzzle">
+    <img class="sheet" src="media/games/pie-thief-puzzle.png" width="848" height="1072" alt="Word search with 10 words to find: Apples, Baking, Butter, Garden, Oven, Pastry, Recipe, Spoon, Sugar, Sunday">
+    <details class="hint"><summary>Stuck? Here's a hint</summary>
+      <p>Two words run diagonally: Baking and Recipe. Butter goes straight down the right-hand side, and Garden straight down the left.</p></details>
+  </div>
+  <aside class="pack-box in-column" aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Want 5 more puzzles? Get them free</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="game_page">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+</section>
+<section>
+  <h2>Try another one</h2>
+  <p class="intro">Our <a href="hidden-message-love-word-search.html">Hidden Message Love Word Search</a> works the same way: in every puzzle, the leftover letters spell a love quote.</p>
+  <div class="grid printables"><a class="printable" href="free-printable-love-word-search-hidden-message.html">
+  <img src="media/printables/hidden-message-love.jpg" alt="Free Printable Love Word Search With a Hidden Message (Large Print)" loading="lazy">
+  <span>Love Word Search With a Hidden Message</span>
+</a>
+<a class="printable" href="free-printable-winter-word-search.html">
+  <img src="media/printables/winter-snowy-days.jpg" alt="Free Printable Winter Word Search for Adults (Large Print)" loading="lazy">
+  <span>Winter Word Search</span>
+</a>
+<a class="printable" href="free-printable-jane-austen-word-search.html">
+  <img src="media/printables/literature-lovers-word-search.jpg" alt="Free Printable Jane Austen Word Search for Adults (Large Print, Pride and Prejudice)" loading="lazy">
+  <span>Jane Austen Word Search</span>
+</a>
+<a class="printable" href="free-printable-1950s-trivia-for-seniors.html">
+  <img src="media/printables/nostalgia-trivia.jpg" alt="Free Printable 1950s Trivia for Seniors (Large Print, With Answers)" loading="lazy">
+  <span>1950s Trivia for Seniors</span>
+</a>
+<a class="printable" href="free-printable-farm-word-search-for-kids.html">
+  <img src="media/printables/life-on-the-farm.jpg" alt="Free Printable Farm Word Search for Kids (Highland Cow)" loading="lazy">
+  <span>Farm Word Search for Kids</span>
+</a></div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
