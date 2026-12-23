@@ -149,7 +149,7 @@
     "published_at": "2026-11-05T12:43-05:00"
   },
   "pin-spring-fresh-blooms-cover": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-24T14:42:00-05:00",
     "first_planned": "2027-02-20T14:42:00-05:00",
     "approved": "2026-10-21T18:04:40.259Z",
@@ -165,10 +165,11 @@
         "moved_to": "2027-02-24T14:42:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-spring-fresh-blooms-inside": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-20T14:26:00-05:00",
     "first_planned": "2027-02-28T14:26:00-05:00",
     "approved": "2026-10-21T18:04:40.259Z",
@@ -184,7 +185,8 @@
         "moved_to": "2027-02-20T14:26:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-spring-fresh-blooms-free": {
     "status": "stopped",
@@ -202,13 +204,14 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-spring-fresh-blooms": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-20T12:36:00-05:00",
     "first_planned": "2027-02-20T12:36:00-05:00",
-    "approved": "2026-10-21T18:04:53.999Z"
+    "approved": "2026-10-21T18:04:53.999Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-summer-sunny-vibes-cover": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-05-01T14:53:00-04:00",
     "first_planned": "2027-05-01T14:53:00-04:00",
     "approved": "2026-10-21T18:04:40.259Z",
@@ -224,7 +227,8 @@
         "moved_to": "2027-05-01T14:53:00-04:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-summer-sunny-vibes-inside": {
     "status": "stopped",
@@ -257,10 +261,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-summer-sunny-vibes": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-05-01T12:59:00-04:00",
     "first_planned": "2027-05-01T12:59:00-04:00",
-    "approved": "2026-10-21T18:04:53.999Z"
+    "approved": "2026-10-21T18:04:53.999Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-fall-crisp-leaves-cover": {
     "status": "published",
@@ -557,7 +562,7 @@
     "published_at": "2026-11-17T12:41-05:00"
   },
   "pin-sudoku-of-love-cover": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-14T14:22:00-05:00",
     "first_planned": "2027-01-05T14:22:00-05:00",
     "approved": "2026-10-21T18:04:40.259Z",
@@ -578,10 +583,11 @@
         "moved_to": "2027-01-14T14:22:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-sudoku-of-love-inside": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-09T14:13:00-05:00",
     "first_planned": "2027-01-13T14:13:00-05:00",
     "approved": "2026-10-21T18:04:40.259Z",
@@ -597,7 +603,8 @@
         "moved_to": "2027-01-09T14:13:00-05:00"
       }
     ],
-    "moves": 1
+    "moves": 1,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-sudoku-of-love-free": {
     "status": "scheduled",
@@ -619,10 +626,11 @@
     "moves": 1
   },
   "ig-sudoku-of-love": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-05T12:30:00-05:00",
     "first_planned": "2027-01-05T12:30:00-05:00",
-    "approved": "2026-10-21T18:04:53.999Z"
+    "approved": "2026-10-21T18:04:53.999Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-thanksgiving-word-search-free": {
     "status": "published",
@@ -2338,11 +2346,12 @@
     ]
   },
   "ig-art-mom-every-museum": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-12T12:26:00-05:00",
     "first_planned": "2026-12-02T12:31:00-05:00",
     "approved": "2026-11-09T18:09:39.716Z",
-    "moves": 1
+    "moves": 1,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-art-aunt-corrects-the-guide-scene": {
     "status": "published",
@@ -2407,10 +2416,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-hygge-dark-at-five": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-30T12:07:00-05:00",
     "first_planned": "2026-12-08T12:50:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-hygge-no-phones-after-dinner-scene": {
     "status": "stopped",
@@ -2471,7 +2481,7 @@
     "note": "deleted by the user 2026-11-13 (never approved)"
   },
   "pin-winter-snow-day-cancelled-scene": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-14T14:21:00-05:00",
     "first_planned": "2026-12-20T11:21:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2492,10 +2502,11 @@
         "moved_to": "2027-02-14T14:21:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-winter-snow-day-cancelled-open": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-19T14:58:00-05:00",
     "first_planned": "2026-12-16T08:58:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2516,16 +2527,18 @@
         "moved_to": "2027-02-19T14:58:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "ig-winter-snow-day-cancelled": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-07T12:46:00-05:00",
     "first_planned": "2026-12-17T12:15:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z | swapped 2026-11-22 (user OK): teens article post into December"
+    "approved": "2026-11-09T18:09:39.716Z | swapped 2026-11-22 (user OK): teens article post into December",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-retirement-dad-my-garage-scene": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-17T14:14:00-05:00",
     "first_planned": "2026-12-21T14:14:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2546,7 +2559,8 @@
         "moved_to": "2027-02-17T14:14:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-retirement-dad-my-garage-open": {
     "status": "stopped",
@@ -2564,10 +2578,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-retirement-dad-my-garage": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-06T12:23:00-05:00",
     "first_planned": "2026-12-21T12:23:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-farm-goats-can-talk-scene": {
     "status": "stopped",
@@ -2600,13 +2615,14 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-farm-goats-can-talk": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-01T12:32:00-05:00",
     "first_planned": "2026-12-20T12:22:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-bughunt-stridulate-scene": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-28T14:53:00-05:00",
     "first_planned": "2026-12-13T08:53:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2627,20 +2643,22 @@
         "moved_to": "2027-02-28T14:53:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-bughunt-stridulate-open": {
     "status": "dropped",
     "note": "deleted by the user 2026-11-13 (never approved)"
   },
   "ig-bughunt-stridulate": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-15T12:02:00-05:00",
     "first_planned": "2026-12-16T12:37:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-cutefarm-rainy-saturday-scene": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-12T14:42:00-05:00",
     "first_planned": "2026-12-19T11:42:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2661,7 +2679,8 @@
         "moved_to": "2027-02-12T14:42:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-cutefarm-rainy-saturday-open": {
     "status": "stopped",
@@ -2679,7 +2698,7 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-cutefarm-rainy-saturday": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-22T12:18:00-05:00",
     "first_planned": "2026-12-18T12:33:00-05:00",
     "approved": "2026-11-09T18:09:39.716Z",
@@ -2690,7 +2709,8 @@
         "moved_to": "2027-01-22T12:18:00-05:00"
       }
     ],
-    "moves": 1
+    "moves": 1,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-sudoku-valentine-one-pen-scene": {
     "status": "stopped",
@@ -2722,10 +2742,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-sudoku-valentine-one-pen": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-11T12:02:00-05:00",
     "first_planned": "2027-01-11T12:02:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-fall-lost-in-corn-maze-scene": {
     "status": "draft",
@@ -2749,7 +2770,7 @@
     "note": "no free date in its season"
   },
   "pin-winter-ski-trip-non-skier-scene": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-03T14:02:00-05:00",
     "first_planned": "2026-12-12T08:02:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2765,10 +2786,11 @@
         "moved_to": "2027-01-03T14:02:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-winter-ski-trip-non-skier-open": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-05T14:22:00-05:00",
     "first_planned": "2026-12-08T08:22:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2793,13 +2815,15 @@
         "moved_to": "2027-02-05T14:22:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "ig-winter-ski-trip-non-skier": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-31T12:26:00-05:00",
     "first_planned": "2026-12-11T12:00:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-retirement-office-legend-scene": {
     "status": "stopped",
@@ -2821,13 +2845,14 @@
     "note": "deleted by the user 2026-11-13 (never approved)"
   },
   "ig-retirement-office-legend": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-27T12:49:00-05:00",
     "first_planned": "2026-12-27T12:49:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-bugs-road-trip-no-tablet-scene": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-15T14:37:00-05:00",
     "first_planned": "2026-12-12T11:37:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2848,7 +2873,8 @@
         "moved_to": "2027-02-15T14:37:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-bugs-road-trip-no-tablet-open": {
     "status": "stopped",
@@ -2866,10 +2892,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-bugs-road-trip-no-tablet": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-29T12:38:00-05:00",
     "first_planned": "2026-12-05T12:12:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-farm-grandpa-checks-the-facts-scene": {
     "status": "stopped",
@@ -2887,7 +2914,7 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "pin-farm-grandpa-checks-the-facts-open": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-27T14:46:00-05:00",
     "first_planned": "2026-12-23T14:46:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
@@ -2903,10 +2930,11 @@
         "moved_to": "2026-12-27T14:46:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "ig-farm-grandpa-checks-the-facts": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-13T12:01:00-05:00",
     "first_planned": "2026-12-26T12:01:00-05:00",
     "approved": "2026-11-09T18:09:39.716Z",
@@ -2917,7 +2945,8 @@
         "to": "2027-01-13T12:01:00-05:00",
         "why": "swap for ig-christmas-with-older-relatives"
       }
-    ]
+    ],
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-cozy-christmas-lights-weekend-scene": {
     "status": "stopped",
@@ -3017,7 +3046,7 @@
     ]
   },
   "ig-coloring-teen-exam-week": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-14T12:03:00-05:00",
     "first_planned": "2026-12-10T12:03:00-05:00",
     "approved": "2026-11-09T18:09:39.716Z",
@@ -3028,7 +3057,8 @@
         "moved_to": "2027-01-14T12:03:00-05:00"
       }
     ],
-    "moves": 1
+    "moves": 1,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-nativity-activities-sunday-school": {
     "status": "published",
@@ -3123,10 +3153,11 @@
     "moves": 1
   },
   "ig-make-printable-puzzles-last": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-10T12:33:00-05:00",
     "first_planned": "2026-12-23T12:33:00-05:00",
-    "approved": "article rule 2026-11-11T04:51:07-05:00"
+    "approved": "article rule 2026-11-11T04:51:07-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "tt-nostalgic-ornament-boxes": {
     "status": "published",
@@ -3591,10 +3622,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-printable-puzzle-gift": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-24T12:46:00-05:00",
     "first_planned": "2026-12-24T12:46:00-05:00",
-    "approved": "article rule 2026-11-16T07:30:21-05:00"
+    "approved": "article rule 2026-11-16T07:30:21-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "tt-retirement-first-december-free": {
     "status": "published",
@@ -3736,10 +3768,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-screen-free-winter-break-for-kids": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-25T12:56:00-05:00",
     "first_planned": "2026-12-25T12:56:00-05:00",
-    "approved": "article rule 2026-11-18T11:01:22-05:00"
+    "approved": "article rule 2026-11-18T11:01:22-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-vintage-recipe-word-search-cover": {
     "status": "published",
@@ -4048,10 +4081,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-puzzles-for-teens-winter-break": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-02T12:37:00-05:00",
     "first_planned": "2027-01-07T12:46:00-05:00",
-    "approved": "article rule 2026-11-22T05:04:18-05:00 | swapped 2026-11-22 (user OK): teens article post into December"
+    "approved": "article rule 2026-11-22T05:04:18-05:00 | swapped 2026-11-22 (user OK): teens article post into December",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "tt-farm-grandkids-two-weeks": {
     "status": "published",
@@ -4236,10 +4270,11 @@
     "note": "stopped by the user 2026-12-08 (keep/stop review, value pins only)"
   },
   "ig-snow-day-activity-pack": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-09T12:38:00-05:00",
     "first_planned": "2027-01-09T12:38:00-05:00",
-    "approved": "article rule 2026-11-29T10:27:40-05:00"
+    "approved": "article rule 2026-11-29T10:27:40-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-christmas-afternoon-activities": {
     "status": "published",
@@ -4377,7 +4412,7 @@
     "note": "re-plan 2026-12-08: no free day left in its season at the new cap"
   },
   "ig-new-years-eve-with-kids": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-28T12:26:00-05:00",
     "first_planned": "2026-12-28T12:14:00-05:00",
     "approved": "user in chat 2026-12-20T07:32:59-05:00",
@@ -4387,7 +4422,8 @@
         "from": "2026-12-28T12:14:00-05:00",
         "moved_to": "2026-12-28T12:26:00-05:00"
       }
-    ]
+    ],
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "tt-farm-back-to-school-brain": {
     "status": "scheduled",
@@ -4573,7 +4609,7 @@
     "moves": 1
   },
   "pin-new-year-puzzle-habit-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-22T14:04:00-05:00",
     "first_planned": "2027-01-22T14:04:00-05:00",
     "approved": "article rule 2026-12-11T04:54:29-05:00",
@@ -4589,7 +4625,8 @@
         "moved_to": "2027-01-22T14:04:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 2,
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-new-year-puzzle-habit-3": {
     "status": "scheduled",
@@ -4606,10 +4643,11 @@
     "moves": 1
   },
   "ig-new-year-puzzle-habit": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-08T12:14:00-05:00",
     "first_planned": "2027-01-08T12:14:00-05:00",
-    "approved": "article rule 2026-12-11T04:54:29-05:00"
+    "approved": "article rule 2026-12-11T04:54:29-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-back-to-school-after-winter-break": {
     "status": "scheduled",
@@ -4618,10 +4656,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-back-to-school-after-winter-break-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-11T14:31:00-05:00",
     "first_planned": "2027-01-11T14:31:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-back-to-school-after-winter-break-3": {
     "status": "scheduled",
@@ -4630,10 +4669,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-back-to-school-after-winter-break": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-04T12:59:00-05:00",
     "first_planned": "2027-01-04T12:59:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-find-your-quiet-hobby-puzzles": {
     "status": "scheduled",
@@ -4642,10 +4682,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-find-your-quiet-hobby-puzzles-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-03T14:13:00-05:00",
     "first_planned": "2027-02-03T14:13:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-find-your-quiet-hobby-puzzles-3": {
     "status": "scheduled",
@@ -4654,10 +4695,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-find-your-quiet-hobby-puzzles": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-17T12:30:00-05:00",
     "first_planned": "2027-01-17T12:30:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-hygge-cabin-no-wifi-scene": {
     "status": "stopped",
@@ -4798,10 +4840,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "pin-long-winter-evenings-activities-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-01T14:11:00-05:00",
     "first_planned": "2027-02-01T14:11:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-long-winter-evenings-activities-3": {
     "status": "scheduled",
@@ -4810,10 +4853,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-long-winter-evenings-activities": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-16T12:00:00-05:00",
     "first_planned": "2027-01-16T12:00:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-christmas-coloring-color-choices-4": {
     "status": "scheduled",
@@ -4847,10 +4891,11 @@
     "approved": "user go-ahead 2026-12-18T15:53-05:00"
   },
   "ig-valentines-puzzle-card-secret-message": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-18T12:04:00-05:00",
     "first_planned": "2027-01-18T12:04:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-valentine-secret-message-card-free": {
     "status": "published",
@@ -4887,16 +4932,18 @@
     "moves": 1
   },
   "ig-thank-you-notes-puzzle-card": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-19T12:01:00-05:00",
     "first_planned": "2027-01-19T12:01:00-05:00",
-    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+    "approved": "user approved in chat 2026-12-18T16:29-05:00",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-hidden-message-love-cover": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-07T14:12:00-05:00",
     "first_planned": "2027-01-07T14:12:00-05:00",
-    "approved": "2026-12-20T12:44:41.367Z"
+    "approved": "2026-12-20T12:44:41.367Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-hidden-message-love-inside": {
     "status": "scheduled",
@@ -4911,10 +4958,11 @@
     "approved": "2026-12-20T12:44:41.367Z"
   },
   "ig-hidden-message-love": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-26T12:54:00-05:00",
     "first_planned": "2026-12-26T12:54:00-05:00",
-    "approved": "2026-12-20T13:09:52.773Z"
+    "approved": "2026-12-20T13:09:52.773Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-hidden-message-love-challenge": {
     "status": "scheduled",
@@ -4923,10 +4971,11 @@
     "approved": "2026-12-20T12:44:41.367Z"
   },
   "pin-hidden-message-love-date-night": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-12T14:43:00-05:00",
     "first_planned": "2027-01-12T14:43:00-05:00",
-    "approved": "2026-12-20T12:44:41.367Z"
+    "approved": "2026-12-20T12:44:41.367Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "ig-hidden-message-love-challenge": {
     "status": "scheduled",
@@ -4935,10 +4984,11 @@
     "approved": "2026-12-20T13:09:52.773Z"
   },
   "ig-hidden-message-love-date-night": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-26T12:31:00-05:00",
     "first_planned": "2027-01-26T12:31:00-05:00",
-    "approved": "2026-12-20T13:09:52.773Z"
+    "approved": "2026-12-20T13:09:52.773Z",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-january-slump-after-the-holidays": {
     "status": "scheduled",
@@ -4959,10 +5009,11 @@
     "approved": "review page 2026-12-23T09:13:47Z (user)"
   },
   "ig-january-slump-after-the-holidays": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-21T12:54:00-05:00",
     "first_planned": "2027-01-21T12:54:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-dry-january-puzzle-night": {
     "status": "scheduled",
@@ -4983,9 +5034,10 @@
     "approved": "review page 2026-12-23T09:13:47Z (user)"
   },
   "ig-dry-january-puzzle-night": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-03T12:42:00-05:00",
     "first_planned": "2027-01-03T12:42:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   }
 }
