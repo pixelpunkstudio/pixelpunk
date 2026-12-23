@@ -4087,10 +4087,12 @@
     "posted": "2026-12-23"
   },
   "tt-winter-train-home": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-23T11:00:00-05:00",
     "first_planned": "2026-12-23T11:00:00-05:00",
-    "approved": "2026-11-22T11:19:47"
+    "approved": "2026-11-22T11:19:47",
+    "url": "tiktok inbox draft p_inbox_url~v2.7722530137631442947 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-23T11:01-05:00"
   },
   "tt-hygge-christmas-eve-quiet": {
     "status": "scheduled",
