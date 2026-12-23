@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep | Pixel Punk Studio</title>
+<meta name="description" content="Big New Year&#x27;s resolutions fade by February, but a small daily habit can last all year. How to build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/new-year-puzzle-habit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep | Pixel Punk Studio">
+<meta property="og:description" content="Big New Year&#x27;s resolutions fade by February, but a small daily habit can last all year. How to build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/new-year-puzzle-habit.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/new-year-puzzle-habit-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep | Pixel Punk Studio">
+<meta name="twitter:description" content="Big New Year&#x27;s resolutions fade by February, but a small daily habit can last all year. How to build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/new-year-puzzle-habit-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=729cfac3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You'll Keep", "description": "Big New Year's resolutions fade by February, but a small daily habit can last all year. How to build a 10-minute puzzle routine step by step, pick the right puzzle for your moment, get back on track after a missed day and keep going past the winter slump, with free printable puzzles to start on 1 January.", "image": "https://pixelpunkstudio.shop/media/blog/new-year-puzzle-habit-hero.jpg", "url": "https://pixelpunkstudio.shop/new-year-puzzle-habit.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "keywords": "Puzzle tips, Seasonal ideas", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You'll Keep", "item": "https://pixelpunkstudio.shop/new-year-puzzle-habit.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-big-resolutions-fade-and-small-habits-don-t">Why big resolutions fade (and small habits don't)</a></li><li><a href="#why-a-puzzle-makes-a-good-daily-habit">Why a puzzle makes a good daily habit</a></li><li><a href="#build-your-10-minute-routine-step-by-step">Build your 10-minute routine, step by step</a></li><li><a href="#pick-the-right-puzzle-for-your-moment">Pick the right puzzle for your moment</a></li><li><a href="#when-you-miss-a-day">When you miss a day</a></li><li><a href="#keep-it-going-past-february">Keep it going past February</a></li><li><a href="#free-puzzles-to-start-on-1-january">Free puzzles to start on 1 January</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="puzzles-for-teens-winter-break.html">Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish</a></li><li><a href="new-years-eve-with-kids.html">New Year&#x27;s Eve With Kids: Calm Countdown Activities to Make It to Midnight (or Not)</a></li><li><a href="christmas-afternoon-activities.html">After the Presents: Quiet Christmas Afternoon Activities for the Whole Family</a></li><li><a href="christmas-eve-quiet-games.html">Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a></li><li><a href="screen-free-winter-break-for-kids.html">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#puzzle-tips">Puzzle tips</a></nav>
+<h1 class="page left">Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/new-year-puzzle-habit-hero-wide.jpg" alt="A lone tree covered in frost on a snowy field under a soft pink winter sunrise sky" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/tree-snow-nature-winter-cold-1336789/" target="_blank" rel="noopener">Philippedelavie / Pixabay</a></figcaption></figure>
+<p class="small left">December 23, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-big-resolutions-fade-and-small-habits-don-t">Why big resolutions fade (and small habits don't)</a></li><li><a href="#why-a-puzzle-makes-a-good-daily-habit">Why a puzzle makes a good daily habit</a></li><li><a href="#build-your-10-minute-routine-step-by-step">Build your 10-minute routine, step by step</a></li><li><a href="#pick-the-right-puzzle-for-your-moment">Pick the right puzzle for your moment</a></li><li><a href="#when-you-miss-a-day">When you miss a day</a></li><li><a href="#keep-it-going-past-february">Keep it going past February</a></li><li><a href="#free-puzzles-to-start-on-1-january">Free puzzles to start on 1 January</a></li></ol></nav>
+<p>Every January starts with big plans: a new diet, a gym membership, a language app, a book a week. By the
+middle of the month most of them are already slipping, and by February many are forgotten. The plans weren't
+bad. They were simply too big to fit into an ordinary, tired Tuesday. A habit that lasts is usually much
+smaller: something you can do in ten minutes, that you look forward to, and that you can pick up again after a
+bad day. A daily puzzle fits that perfectly. Here is how to turn it into a routine you'll still enjoy in
+December.</p>
+
+<h2 id="why-big-resolutions-fade-and-small-habits-don-t">Why big resolutions fade (and small habits don't)</h2>
+<ul>
+  <li><strong>They ask for too much at once.</strong> An hour a day is a whole new lifestyle. Ten minutes fits
+  between the things you already do.</li>
+  <li><strong>They depend on motivation.</strong> Motivation is high on 1 January and low on a rainy 20 January.
+  A small habit works even on low days.</li>
+  <li><strong>They have no fixed moment.</strong> "Sometime today" usually becomes "tomorrow". A habit tied to a
+  set moment happens almost by itself.</li>
+  <li><strong>One missed day feels like failure.</strong> All-or-nothing plans collapse after the first break.
+  A small habit is easy to restart.</li>
+</ul>
+
+<h2 id="why-a-puzzle-makes-a-good-daily-habit">Why a puzzle makes a good daily habit</h2>
+<ul>
+  <li><strong>It is short and finishable.</strong> One word search or one coloring section takes about ten
+  minutes, and you end each session with something done.</li>
+  <li><strong>It is screen-free.</strong> Paper and pencil are a real break from phones and email, with no
+  notifications pulling you away.</li>
+  <li><strong>It needs no special kit.</strong> A book, a pencil and a bit of light. It works at home, on the
+  train or in a waiting room.</li>
+  <li><strong>It suits any age.</strong> Children, teens, parents and grandparents can all keep the same habit,
+  and even do it together.</li>
+  <li><strong>It is pleasant.</strong> A habit you enjoy doesn't need willpower. You come back because you want
+  to.</li>
+</ul>
+
+<h2 id="build-your-10-minute-routine-step-by-step">Build your 10-minute routine, step by step</h2>
+<ol>
+  <li><strong>Choose your anchor.</strong> Attach the puzzle to something you already do every day: after
+  breakfast, after the school run, before the evening news or once the children are in bed. "After I clear the
+  breakfast table, I do one puzzle" is a plan you can keep.</li>
+  <li><strong>Set up a puzzle spot.</strong> Keep the book, a sharp pencil and your glasses in one place, next to
+  the chair you sit in at that moment. If you have to look for them, the habit waits.</li>
+  <li><strong>Start smaller than ten minutes.</strong> For the first week, aim for just five words or one corner
+  of a coloring page. Showing up every day matters more than finishing.</li>
+  <li><strong>Stop while it is still fun.</strong> End before you get bored or stuck. Leaving a few words for
+  tomorrow makes you want to come back.</li>
+  <li><strong>Track your days.</strong> Put a tick on a calendar, in the book's contents or on a sticky note
+  inside the cover. A row of ticks is surprisingly motivating.</li>
+  <li><strong>Review after two weeks.</strong> Is the moment right? Is the puzzle too easy or too hard? Change
+  one thing and carry on.</li>
+</ol>
+<figure class="photo tall"><img src="media/blog/new-year-puzzle-habit-routine.jpg" alt="A green wingback armchair with a footstool, an orange cushion and a small side table by a bright window" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/real-estate-interior-house-luxury-9108350/" target="_blank" rel="noopener">23555986 / Pixabay</a></figcaption></figure>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="pick-the-right-puzzle-for-your-moment">Pick the right puzzle for your moment</h2>
+<ul>
+  <li><strong>Morning, with energy to spare:</strong> a harder word search with diagonal and backwards words, or
+  a sudoku, to wake the mind up gently.</li>
+  <li><strong>Evening, winding down:</strong> a large print word search with a calm theme, or a coloring page,
+  where nothing needs to be solved quickly.</li>
+  <li><strong>Busy days:</strong> a quick puzzle you can finish in one go, or a few squares of a color-by-number
+  picture.</li>
+  <li><strong>With the family:</strong> one puzzle shared between two, one person finding words and the other
+  circling them.</li>
+</ul>
+<p>Not sure which level suits you? Our guide to <a href="word-search-difficulty-levels.html">word search
+difficulty levels</a> explains the differences, and our tips on <a
+href="how-to-solve-word-search-puzzles.html">how to solve word search puzzles</a> help when a grid feels
+stubborn.</p>
+
+<h2 id="when-you-miss-a-day">When you miss a day</h2>
+<ul>
+  <li><strong>Never miss twice.</strong> One missed day is normal. Just make sure the next day happens, even if
+  it is short.</li>
+  <li><strong>Keep a two-minute version.</strong> On a hectic day, find three words and close the book. The
+  habit stays alive, and that is the point.</li>
+  <li><strong>Carry a spare.</strong> Fold a printable puzzle into your bag or coat pocket for trains, queues and
+  waiting rooms.</li>
+  <li><strong>Don't punish yourself.</strong> No "double session" tomorrow to make up for it. Simply pick up
+  where you left off.</li>
+</ul>
+
+<h2 id="keep-it-going-past-february">Keep it going past February</h2>
+<ul>
+  <li><strong>Change the theme with the seasons.</strong> A winter book in January, spring flowers in March,
+  art or travel when you want something new. Fresh topics keep the habit interesting.</li>
+  <li><strong>Share it with someone.</strong> Tell a friend or a grandchild about your daily puzzle, compare
+  progress on the phone or do the same page at the same time.</li>
+  <li><strong>Set a small monthly goal.</strong> Twenty puzzles in February, one finished book by Easter. Small
+  goals give the habit a direction.</li>
+  <li><strong>Celebrate the finished book.</strong> Write the date on the last page, then choose the next one as
+  your reward.</li>
+</ul>
+
+<h2 id="free-puzzles-to-start-on-1-january">Free puzzles to start on 1 January</h2>
+<p>You don't need to wait for a new book to begin. Print our free hygge word search and our free winter word
+search, put them by your chair with a pencil and do the first one on New Year's Day. If you enjoy the habit,
+Cozy Winter Hygge Word Search and Snowy Days Winter Word Search each have 55 large print puzzles, one for almost
+every day of January and February. For something different, Art Lover's Word Search pairs every puzzle with a
+famous painting, and 100 Monochrome Color by Number turns a few minutes a day into a hidden picture, revealed with one pen.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="puzzles-for-teens-winter-break.html"><small>← Older</small>Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish</a><span></span></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-big-resolutions-fade-and-small-habits-don-t">Why big resolutions fade (and small habits don't)</a></li><li><a href="#why-a-puzzle-makes-a-good-daily-habit">Why a puzzle makes a good daily habit</a></li><li><a href="#build-your-10-minute-routine-step-by-step">Build your 10-minute routine, step by step</a></li><li><a href="#pick-the-right-puzzle-for-your-moment">Pick the right puzzle for your moment</a></li><li><a href="#when-you-miss-a-day">When you miss a day</a></li><li><a href="#keep-it-going-past-february">Keep it going past February</a></li><li><a href="#free-puzzles-to-start-on-1-january">Free puzzles to start on 1 January</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="puzzles-for-teens-winter-break.html">Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish</a></li><li><a href="new-years-eve-with-kids.html">New Year&#x27;s Eve With Kids: Calm Countdown Activities to Make It to Midnight (or Not)</a></li><li><a href="christmas-afternoon-activities.html">After the Presents: Quiet Christmas Afternoon Activities for the Whole Family</a></li><li><a href="christmas-eve-quiet-games.html">Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a></li><li><a href="screen-free-winter-break-for-kids.html">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-hygge-word-search.html">
+  <img src="media/printables/cozy-winter-hygge.jpg" alt="Free Printable Hygge Word Search for Adults (Large Print)" loading="lazy">
+  <span>Cozy Hygge Word Search</span>
+</a>
+<a class="printable" href="free-printable-winter-word-search.html">
+  <img src="media/printables/winter-snowy-days.jpg" alt="Free Printable Winter Word Search for Adults (Large Print)" loading="lazy">
+  <span>Winter Word Search</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="cozy-winter-hygge-word-search.html"><img src="covers/cozy-winter-hygge.jpg" alt="Cover of Cozy Winter Hygge Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-winter-hygge-word-search.html">Cozy Winter Hygge Word Search</a></h3><p>55 relaxing large print puzzles inspired by the Scandinavian art of cozy living</p><a class="btn" href="https://www.amazon.com/dp/B0HMJH6W21?maas=maas_adg_E669E744848CD4D343CB32D31071C53A_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="snowy-days-winter-word-search.html"><img src="covers/winter-snowy-days.jpg" alt="Cover of Snowy Days Winter Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="snowy-days-winter-word-search.html">Snowy Days Winter Word Search</a></h3><p>55 winter activity puzzles, from building snowmen to sipping hot cocoa</p><a class="btn" href="https://www.amazon.com/dp/B0DS9SG35T?maas=maas_adg_EEC7FB48897DEDC006B3141921C0A054_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="art-lovers-word-search.html"><img src="covers/art-lovers-word-search.jpg" alt="Cover of Art Lover&#x27;s Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="art-lovers-word-search.html">Art Lover&#x27;s Word Search</a></h3><p>55 large print puzzles about great painters and their famous paintings, with art history fun facts</p><a class="btn" href="https://www.amazon.com/dp/B0HQ8L5DMG?maas=maas_adg_94BE29EA9CF9F946FD70C505F97D8312_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="monochrome-color-by-number-mystery-pictures.html"><img src="covers/mystery-pictures-1.jpg" alt="Cover of 100 Monochrome Color by Number" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="monochrome-color-by-number-mystery-pictures.html">100 Monochrome Color by Number</a></h3><p>Mystery pictures for adults to reveal with one pen, on large single-sided 44 x 60 grids</p><a class="btn" href="https://www.amazon.com/dp/B0HT4QL84Z" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>

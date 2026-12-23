@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VD0WLJJBGB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'granted'});
+
+(function () {
+  var KEY = 'pps_consent', DAYS = 180, tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.c === 'granted' || v.c === 'denied') && Date.now() - v.t < DAYS * 864e5) return v.c;
+    } catch (e) {}
+    return null;
+  }
+  var choice = load();
+  if (choice) gtag('consent', 'update', {analytics_storage: choice});
+  var europe = !tz || /^(Europe|Arctic)\//.test(tz) ||
+    /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+
+  var STORES = {
+    'co.uk': /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man|Gibraltar)$/,
+    'ie': /^Europe\/Dublin$/,
+    'de': /^Europe\/(Berlin|Vienna|Zurich|Busingen|Luxembourg|Vaduz)$/,
+    'fr': /^Europe\/(Paris|Monaco)$/,
+    'com.be': /^Europe\/Brussels$/,
+    'nl': /^Europe\/Amsterdam$/,
+    'es': /^(Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta)$/,
+    'it': /^Europe\/(Rome|Vatican|San_Marino|Malta)$/,
+    'pl': /^Europe\/Warsaw$/,
+    'se': /^Europe\/Stockholm$/,
+    'co.jp': /^Asia\/Tokyo$/,
+    'com.au': /^(Australia\/|Pacific\/(Auckland|Chatham)$)/,
+    'ca': /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Yellowknife|Swift_Current|Atikokan|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Blanc-Sablon)$/
+  };
+  var store = 'com';
+  for (var d in STORES) if (STORES[d].test(tz)) { store = d; break; }
+
+  function save(c) {
+    try { localStorage.setItem(KEY, JSON.stringify({c: c, t: Date.now()})); } catch (e) {}
+    gtag('consent', 'update', {analytics_storage: c});
+    if (c === 'denied') document.cookie.split(';').forEach(function (k) {
+      var n = k.split('=')[0].trim();
+      if (/^_ga/.test(n)) ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]
+        .forEach(function (dm) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm; });
+    });
+    var b = document.getElementById('pps-cookie'); if (b) b.remove();
+  }
+  function banner() {
+    if (document.getElementById('pps-cookie')) return;
+    var b = document.createElement('div');
+    b.id = 'pps-cookie'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie choice');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
+      'background:#fff;color:#23324a;border:2px solid #23324a;border-radius:12px;padding:16px 18px;' +
+      'box-shadow:0 6px 24px rgba(0,0,0,.18);font:15px/1.5 system-ui,sans-serif';
+    b.innerHTML = '<p style="margin:0 0 12px">We would like to use Google Analytics cookies to count visits and ' +
+      'see which puzzles and articles you enjoy. No advertising cookies, ever. ' +
+      '<a href="privacy.html#statistics" style="color:#b0702e">Privacy policy</a></p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+      '<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied">Reject</button></div>';
+    [].forEach.call(b.querySelectorAll('button'), function (x) {
+      x.style.cssText = 'flex:1 1 140px;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;' +
+        'cursor:pointer;border:2px solid #23324a;background:#23324a;color:#fff';
+      x.onclick = function () { save(x.getAttribute('data-c')); };
+    });
+    document.body.appendChild(b);
+  }
+  window.ppsCookieSettings = banner;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (store !== 'com') [].forEach.call(document.querySelectorAll('a[href*="amazon.com/dp/"]'), function (a) {
+      // the Attribution tag only counts on amazon.com: other stores get the plain book link
+      a.href = a.href.replace(/\/\/(www\.)?amazon\.com\//, '//www.amazon.' + store + '/').replace(/\?maas=.*$/, '');
+    });
+    [].forEach.call(document.querySelectorAll('nav a[href="privacy.html"]'), function (p) {
+      var s = document.createElement('a'); s.href = '#'; s.textContent = 'Cookie settings'; s.setAttribute('data-cookie-settings', '');
+      p.parentNode.insertBefore(s, p.nextSibling); p.parentNode.insertBefore(document.createTextNode(' · '), s);
+    });
+    document.addEventListener('click', function (ev) {
+      var t = ev.target.closest && ev.target.closest('[data-cookie-settings]');
+      if (t) { ev.preventDefault(); banner(); }
+    });
+    if (!choice && europe) banner();
+  });
+})();
+
+  gtag('js', new Date());
+  gtag('config', 'G-VD0WLJJBGB');
+</script>
+<!-- /Google tag -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish | Pixel Punk Studio</title>
+<meta name="description" content="Your teen won&#x27;t touch anything that looks like a kids&#x27; worksheet, and the phone hasn&#x27;t left their hand since school let out? Why puzzles feel babyish to teens, what makes them feel grown-up, 8 puzzle challenges teens actually enjoy and free printable word searches and sudoku to start with.">
+<link rel="canonical" href="https://pixelpunkstudio.shop/puzzles-for-teens-winter-break.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Punk Studio">
+<meta property="og:title" content="Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish | Pixel Punk Studio">
+<meta property="og:description" content="Your teen won&#x27;t touch anything that looks like a kids&#x27; worksheet, and the phone hasn&#x27;t left their hand since school let out? Why puzzles feel babyish to teens, what makes them feel grown-up, 8 puzzle challenges teens actually enjoy and free printable word searches and sudoku to start with.">
+<meta property="og:url" content="https://pixelpunkstudio.shop/puzzles-for-teens-winter-break.html">
+<meta property="og:image" content="https://pixelpunkstudio.shop/media/blog/puzzles-for-teens-winter-break-hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish | Pixel Punk Studio">
+<meta name="twitter:description" content="Your teen won&#x27;t touch anything that looks like a kids&#x27; worksheet, and the phone hasn&#x27;t left their hand since school let out? Why puzzles feel babyish to teens, what makes them feel grown-up, 8 puzzle challenges teens actually enjoy and free printable word searches and sudoku to start with.">
+<meta name="twitter:image" content="https://pixelpunkstudio.shop/media/blog/puzzles-for-teens-winter-break-hero-wide.jpg">
+<link rel="icon" href="logo.png">
+<link rel="alternate" type="application/rss+xml" title="Pixel Punk Studio blog" href="https://pixelpunkstudio.shop/feed.xml">
+<link rel="stylesheet" href="style.css?v=729cfac3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Winter Break Boredom for Teens: Puzzles That Don't Feel Babyish", "description": "Your teen won't touch anything that looks like a kids' worksheet, and the phone hasn't left their hand since school let out? Why puzzles feel babyish to teens, what makes them feel grown-up, 8 puzzle challenges teens actually enjoy and free printable word searches and sudoku to start with.", "image": "https://pixelpunkstudio.shop/media/blog/puzzles-for-teens-winter-break-hero.jpg", "url": "https://pixelpunkstudio.shop/puzzles-for-teens-winter-break.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "keywords": "Activity ideas, Seasonal ideas, Puzzle tips", "isPartOf": {"@type": "Blog", "name": "Pixel Punk Studio blog", "url": "https://pixelpunkstudio.shop/blog.html"}, "author": {"@type": "Organization", "name": "Pixel Punk Studio", "url": "https://pixelpunkstudio.shop/"}, "publisher": {"@type": "Organization", "name": "Pixel Punk Studio", "logo": {"@type": "ImageObject", "url": "https://pixelpunkstudio.shop/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pixel Punk Studio", "item": "https://pixelpunkstudio.shop/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pixelpunkstudio.shop/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Winter Break Boredom for Teens: Puzzles That Don't Feel Babyish", "item": "https://pixelpunkstudio.shop/puzzles-for-teens-winter-break.html"}]}</script>
+</head><body><main class="wide">
+<header class="top">
+  <a class="home" href="./"><img src="logo.png" alt="Pixel Punk Studio logo, back to the home page" width="48" height="48"></a>
+  <nav class="menu" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <form class="search-form search-top" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <a class="btn small-btn" href="free-puzzle-pack.html">Get your 5 free puzzles now!</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Menu">
+    <span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" hidden>
+  <form class="search-form search-panel" action="search.html" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="Search puzzles, books and tips" aria-label="Search the site"
+           autocomplete="off" enterkeyhint="search">
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </form>
+  <nav class="panel-links" aria-label="Main"><a href="./">Home</a><a href="free-printables.html">Free printables</a><a href="./#books">Books</a><a href="blog.html" aria-current="page">Blog</a></nav>
+  <div class="panel-article"><nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-puzzles-feel-babyish-to-teens">Why puzzles feel babyish to teens</a></li><li><a href="#what-makes-a-puzzle-feel-grown-up">What makes a puzzle feel grown-up</a></li><li><a href="#8-puzzle-challenges-teens-actually-enjoy">8 puzzle challenges teens actually enjoy</a></li><li><a href="#how-to-offer-puzzles-without-nagging">How to offer puzzles without nagging</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="new-year-puzzle-habit.html">Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep</a></li><li><a href="new-years-eve-with-kids.html">New Year&#x27;s Eve With Kids: Calm Countdown Activities to Make It to Midnight (or Not)</a></li><li><a href="christmas-afternoon-activities.html">After the Presents: Quiet Christmas Afternoon Activities for the Whole Family</a></li><li><a href="christmas-eve-quiet-games.html">Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a></li><li><a href="screen-free-winter-break-for-kids.html">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div></div>
+</div>
+<script>
+// Mobile menu: the hamburger opens the panel (site links + this page's navigation); Esc or a link closes it.
+(() => {
+  const b = document.querySelector(".burger"), p = document.getElementById("mobile-panel");
+  if (!b || !p) return;
+  const set = open => { b.setAttribute("aria-expanded", open); p.hidden = !open;
+                        document.body.classList.toggle("menu-open", open); };
+  b.addEventListener("click", () => set(p.hidden));
+  p.addEventListener("click", ev => { if (ev.target.closest("a")) set(false); });
+  addEventListener("keydown", ev => { if (ev.key === "Escape") set(false); });
+})();
+</script>
+<div class="article-layout">
+<div class="article-main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="blog.html">Blog</a> <span aria-hidden="true">›</span> <a href="blog.html#activity-ideas">Activity ideas</a></nav>
+<h1 class="page left">Winter Break Boredom for Teens: Puzzles That Don&#x27;t Feel Babyish</h1>
+<article class="card prose">
+<figure class="photo wide"><img src="media/blog/puzzles-for-teens-winter-break-hero-wide.jpg" alt="A snowboarder in a helmet and dark jacket jumping high above a snowy slope against a deep blue winter sky" width="1200" height="675" fetchpriority="high"><figcaption>Photo: <a href="https://pixabay.com/photos/snowboard-fresh-winter-snow-sport-779255/" target="_blank" rel="noopener">jtrujilloc0 / Pixabay</a></figcaption></figure>
+<p class="small left">December 23, 2026 · By Pixel Punk Studio</p>
+<div class="tags"><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a></div>
+<nav class="toc inline" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-puzzles-feel-babyish-to-teens">Why puzzles feel babyish to teens</a></li><li><a href="#what-makes-a-puzzle-feel-grown-up">What makes a puzzle feel grown-up</a></li><li><a href="#8-puzzle-challenges-teens-actually-enjoy">8 puzzle challenges teens actually enjoy</a></li><li><a href="#how-to-offer-puzzles-without-nagging">How to offer puzzles without nagging</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+<p>The last school bell rings, and by the next afternoon your teenager is on the sofa with a phone, and will stay
+there for most of the two weeks. Suggest a puzzle and you get the look: "That's for kids." They have a point.
+Most activity sheets are made for eight-year-olds, with cartoon animals, giant letters and five easy words. Teens
+don't dislike puzzles. They dislike being treated like children. Change the look, the difficulty and the way you
+offer it, and a word search or a sudoku becomes a challenge they choose for themselves. Here is how.</p>
+
+<h2 id="why-puzzles-feel-babyish-to-teens">Why puzzles feel babyish to teens</h2>
+<ul>
+  <li><strong>The design:</strong> bright cartoons and bubbly fonts say "worksheet" before they read a single
+  word.</li>
+  <li><strong>The difficulty:</strong> a grid they finish in two minutes is boring, and boring feels childish.</li>
+  <li><strong>The topic:</strong> farm animals and school words feel like homework from years ago.</li>
+  <li><strong>The way it's offered:</strong> "Why don't you put the phone down and do this?" turns a puzzle into
+  a punishment.</li>
+</ul>
+
+<h2 id="what-makes-a-puzzle-feel-grown-up">What makes a puzzle feel grown-up</h2>
+<ul>
+  <li><strong>A clean, adult page:</strong> a plain grid and a calm illustration, like the puzzles grown-ups buy
+  for themselves.</li>
+  <li><strong>Real difficulty:</strong> 30 words hidden in every direction, or a sudoku that takes some
+  thinking. Let them pick the level, and expect them to go for the hardest one.</li>
+  <li><strong>Topics they care about:</strong> stargazing, winter sports, the classic novels from English class,
+  or a list they make up themselves.</li>
+  <li><strong>A clock or a rival:</strong> a timer, a score or a friend to beat turns a quiet page into a
+  game.</li>
+  <li><strong>Their choice:</strong> a puzzle left on the table gets picked up far more often than one handed
+  over.</li>
+</ul>
+
+<aside class="pack-box " aria-label="Free puzzle pack">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="200" height="150" loading="lazy"></a>
+  <div>
+    <strong class="pack-title">Free: 5 exclusive puzzles to print</strong>
+    <p>Join our newsletter and get 5 large print puzzles you won&#x27;t find on this site or in our books, with solutions. Then one email a month at most.</p>
+    <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="mid_article">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+    <p class="small">Unsubscribe in one click. <a href="privacy.html">Privacy policy</a>.</p>
+  </div>
+</aside>
+<h2 id="8-puzzle-challenges-teens-actually-enjoy">8 puzzle challenges teens actually enjoy</h2>
+<ol>
+  <li><strong>The word search speed run.</strong> One grid, a phone stopwatch and a scoreboard on the fridge. Each
+  person tries to beat their own time over the break. The phone stays in the game, as the timer.</li>
+  <li><strong>The sudoku ladder.</strong> Start with very easy grids and move up one level each time one is solved
+  without a mistake. Write each step on a sheet of paper and see who reaches "hard" before New Year.</li>
+  <li><strong>Make a puzzle for a friend.</strong> Teens pick 15 to 20 words (friends' names, inside jokes, places
+  they've been together), hide them in a grid on squared paper and fill the gaps with random letters. Then they
+  photograph it and send it. Nothing feels less babyish than stumping a friend.</li>
+  <li><strong>The book club grid.</strong> If they are reading a classic for English class, a word search about
+  the author is a light way to remember characters and places, like Darcy and Pemberley in our free Jane Austen
+  puzzle.</li>
+  <li><strong>The family tournament.</strong> Same printable for everyone, start at the same time, first to find
+  all the words wins. Teens usually win against parents, and they enjoy that a lot.</li>
+  <li><strong>The no-pencil challenge.</strong> Find every word without marking the grid, only by looking. It is
+  much harder than it sounds and works well on a long car ride.</li>
+  <li><strong>The house puzzle hunt.</strong> Teens write a chain of clues for younger siblings or cousins, each
+  one leading to the next hiding place, with a small treat at the end. They get to be the puzzle maker for
+  once.</li>
+  <li><strong>Puzzle and podcast.</strong> A sudoku or a word search with a podcast or music in the background is
+  a relaxing hour off the scroll, and the hands stay busy without a screen.</li>
+</ol>
+<figure class="photo tall"><img src="media/blog/puzzles-for-teens-winter-break-challenges.jpg" alt="Black and white chess pieces, a king and a queen at the front, standing on a black and white chess board" width="1000" height="1500" loading="lazy"><figcaption>Photo: <a href="https://pixabay.com/photos/chess-chess-board-chess-pieces-5217922/" target="_blank" rel="noopener">moritz320 / Pixabay</a></figcaption></figure>
+
+<h2 id="how-to-offer-puzzles-without-nagging">How to offer puzzles without nagging</h2>
+<ul>
+  <li><strong>Leave it, don't hand it over:</strong> a printed page and a pencil on the kitchen table, and no
+  comment.</li>
+  <li><strong>Do one yourself</strong> where they can see you. Curiosity works better than advice.</li>
+  <li><strong>Never call it educational,</strong> even if it is.</li>
+  <li><strong>Make it a challenge:</strong> "Bet you can't find all 30 words in under ten minutes."</li>
+  <li><strong>Let the phone join in</strong> as a timer, or to share their own puzzles with friends.</li>
+</ul>
+
+<h2 id="print-the-free-pages">Print the free pages</h2>
+<p>Our free winter word search, about stargazing on clear winter nights, is a good first speed run, with 30 words
+and an answer key. The very easy sudoku puzzles are the first rungs of the ladder, the Jane Austen word search
+suits the book club grid, and the Christmas word search makes a quick family tournament. They print on US Letter
+paper; on A4, choose "Fit" in the print settings. For the whole break, Snowy Days Winter Word Search has 55 large
+print puzzles with clean pages made for teens and adults, Sudoku of Love climbs from very easy to hard, and Literature
+Lover's Word Search and Cozy Christmas Word Search bring classic books and Christmas into the mix.</p>
+
+<p class="back"><a href="blog.html">← Back to all articles</a></p>
+</article>
+<nav class="pager" aria-label="More articles"><a class="older" href="new-years-eve-with-kids.html"><small>← Older</small>New Year&#x27;s Eve With Kids: Calm Countdown Activities to Make It to Midnight (or Not)</a><a class="newer" href="new-year-puzzle-habit.html"><small>Newer →</small>Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep</a></nav>
+</div>
+<aside class="side" aria-label="Article navigation">
+  <nav class="side-box toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#why-puzzles-feel-babyish-to-teens">Why puzzles feel babyish to teens</a></li><li><a href="#what-makes-a-puzzle-feel-grown-up">What makes a puzzle feel grown-up</a></li><li><a href="#8-puzzle-challenges-teens-actually-enjoy">8 puzzle challenges teens actually enjoy</a></li><li><a href="#how-to-offer-puzzles-without-nagging">How to offer puzzles without nagging</a></li><li><a href="#print-the-free-pages">Print the free pages</a></li></ol></nav>
+  <div class="side-box"><strong>Topics</strong><div class="tags"><a class="tag" href="blog.html#activity-ideas">Activity ideas</a><a class="tag" href="blog.html#seasonal-ideas">Seasonal ideas</a><a class="tag" href="blog.html#puzzle-tips">Puzzle tips</a></div></div>
+  <nav class="side-box" aria-label="More articles"><strong>More articles</strong><ul><li><a href="new-year-puzzle-habit.html">Want a Puzzle Habit in the New Year? How to Build a 10-Minute Routine You&#x27;ll Keep</a></li><li><a href="new-years-eve-with-kids.html">New Year&#x27;s Eve With Kids: Calm Countdown Activities to Make It to Midnight (or Not)</a></li><li><a href="christmas-afternoon-activities.html">After the Presents: Quiet Christmas Afternoon Activities for the Whole Family</a></li><li><a href="christmas-eve-quiet-games.html">Kids Too Excited to Sleep on Christmas Eve? 7 Quiet Games to Wind Down</a></li><li><a href="screen-free-winter-break-for-kids.html">Screen-Free Winter Break: A 10-Day Plan of Calm Activities for Kids Ages 4-10</a></li></ul>
+    <a class="all" href="blog.html">All articles →</a></nav>
+  <div class="side-box cta"><strong>Free printables</strong><p>Large print puzzles with solutions, free to print at home.</p>
+    <a class="btn" href="free-printables.html">Browse free printables</a></div>
+</aside>
+</div>
+<section>
+  <h2>Free printables to try</h2>
+  <div class="grid printables"><a class="printable" href="free-printable-winter-word-search.html">
+  <img src="media/printables/winter-snowy-days.jpg" alt="Free Printable Winter Word Search for Adults (Large Print)" loading="lazy">
+  <span>Winter Word Search</span>
+</a>
+<a class="printable" href="free-printable-easy-sudoku-puzzles.html">
+  <img src="media/printables/sudoku-of-love.jpg" alt="Free Printable Very Easy Sudoku Puzzles (with Solutions)" loading="lazy">
+  <span>Easy Sudoku Puzzles</span>
+</a>
+<a class="printable" href="free-printable-jane-austen-word-search.html">
+  <img src="media/printables/literature-lovers-word-search.jpg" alt="Free Printable Jane Austen Word Search for Adults (Large Print, Pride and Prejudice)" loading="lazy">
+  <span>Jane Austen Word Search</span>
+</a>
+<a class="printable" href="free-printable-christmas-word-search.html">
+  <img src="media/printables/christmas-word-search.jpg" alt="Free Printable Christmas Word Search for Adults (Large Print)" loading="lazy">
+  <span>Christmas Word Search</span>
+</a></div>
+</section>
+<section>
+  <h2>Books you might like</h2>
+  <div class="grid"><article class="book">
+  <a href="snowy-days-winter-word-search.html"><img src="covers/winter-snowy-days.jpg" alt="Cover of Snowy Days Winter Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="snowy-days-winter-word-search.html">Snowy Days Winter Word Search</a></h3><p>55 winter activity puzzles, from building snowmen to sipping hot cocoa</p><a class="btn" href="https://www.amazon.com/dp/B0DS9SG35T?maas=maas_adg_EEC7FB48897DEDC006B3141921C0A054_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="literature-lovers-word-search.html"><img src="covers/literature-lovers-word-search.jpg" alt="Cover of Literature Lover&#x27;s Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="literature-lovers-word-search.html">Literature Lover&#x27;s Word Search</a></h3><p>55 large print puzzles about great authors and their classic books, with a famous quote and a fun fact for each</p><a class="btn" href="https://www.amazon.com/dp/B0HR4Z43GG?maas=maas_adg_B0962F8BED02D6970C2511D81331E7CC_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="sudoku-of-love.html"><img src="covers/sudoku-of-love.jpg" alt="Cover of Sudoku of Love" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="sudoku-of-love.html">Sudoku of Love</a></h3><p>500+ romantic sudoku puzzles, very easy to hard, with solutions</p><a class="btn" href="https://www.amazon.com/dp/B0DVR3HN6Q?maas=maas_adg_22A8E347BE4F681EB76DF2A96E4C1D8B_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article>
+<article class="book">
+  <a href="cozy-christmas-word-search.html"><img src="covers/cozy-christmas.jpg" alt="Cover of Cozy Christmas Word Search" loading="lazy"></a>
+  <div class="info"><h3><a class="title-link" href="cozy-christmas-word-search.html">Cozy Christmas Word Search</a></h3><p>55 festive large print puzzles, from the Nativity and the Nutcracker to Christmas around the world</p><a class="btn" href="https://www.amazon.com/dp/B0HNTD7VS7?maas=maas_adg_9515D016A4B1E20F8C8B6C2AF99D3FB2_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">View on Amazon</a></div>
+</article></div>
+</section>
+<section id="newsletter" class="band pack-band">
+  <a href="free-puzzle-pack.html"><img src="media/free-pack.jpg" alt="Pages of the free welcome pack: five large print word searches" width="300" height="225" loading="lazy"></a>
+  <div>
+  <h2>Get 5 exclusive puzzles free</h2>
+  <p class="intro">Join the Pixel Punk Studio newsletter and get 5 large print word searches you won't find on
+  this site or in our books, with solutions. Then one email a month at most: new books, free puzzles and gift ideas.</p>
+  <form class="signup" method="post" action="https://764954f3.sibforms.com/serve/MUIFAFwA6WeLL065f-kQ4KU-sHJ5m9BVHecuyl4dvG4kdCjxFyg7yB75Uco-e17estaR6g5n75CmCcLEUN1luEQHz8J7Qd6O2gsY3Qy7zDDD7zsnkBQH6ISDWXFTpXPSin0AOgOtwOeqvOcx-NG1qiKPagbowdb-NNy-mfMFZA5v58ahGvwHBIqNug7_-KqfbOmA0pGGGEIxpG3ZOg==" data-after="subscribed.html" data-place="footer_band">
+      <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" aria-label="Email address">
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <button class="btn" type="submit">Send me the puzzles</button>
+      <p class="small signup-msg" role="status"></p>
+    </form>
+  <p class="small">Unsubscribe in one click. See our <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+<script>
+// Every newsletter form on the page: send the address to Brevo in the background, then open our own page.
+document.addEventListener("submit", async (ev) => {
+  const f = ev.target;
+  if (!f.classList || !f.classList.contains("signup")) return;
+  ev.preventDefault();
+  const msg = f.querySelector(".signup-msg"), btn = f.querySelector("button"), label = btn.textContent;
+  const email = f.EMAIL.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = "That email address doesn't look right. Please check it and try again."; return;
+  }
+  btn.disabled = true; btn.textContent = "Sending...";
+  const done = () => {
+    try { localStorage.setItem("pps-nl", "joined"); } catch (_) {}
+    if (window.gtag) gtag("event", "sign_up", { method: f.dataset.place || "form" });
+    setTimeout(() => { location.href = f.dataset.after; }, 150);
+  };
+  try {
+    // isAjax=1 makes Brevo answer with JSON instead of redirecting (same as Brevo's own script)
+    const r = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) });
+    if (r.redirected) { done(); return; }
+    let data = {};
+    try { data = await r.json(); } catch (_) {}
+    if (r.ok && data.success) { done(); return; }
+    const why = data.errors ? Object.values(data.errors).join(" ") : "";
+    msg.textContent = why || "Something went wrong on our side. Please try again in a moment.";
+  } catch (e) {
+    msg.textContent = "Something went wrong on our side. Please try again in a moment.";
+  }
+  btn.disabled = false; btn.textContent = label;
+});
+</script>
+<nav>Questions? <a href="mailto:hello@pixelpunkstudio.shop">hello@pixelpunkstudio.shop</a><br>
+<a href="free-printables.html">Free printables</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · © 2026 Pixel Punk Studio</nav>
+</main></body>
+</html>
