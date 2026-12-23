@@ -4216,7 +4216,7 @@
     "approved": "2026-11-25T10:54:21"
   },
   "pin-snow-day-activity-pack": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-07T14:31:00-05:00",
     "first_planned": "2026-12-23T11:31:00-05:00",
     "approved": "article rule 2026-11-29T10:27:40-05:00",
@@ -4237,7 +4237,8 @@
         "moved_to": "2027-02-07T14:31:00-05:00"
       }
     ],
-    "moves": 3
+    "moves": 3,
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-snow-day-activity-pack-2": {
     "status": "stopped",
@@ -4650,10 +4651,11 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-back-to-school-after-winter-break": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-04T14:41:00-05:00",
     "first_planned": "2027-01-04T14:41:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-back-to-school-after-winter-break-2": {
     "status": "stopped",
@@ -4663,10 +4665,11 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-back-to-school-after-winter-break-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-18T14:19:00-05:00",
     "first_planned": "2027-01-18T14:19:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "ig-back-to-school-after-winter-break": {
     "status": "stopped",
@@ -4676,10 +4679,11 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-find-your-quiet-hobby-puzzles": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-27T14:11:00-05:00",
     "first_planned": "2027-01-27T14:11:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-find-your-quiet-hobby-puzzles-2": {
     "status": "stopped",
@@ -4689,10 +4693,11 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-find-your-quiet-hobby-puzzles-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-10T14:24:00-05:00",
     "first_planned": "2027-02-10T14:24:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "ig-find-your-quiet-hobby-puzzles": {
     "status": "stopped",
@@ -4834,10 +4839,11 @@
     "status": "draft"
   },
   "pin-long-winter-evenings-activities": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-25T14:00:00-05:00",
     "first_planned": "2027-01-25T14:00:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-long-winter-evenings-activities-2": {
     "status": "stopped",
@@ -4847,10 +4853,11 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-long-winter-evenings-activities-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-08T14:06:00-05:00",
     "first_planned": "2027-02-08T14:06:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "ig-long-winter-evenings-activities": {
     "status": "stopped",
@@ -4875,20 +4882,22 @@
     ]
   },
   "pin-valentines-puzzle-card-secret-message": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-24T14:50:00-05:00",
     "first_planned": "2027-01-24T14:50:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-valentines-puzzle-card-secret-message-2": {
     "status": "dropped",
     "note": "rejected by the user in the review of 2026-12-16"
   },
   "pin-valentines-puzzle-card-secret-message-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-31T14:12:00-05:00",
     "first_planned": "2027-01-31T14:12:00-05:00",
-    "approved": "user go-ahead 2026-12-18T15:53-05:00"
+    "approved": "user go-ahead 2026-12-18T15:53-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "ig-valentines-puzzle-card-secret-message": {
     "status": "stopped",
@@ -4906,19 +4915,21 @@
     "published_at": "2026-12-19T15:00-05:00"
   },
   "pin-thank-you-notes-puzzle-card": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-08T14:37:00-05:00",
     "first_planned": "2027-01-08T14:37:00-05:00",
-    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+    "approved": "user approved in chat 2026-12-18T16:29-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-thank-you-notes-puzzle-card-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-15T14:14:00-05:00",
     "first_planned": "2027-01-15T14:14:00-05:00",
-    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+    "approved": "user approved in chat 2026-12-18T16:29-05:00",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-thank-you-notes-puzzle-card-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-02-26T14:52:00-05:00",
     "first_planned": "2027-01-22T14:52:00-05:00",
     "approved": "user approved in chat 2026-12-18T16:29-05:00",
@@ -4929,7 +4940,8 @@
         "moved_to": "2027-02-26T14:52:00-05:00"
       }
     ],
-    "moves": 1
+    "moves": 1,
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "ig-thank-you-notes-puzzle-card": {
     "status": "stopped",
@@ -4991,22 +5003,25 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-january-slump-after-the-holidays": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-13T14:58:00-05:00",
     "first_planned": "2027-01-13T14:58:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-january-slump-after-the-holidays-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-20T14:28:00-05:00",
     "first_planned": "2027-01-20T14:28:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "pin-january-slump-after-the-holidays-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-29T14:01:00-05:00",
     "first_planned": "2027-01-29T14:01:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped 2026-12-23 (weekly articles paused by the user: its page is not online)"
   },
   "ig-january-slump-after-the-holidays": {
     "status": "stopped",
@@ -5016,22 +5031,25 @@
     "note": "stopped by the user 2026-12-23 (new direction: posts people can solve or discover)"
   },
   "pin-dry-january-puzzle-night": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2026-12-30T14:58:00-05:00",
     "first_planned": "2026-12-30T14:58:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped by the user 2026-12-23 (weekly articles paused, Dry January page not published)"
   },
   "pin-dry-january-puzzle-night-2": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-10T14:32:00-05:00",
     "first_planned": "2027-01-10T14:32:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped by the user 2026-12-23 (weekly articles paused, Dry January page not published)"
   },
   "pin-dry-january-puzzle-night-3": {
-    "status": "scheduled",
+    "status": "stopped",
     "when": "2027-01-17T14:20:00-05:00",
     "first_planned": "2027-01-17T14:20:00-05:00",
-    "approved": "review page 2026-12-23T09:13:47Z (user)"
+    "approved": "review page 2026-12-23T09:13:47Z (user)",
+    "note": "stopped by the user 2026-12-23 (weekly articles paused, Dry January page not published)"
   },
   "ig-dry-january-puzzle-night": {
     "status": "stopped",

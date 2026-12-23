@@ -10,6 +10,7 @@ articles:
       holidays, how to warm up the bare corners, a January jar with 20 small things to look forward to, three dates for
       the calendar and free printable puzzles.
     date: 2027-01-13
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Activity ideas, Seasonal ideas]
     photos:
       - slot: hero
@@ -158,6 +159,7 @@ articles:
       night for adults: a message to send, a simple plan from 7 to 10, five easy game rounds, food and drinks that feel
       like a treat, and free printable puzzles for the table.
     date: 2026-12-30  # moved from Jan 12 by the user, 2026-12-23 (Dry January searches peak around New Year)
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Activity ideas, Puzzle tips, Seasonal ideas]
     photos:
       - slot: hero
@@ -298,6 +300,7 @@ articles:
       with a hidden thank you in 15 minutes, three short lines for the back, what each age can do, secret message ideas
       and free printable thank-you cards.
     date: 2027-01-05
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Kids & coloring, Activity ideas, Seasonal ideas]
     photos:
       - slot: hero
@@ -439,6 +442,7 @@ articles:
       hides a secret message in its leftover letters: two free printable cards, how to make your own step by step,
       message ideas and the best ways to give it.
     date: 2027-01-07
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Seasonal ideas, Activity ideas, Puzzle tips]
     photos:
       - slot: hero
@@ -569,6 +573,7 @@ articles:
       way to give them a shape, 12 calm indoor activities for adults and seniors (six for evenings on your own, six to
       share, even from afar) and free printable puzzles for tonight.
     date: 2027-01-09
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Activity ideas, Seasonal ideas, Seniors & groups]
     photos:
       - slot: hero
@@ -707,6 +712,7 @@ articles:
       reset over the last weekend, 6 calm activities for the days that follow, better questions than "How was
       school?" and free printable pages for the quiet moments.
     date: 2027-01-03
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Kids & coloring, Activity ideas, Seasonal ideas]
     photos:
       - slot: hero
@@ -831,6 +837,7 @@ articles:
       six-question quiz to find your match, what sudoku, word search and coloring each feel like and who they suit,
       how to start each one, and a one-week taste test with free printable pages.
     date: 2027-01-02
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Puzzle tips, Activity ideas]
     photos:
       - slot: hero
@@ -1614,6 +1621,7 @@ articles:
       pack ahead, a simple plan hour by hour, five snow experiments on a tray, tips for working from home and for a
       power cut, and free printable puzzles and coloring pages for the quiet hour.
     date: 2027-01-06
+    hold: true  # written; weekly articles paused by the user 2026-12-23
     topics: [Activity ideas, Kids & coloring, Seasonal ideas]
     photos:
       - slot: hero
