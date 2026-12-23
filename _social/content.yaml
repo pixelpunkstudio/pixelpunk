@@ -9075,3 +9075,102 @@ items:
   start: '2026-12-30'
   priority: 2
   until: '2027-01-31'
+- key: tt-pie-thief
+  platform: tiktok
+  kind: mystery game
+  book: pie-thief
+  priority: 2
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  title: Someone ate Grandma's apple pie. 4 suspects, 1 clue
+  caption: 'Grandma says she knew it from the start 🥧
+
+    Solve it, then tell us who ate the pie. The answer comes tomorrow in the comments.
+
+    More free puzzles to print: pixelpunkstudio.shop
+
+
+    #wordsearch #puzzletok #brainteaser #whodunnit #familytime'
+  images:
+  - media/social/tiktok/tt-pie-thief-1.jpg
+  - media/social/tiktok/tt-pie-thief-2.jpg
+  - media/social/tiktok/tt-pie-thief-3.jpg
+  reply: 'It was Aunt June! The leftover letters say: crumbs in the handbag 👜'
+- key: ig-pie-thief
+  platform: instagram
+  kind: mystery game
+  book: pie-thief
+  priority: 2
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  title: Someone ate Grandma's apple pie. 4 suspects, 1 clue
+  caption: 'Grandma says she knew it from the start 🥧
+
+    Solve it, then tell us who ate the pie. The answer comes tomorrow in the comments.
+
+    Free puzzles to print: link in bio 👆
+
+
+    #wordsearch #brainteaser #whodunnit #puzzlelover #familygames'
+  images:
+  - media/social/instagram/ig-pie-thief-1.jpg
+  - media/social/instagram/ig-pie-thief-2.jpg
+  - media/social/instagram/ig-pie-thief-3.jpg
+  reply: 'It was Aunt June! The leftover letters say: crumbs in the handbag 👜'
+  start: '2026-12-27'
+- key: pin-pie-thief
+  platform: pinterest
+  kind: mystery game
+  book: pie-thief
+  priority: 2
+  link: https://pixelpunkstudio.shop/free-printable-love-word-search-hidden-message.html
+  title: Who Ate Grandma's Pie? A Mini Mystery Word Search to Solve Now
+  board: Word Search Puzzle Books
+  description: 'Who ate Grandma''s apple pie? A mini mystery word search to solve right here: find the 10 words,
+    read the leftover letters, and they spell the clue that gives the culprit away. A quick brain teaser for kids,
+    teens and adults.'
+  alt: 'A mini word search on a checked tablecloth with 10 words to find, and photos of four suspects: Grandpa,
+    Aunt June, Uncle Ray and Biscuit the dog'
+  start: '2026-12-27'
+- key: tt-farm-quiz
+  platform: tiktok
+  kind: quiz game
+  book: farm-quiz
+  priority: 2
+  link: https://pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+  title: My kid asked me 3 farm questions. I got 1 right
+  caption: 'I will never look at a sheep the same way 🐑
+
+    Tell us your score: 0, 1, 2 or 3?
+
+    All three come from real studies (2012, 2017 and 2021).
+
+
+    #funfacts #farmanimals #quiztime #didyouknow #familytime'
+  images:
+  - media/social/tiktok/tt-farm-quiz-1.jpg
+  - media/social/tiktok/tt-farm-quiz-2.jpg
+  - media/social/tiktok/tt-farm-quiz-3.jpg
+  - media/social/tiktok/tt-farm-quiz-4.jpg
+  - media/social/tiktok/tt-farm-quiz-5.jpg
+  start: '2027-01-07'
+- key: ig-farm-quiz
+  platform: instagram
+  kind: quiz game
+  book: farm-quiz
+  priority: 2
+  link: https://pixelpunkstudio.shop/free-printable-farm-word-search-for-kids.html
+  title: My kid asked me 3 farm questions. I got 1 right
+  caption: 'I will never look at a sheep the same way 🐑
+
+    Tell us your score: 0, 1, 2 or 3?
+
+    All three come from real studies (2012, 2017 and 2021).
+
+
+    #funfacts #farmanimals #quiztime #didyouknow #familydinner'
+  images:
+  - media/social/instagram/ig-farm-quiz-1.jpg
+  - media/social/instagram/ig-farm-quiz-2.jpg
+  - media/social/instagram/ig-farm-quiz-3.jpg
+  - media/social/instagram/ig-farm-quiz-4.jpg
+  - media/social/instagram/ig-farm-quiz-5.jpg
+  start: '2026-12-29'

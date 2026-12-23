@@ -107,9 +107,9 @@ def save_state(st: dict):
 
 
 def images_of(it: dict) -> list[Path]:
-    if it["platform"] == "instagram":
+    if it["platform"] == "instagram" and not it.get("images"):  # its own list: mystery and quiz posts (3 to 10 slides)
         return [SITE / "media" / "social" / "instagram" / f"{it['key']}-{n}.jpg" for n in (1, 2, 3)]
-    if it["platform"] == "tiktok":
+    if it["platform"] in ("tiktok", "instagram"):
         return [SITE / f for f in it["images"]]
     return [SITE / it["image"]] if it.get("image") else [SITE / "media" / "social" / "pins" / f"{it['key']}.jpg"]
 
