@@ -537,6 +537,33 @@
    "width": 1000
   }
  },
+ "dry-january-puzzle-night": {
+  "hero": {
+   "file": "media/blog/dry-january-puzzle-night-hero.jpg",
+   "height": 1500,
+   "prompt": "A bold still life for a cozy winter evening without alcohol: a tall clear glass pitcher filled with sparkling water, thick orange slices, a few ruby red pomegranate seeds and two sprigs of fresh rosemary, tiny bubbles on the glass. Beside it on a dark walnut table, one whole orange, one orange cut in half and a loose sprig of rosemary. Behind, a plain deep forest green wall. Warm soft side light from the left, rich orange against deep green, gentle shadows, shallow depth of field, uncluttered, plenty of empty wall above. Photorealistic photo, vertical 2:3 portrait format. Keep the pitcher in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows most of it. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people, faces or hands. No drinking glasses, cups, mugs, bottles, wine or candles. No puzzles, grids or printed pages.",
+   "puzzle": false,
+   "source": "codex",
+   "wide": "media/blog/dry-january-puzzle-night-hero-wide.jpg",
+   "width": 1000
+  },
+  "print": {
+   "file": "media/blog/dry-january-puzzle-night-print.jpg",
+   "height": 1500,
+   "prompt": "A realistic top-down photograph (camera exactly overhead, flat lay), portrait 2:3 format. A table laid for a puzzle evening with friends, covered with a smooth, plain, deep teal linen tablecloth, evenly lit by soft light from the upper left, so every object casts a soft short shadow toward the lower right.\n\nThe frame shows an area about 15 inches wide and 22 inches tall.\n\nThe middle of the picture is EMPTY plain tablecloth: a large upright rectangle from 14% to 86% of the width and from 22% to 78% of the height must stay completely empty, nothing on it.\n\nObjects only above and below that empty area, all at true size:\n- at the top: a ceramic bowl of popcorn about 7 inches across, partly cut off by the top left corner of the picture, and three round orange slices with a sprig of rosemary at the top right.\n- at the bottom: three plain yellow pencils, each 7 inches long, lying loosely side by side, almost horizontal, at the lower left; a small dish of salted pretzels at the lower right corner.\n\nNo text, no letters, no numbers, no logos, no brand on the pencils, no paper sheet or card, no cups, no glasses, no candles, no people, no hands. Natural photo, realistic materials, not an illustration.",
+   "puzzle": true,
+   "source": "codex",
+   "width": 1000
+  },
+  "table": {
+   "file": "media/blog/dry-january-puzzle-night-table.jpg",
+   "height": 1500,
+   "prompt": "A small round wooden dining table ready for a relaxed evening with friends, seen from slightly above standing height: four mismatched wooden chairs pulled up around it, a low hanging pendant lamp with a plain linen shade casting a warm pool of light on the table. On the table: a big ceramic bowl of popcorn in the center, a small wooden board with cheese, grapes and crackers, and a short glass jar holding a dozen sharpened pencils. Plain dark blue wall behind, a window with evening darkness at one side, a leafy houseplant in the corner. Welcoming, homely, everything ready just before the guests arrive. Photorealistic interior photo, warm lamplight, natural shadows, vertical 2:3 portrait format. Keep the table in the middle of the frame. Every chair has four legs and stands naturally on the floor. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people, faces or hands. No drinking glasses, cups, mugs, bottles or candles. No puzzles, grids, board games, playing cards or printed pages. No screens.",
+   "puzzle": false,
+   "source": "codex",
+   "width": 1000
+  }
+ },
  "fall-activities-for-seniors-indoors": {
   "apples": {
    "file": "media/blog/fall-activities-for-seniors-indoors-apples.jpg",
@@ -761,6 +788,33 @@
    "query": "hot chocolate mug marshmallows",
    "user": "Ragabz",
    "user_page": "https://pixabay.com/users/Ragabz-19706270/",
+   "width": 1000
+  }
+ },
+ "january-slump-after-the-holidays": {
+  "box": {
+   "file": "media/blog/january-slump-after-the-holidays-box.jpg",
+   "height": 1500,
+   "prompt": "The day the Christmas decorations come down: an open plain cardboard storage box on a bare wooden floor, neatly packed with matte red, gold and dark green glass baubles in white tissue paper, a coil of unlit string lights laid on top. A few green pine needles are scattered on the floor beside it. Behind it, an empty corner of a living room with a plain cream wall and pale winter daylight falling across the floor from a window at the side. Quiet, a little empty, but calm and beautiful. Photorealistic photo, natural light, vertical 2:3 portrait format. Keep the box in the middle of the frame. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people, faces or hands. No Christmas tree, no cups, mugs or candles, no snowflake patterns.",
+   "puzzle": false,
+   "source": "codex",
+   "width": 1000
+  },
+  "bulbs": {
+   "file": "media/blog/january-slump-after-the-holidays-bulbs.jpg",
+   "height": 1500,
+   "prompt": "Three blooming hyacinths, two deep blue and one white, growing from their bulbs in a wide shallow terracotta bowl with green moss, standing on a white painted wooden windowsill. Behind the glass, a pale, softly blurred January garden with bare branches and a clear light sky. Fresh cool morning sunlight from the window, crisp and hopeful, the first sign of spring indoors. Uncluttered: only the bowl of hyacinths on the sill, plenty of empty space above. Photorealistic photo, natural light, shallow depth of field, vertical 2:3 portrait format. Keep the flowers in the middle of the frame vertically, with calm space above and below, so a wide horizontal crop through the middle still shows them whole. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people, faces or hands. No cups, mugs, glasses or candles. No Christmas decorations. No falling snow.",
+   "puzzle": false,
+   "source": "codex",
+   "width": 1000
+  },
+  "hero": {
+   "file": "media/blog/january-slump-after-the-holidays-hero.jpg",
+   "height": 1500,
+   "prompt": "A large clear glass preserving jar filled with about twenty small folded slips of paper in soft yellow, coral, sky blue and sage green, standing on a pale birch table. Three folded slips lie beside the jar next to a pair of small scissors and one pencil. Plain warm yellow wall behind. Bright, cheerful daylight from the right, soft shadows, simple and uncluttered, plenty of empty wall above the jar. Photorealistic photo, vertical 2:3 portrait format. Keep the jar in the middle of the frame. All slips are folded shut and blank. Nothing written anywhere: no words, letters, numbers, labels, logos or brands. No people, faces or hands. No cups, mugs, food or candles.",
+   "puzzle": false,
+   "source": "codex",
+   "wide": "media/blog/january-slump-after-the-holidays-hero-wide.jpg",
    "width": 1000
   }
  },

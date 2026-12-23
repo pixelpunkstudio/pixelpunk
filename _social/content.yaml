@@ -7437,7 +7437,7 @@ items:
   photo: hero
   kicker: New year, one small habit
   items: []
-  start: '2026-12-30'
+  start: '2026-12-23'
   priority: 3
 - key: pin-new-year-puzzle-habit-2
   platform: pinterest
@@ -8908,3 +8908,170 @@ items:
     Print a free puzzle for tonight: link in bio 👉 pixelpunkstudio.shop
 
     #datenightathome #couplesgames #valentinesday #wordsearch #datenightideas'
+- key: pin-january-slump-after-the-holidays
+  platform: pinterest
+  kind: article
+  book: january-slump-after-the-holidays
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/january-slump-after-the-holidays.html
+  title: 'Make a January Jar: 20 Small Things to Look Forward To'
+  alt: A glass jar full of small folded paper slips in yellow, coral, blue and green on a pale wooden table
+  description: 'The tree is gone, the visitors have left and January looks long and gray? Why the house feels so
+    empty after the holidays, how to warm up the bare corners, a January jar with 20 small things to look forward
+    to, three dates for the calendar and free printable puzzles. #january #winteractivities #cozyhome #wordsearch
+    #printables'
+  design: top
+  photo: hero
+  kicker: Easy January DIY
+  items: []
+  start: '2027-01-13'
+  priority: 2
+  until: '2027-01-31'
+- key: pin-january-slump-after-the-holidays-2
+  platform: pinterest
+  kind: article
+  book: january-slump-after-the-holidays
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/january-slump-after-the-holidays.html
+  title: How to Make Your Home Feel Warm Again in January
+  alt: Blue and white hyacinths growing in a terracotta bowl on a white windowsill, with a pale winter garden outside
+  description: 'The tree is gone, the visitors have left and January looks long and gray? Why the house feels so
+    empty after the holidays, how to warm up the bare corners, a January jar with 20 small things to look forward
+    to, three dates for the calendar and free printable puzzles. #january #winteractivities #cozyhome #wordsearch
+    #printables'
+  design: top
+  photo: bulbs
+  kicker: Decorations down?
+  items: []
+  start: '2027-01-20'
+  priority: 2
+  until: '2027-01-31'
+- key: pin-january-slump-after-the-holidays-3
+  platform: pinterest
+  kind: article
+  book: january-slump-after-the-holidays
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/january-slump-after-the-holidays.html
+  title: Calm, Cozy Ways to Beat the January Slump
+  alt: An open cardboard box of red, gold and green Christmas baubles in white tissue paper on a bare wooden floor
+  description: 'The tree is gone, the visitors have left and January looks long and gray? Why the house feels so
+    empty after the holidays, how to warm up the bare corners, a January jar with 20 small things to look forward
+    to, three dates for the calendar and free printable puzzles. #january #winteractivities #cozyhome #wordsearch
+    #printables'
+  design: top
+  photo: box
+  kicker: After the holidays
+  items: []
+  start: '2027-01-27'
+  priority: 2
+  until: '2027-01-31'
+- key: ig-january-slump-after-the-holidays
+  platform: instagram
+  kind: article carousel
+  book: january-slump-after-the-holidays
+  link: https://pixelpunkstudio.shop/january-slump-after-the-holidays.html
+  title: 'The Decorations Are Down and the House Feels Empty: Calm Ways to Beat the January Slump'
+  headline: The tree is gone. Now what?
+  kicker: New on the blog
+  items:
+  - Find a jar and cut 20 slips
+  - Write one small thing on each
+  - Give each kind a color
+  - Draw one slip every morning
+  - Save the slips you've done
+  list_title: Make a January jar
+  caption: 'The decorations are back in their box, and the living room looks twice as big and half as warm 📦
+
+    Our new article has calm ways to beat the January slump: how to warm up the bare corners, and a January jar
+    with 20 small things to look forward to, one slip a day.
+
+    Read it and print the free pages: link in bio 👉 pixelpunkstudio.shop
+
+    #january #winteractivities #cozyhome #wordsearch #printables'
+  start: '2027-01-13'
+  priority: 2
+  until: '2027-01-31'
+- key: pin-dry-january-puzzle-night
+  platform: pinterest
+  kind: article
+  book: dry-january-puzzle-night
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/dry-january-puzzle-night.html
+  title: Host a Puzzle Game Night Instead of Drinks
+  alt: A glass pitcher of sparkling water with orange slices and rosemary on a dark wooden table, with oranges beside
+    it
+  description: 'Skipping alcohol in January, but every plan with friends is a bar or a dinner with wine? How to
+    host a puzzle night for adults: a message to send, a simple plan from 7 to 10, five easy game rounds, food and
+    drinks that feel like a treat, and free printable puzzles for the table. #dryjanuary #gamenightideas #gamenight
+    #wordsearch #printables'
+  design: top
+  photo: hero
+  kicker: Dry January with friends
+  items: []
+  start: '2026-12-30'
+  priority: 2
+  until: '2027-01-31'
+- key: pin-dry-january-puzzle-night-2
+  platform: pinterest
+  kind: article
+  book: dry-january-puzzle-night
+  board: Cozy Activities for Adults
+  link: https://pixelpunkstudio.shop/dry-january-puzzle-night.html
+  title: 5 Easy Puzzle Rounds for Adults
+  alt: A round wooden table with four chairs under a warm lamp, set with popcorn, a cheese board and a jar of pencils
+  description: 'Skipping alcohol in January, but every plan with friends is a bar or a dinner with wine? How to
+    host a puzzle night for adults: a message to send, a simple plan from 7 to 10, five easy game rounds, food and
+    drinks that feel like a treat, and free printable puzzles for the table. #dryjanuary #gamenightideas #gamenight
+    #wordsearch #printables'
+  design: top
+  photo: table
+  kicker: Game night ideas
+  items: []
+  start: '2027-01-06'
+  priority: 2
+  until: '2027-01-31'
+- key: pin-dry-january-puzzle-night-3
+  platform: pinterest
+  kind: article
+  book: dry-january-puzzle-night
+  board: Free Printable Puzzles
+  link: https://pixelpunkstudio.shop/dry-january-puzzle-night.html
+  title: Free Puzzle Pages for a Dry January Game Night
+  alt: Our Candlelit Evenings word search on a teal tablecloth, with popcorn, orange slices, pencils and pretzels
+  description: 'Skipping alcohol in January, but every plan with friends is a bar or a dinner with wine? How to
+    host a puzzle night for adults: a message to send, a simple plan from 7 to 10, five easy game rounds, food and
+    drinks that feel like a treat, and free printable puzzles for the table. #dryjanuary #gamenightideas #gamenight
+    #wordsearch #printables'
+  design: top
+  photo: print
+  kicker: Free printables
+  items: []
+  start: '2027-01-13'
+  priority: 2
+  until: '2027-01-31'
+- key: ig-dry-january-puzzle-night
+  platform: instagram
+  kind: article carousel
+  book: dry-january-puzzle-night
+  link: https://pixelpunkstudio.shop/dry-january-puzzle-night.html
+  title: Doing Dry January? Host a Cozy Puzzle Night Instead of Drinks
+  headline: Dry January? Puzzle night!
+  kicker: New on the blog
+  items:
+  - The word search race
+  - The sudoku relay
+  - Say it without saying it
+  - One minute with a masterpiece
+  - A puzzle about you
+  list_title: 5 puzzle rounds for adults
+  caption: 'Skipping the wine this month, but every plan with friends is "just one drink"? 🍊
+
+    Our new article shows how to host a puzzle night instead: a message to send, a simple plan from 7 to 10, five
+    easy rounds for adults, and food and drinks that feel like a treat.
+
+    Read it and print the free puzzles: link in bio 👉 pixelpunkstudio.shop
+
+    #dryjanuary #gamenightideas #gamenight #wordsearch #printables'
+  start: '2026-12-30'
+  priority: 2
+  until: '2027-01-31'

@@ -558,7 +558,7 @@
   },
   "pin-sudoku-of-love-cover": {
     "status": "scheduled",
-    "when": "2027-01-13T14:22:00-05:00",
+    "when": "2027-01-14T14:22:00-05:00",
     "first_planned": "2027-01-05T14:22:00-05:00",
     "approved": "2026-10-21T18:04:40.259Z",
     "history": [
@@ -571,9 +571,14 @@
         "replanned": "2027-01-17T14:22:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-13T14:22:00-05:00"
+      },
+      {
+        "replanned": "2027-01-13T14:22:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-01-14T14:22:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-sudoku-of-love-inside": {
     "status": "scheduled",
@@ -1663,7 +1668,7 @@
   },
   "pin-coloring-for-adults-feels-hard-3": {
     "status": "scheduled",
-    "when": "2026-12-28T14:03:00-05:00",
+    "when": "2027-02-21T14:03:00-05:00",
     "first_planned": "2026-12-10T14:03:00-05:00",
     "approved": "article rule 2026-11-06T08:01:56-05:00",
     "history": [
@@ -1676,9 +1681,14 @@
         "replanned": "2026-12-26T08:03:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2026-12-28T14:03:00-05:00"
+      },
+      {
+        "replanned": "2026-12-28T14:03:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-02-21T14:03:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "ig-coloring-for-adults-feels-hard": {
     "status": "published",
@@ -2486,7 +2496,7 @@
   },
   "pin-winter-snow-day-cancelled-open": {
     "status": "scheduled",
-    "when": "2026-12-30T14:58:00-05:00",
+    "when": "2027-02-19T14:58:00-05:00",
     "first_planned": "2026-12-16T08:58:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2499,9 +2509,14 @@
         "replanned": "2026-12-27T08:58:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2026-12-30T14:58:00-05:00"
+      },
+      {
+        "replanned": "2026-12-30T14:58:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-02-19T14:58:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "ig-winter-snow-day-cancelled": {
     "status": "scheduled",
@@ -2592,7 +2607,7 @@
   },
   "pin-bughunt-stridulate-scene": {
     "status": "scheduled",
-    "when": "2027-01-17T14:53:00-05:00",
+    "when": "2027-02-28T14:53:00-05:00",
     "first_planned": "2026-12-13T08:53:00-05:00",
     "approved": "2026-11-09T18:08:19.468Z",
     "history": [
@@ -2605,9 +2620,14 @@
         "replanned": "2027-01-07T08:53:00-05:00",
         "noticed": "2026-12-08T10:29-05:00",
         "moved_to": "2027-01-17T14:53:00-05:00"
+      },
+      {
+        "replanned": "2027-01-17T14:53:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-02-28T14:53:00-05:00"
       }
     ],
-    "moves": 2
+    "moves": 3
   },
   "pin-bughunt-stridulate-open": {
     "status": "dropped",
@@ -2660,9 +2680,17 @@
   },
   "ig-cutefarm-rainy-saturday": {
     "status": "scheduled",
-    "when": "2027-01-03T12:18:00-05:00",
+    "when": "2027-01-22T12:18:00-05:00",
     "first_planned": "2026-12-18T12:33:00-05:00",
-    "approved": "2026-11-09T18:09:39.716Z"
+    "approved": "2026-11-09T18:09:39.716Z",
+    "history": [
+      {
+        "replanned": "2027-01-03T12:18:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-01-22T12:18:00-05:00"
+      }
+    ],
+    "moves": 1
   },
   "pin-sudoku-valentine-one-pen-scene": {
     "status": "stopped",
@@ -4526,13 +4554,21 @@
   },
   "pin-new-year-puzzle-habit": {
     "status": "scheduled",
-    "when": "2027-01-10T14:07:00-05:00",
+    "when": "2026-12-28T14:07:00-05:00",
     "first_planned": "2027-01-10T14:07:00-05:00",
-    "approved": "article rule 2026-12-11T04:54:29-05:00"
+    "approved": "article rule 2026-12-11T04:54:29-05:00",
+    "history": [
+      {
+        "replanned": "2027-01-10T14:07:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2026-12-28T14:07:00-05:00"
+      }
+    ],
+    "moves": 1
   },
   "pin-new-year-puzzle-habit-2": {
     "status": "scheduled",
-    "when": "2027-01-20T14:04:00-05:00",
+    "when": "2027-01-22T14:04:00-05:00",
     "first_planned": "2027-01-22T14:04:00-05:00",
     "approved": "article rule 2026-12-11T04:54:29-05:00",
     "history": [
@@ -4540,15 +4576,28 @@
         "replanned": "2027-01-22T14:04:00-05:00",
         "noticed": "2026-12-18T16:29-05:00",
         "moved_to": "2027-01-20T14:04:00-05:00"
+      },
+      {
+        "replanned": "2027-01-20T14:04:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-01-22T14:04:00-05:00"
       }
     ],
-    "moves": 1
+    "moves": 2
   },
   "pin-new-year-puzzle-habit-3": {
     "status": "scheduled",
-    "when": "2027-01-29T14:19:00-05:00",
+    "when": "2027-02-22T14:19:00-05:00",
     "first_planned": "2027-01-29T14:19:00-05:00",
-    "approved": "article rule 2026-12-11T04:54:29-05:00"
+    "approved": "article rule 2026-12-11T04:54:29-05:00",
+    "history": [
+      {
+        "replanned": "2027-01-29T14:19:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-02-22T14:19:00-05:00"
+      }
+    ],
+    "moves": 1
   },
   "ig-new-year-puzzle-habit": {
     "status": "scheduled",
@@ -4819,9 +4868,17 @@
   },
   "pin-thank-you-notes-puzzle-card-3": {
     "status": "scheduled",
-    "when": "2027-01-22T14:52:00-05:00",
+    "when": "2027-02-26T14:52:00-05:00",
     "first_planned": "2027-01-22T14:52:00-05:00",
-    "approved": "user approved in chat 2026-12-18T16:29-05:00"
+    "approved": "user approved in chat 2026-12-18T16:29-05:00",
+    "history": [
+      {
+        "replanned": "2027-01-22T14:52:00-05:00",
+        "noticed": "2026-12-23T04:16-05:00",
+        "moved_to": "2027-02-26T14:52:00-05:00"
+      }
+    ],
+    "moves": 1
   },
   "ig-thank-you-notes-puzzle-card": {
     "status": "scheduled",
@@ -4876,5 +4933,53 @@
     "when": "2027-01-26T12:31:00-05:00",
     "first_planned": "2027-01-26T12:31:00-05:00",
     "approved": "2026-12-20T13:09:52.773Z"
+  },
+  "pin-january-slump-after-the-holidays": {
+    "status": "scheduled",
+    "when": "2027-01-13T14:58:00-05:00",
+    "first_planned": "2027-01-13T14:58:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "pin-january-slump-after-the-holidays-2": {
+    "status": "scheduled",
+    "when": "2027-01-20T14:28:00-05:00",
+    "first_planned": "2027-01-20T14:28:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "pin-january-slump-after-the-holidays-3": {
+    "status": "scheduled",
+    "when": "2027-01-29T14:01:00-05:00",
+    "first_planned": "2027-01-29T14:01:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "ig-january-slump-after-the-holidays": {
+    "status": "scheduled",
+    "when": "2027-01-21T12:54:00-05:00",
+    "first_planned": "2027-01-21T12:54:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "pin-dry-january-puzzle-night": {
+    "status": "scheduled",
+    "when": "2026-12-30T14:58:00-05:00",
+    "first_planned": "2026-12-30T14:58:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "pin-dry-january-puzzle-night-2": {
+    "status": "scheduled",
+    "when": "2027-01-10T14:32:00-05:00",
+    "first_planned": "2027-01-10T14:32:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "pin-dry-january-puzzle-night-3": {
+    "status": "scheduled",
+    "when": "2027-01-17T14:20:00-05:00",
+    "first_planned": "2027-01-17T14:20:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
+  },
+  "ig-dry-january-puzzle-night": {
+    "status": "scheduled",
+    "when": "2027-01-03T12:42:00-05:00",
+    "first_planned": "2027-01-03T12:42:00-05:00",
+    "approved": "review page 2026-12-23T09:13:47Z (user)"
   }
 }
