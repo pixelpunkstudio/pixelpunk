@@ -4145,10 +4145,12 @@
     "published_at": "2026-12-25T11:30-05:00"
   },
   "tt-coloring-day-after-christmas": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-26T11:58:00-05:00",
     "first_planned": "2026-12-26T11:58:00-05:00",
-    "approved": "2026-11-23T10:59:05"
+    "approved": "2026-11-23T10:59:05",
+    "url": "tiktok inbox draft p_inbox_url~v2.7723658841270913046 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-26T12:01-05:00"
   },
   "tt-winter-snowed-in-break": {
     "status": "scheduled",
