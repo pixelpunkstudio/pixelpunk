@@ -293,7 +293,7 @@ sections:
           seo_title: "Free Printable Farm Word Search for Kids (Highland Cow)"
           pin_title: "Farm Word Search for Kids"
           about: >-
-            Highland Cow: a kids' farm word search with 18 big, easy-to-read words and a fun fact page about these fluffy, cold-loving cows.
+            Highland Cow: a kids' farm word search with 15 big, easy-to-read words and a fun fact page about these fluffy, cold-loving cows.
           preview: 2
         more: There are 49 more farm puzzles, each with a fun fact, in Life on the Farm Word Search for Kids.
         about_book: 50 word searches for kids ages 6 to 10 about life on the farm, from Highland cows and pigs to chickens and more, with big, easy-to-read letters. Every puzzle faces a "Did you know?" page with a fun fact and a cute animal drawing, so children learn something new as they search, and the solutions are at the back of the book.
@@ -494,6 +494,22 @@ sections:
 # Standalone free printables (not samples of a book). Each gets a page, a pin image and a PDF built
 # from books/<source>/words.yaml (puzzle = 1-based index). related: book slugs promoted on the page.
 printables:
+  - key: jumbo-garden-birds
+    page: free-printable-jumbo-bird-word-search
+    title: Garden Birds Jumbo Print Word Search
+    seo_title: "Free Printable Jumbo Bird Word Search for Seniors (Extra Large Print)"
+    pin_title: "Garden Birds Word Search"
+    source: jumbo-printables
+    puzzle: 1
+    builder: jumbo                # kdp/printables.py build_jumbo: 30 pt letters, words only across and down
+    seed: 705                     # grid with no unlucky words among the filler letters
+    fact_topic: The busy swallow
+    related: [jumbo-bible, jumbo-christmas]
+    about: >-
+      Garden Birds: a jumbo print word search with 30-point letters and 18 words, from robin and wren to birdbath and
+      feather. Words run only across and down, never backwards, so it suits tired eyes, low vision and an easy puzzle
+      hour at any time of year.
+    more: Do you like letters this big? Both books below have 100 word searches in the same 30-point print.
   - key: halloween-word-search
     page: free-printable-halloween-word-search
     title: Halloween Night Word Search
