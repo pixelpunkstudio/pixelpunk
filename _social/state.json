@@ -5089,10 +5089,12 @@
     "approved": "2026-12-23T21:54:43"
   },
   "ig-pie-thief": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-27T12:32:00-05:00",
     "first_planned": "2026-12-27T12:32:00-05:00",
-    "approved": "2026-12-23T21:54:43"
+    "approved": "2026-12-23T21:54:43",
+    "url": "https://www.instagram.com/p/DhdfvkbDw-M/",
+    "published_at": "2026-12-27T12:45-05:00"
   },
   "pin-pie-thief": {
     "status": "scheduled",
