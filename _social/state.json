@@ -4608,7 +4608,7 @@
     "note": "article held (one article a week, 2026-12-08)"
   },
   "pin-new-year-puzzle-habit": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-28T14:07:00-05:00",
     "first_planned": "2027-01-10T14:07:00-05:00",
     "approved": "article rule 2026-12-11T04:54:29-05:00",
@@ -4619,7 +4619,9 @@
         "moved_to": "2026-12-28T14:07:00-05:00"
       }
     ],
-    "moves": 1
+    "moves": 1,
+    "url": "https://www.pinterest.com/pin/1127166613029193511/",
+    "published_at": "2026-12-28T14:15-05:00"
   },
   "pin-new-year-puzzle-habit-2": {
     "status": "stopped",
