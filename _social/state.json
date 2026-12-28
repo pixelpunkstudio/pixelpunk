@@ -4218,10 +4218,12 @@
     "note": "article held (one article a week, 2026-12-08)"
   },
   "tt-bughunt-magnifying-glass": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-28T11:37:00-05:00",
     "first_planned": "2026-12-28T11:37:00-05:00",
-    "approved": "2026-11-25T10:54:21"
+    "approved": "2026-11-25T10:54:21",
+    "url": "tiktok inbox draft p_inbox_url~v2.7724397000677984278 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-28T11:45-05:00"
   },
   "pin-snow-day-activity-pack": {
     "status": "stopped",
