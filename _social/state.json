@@ -4353,10 +4353,12 @@
     "published_at": "2026-12-29T11:15-05:00"
   },
   "tt-cutebug-blanket-fort": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-30T11:36:00-05:00",
     "first_planned": "2026-12-30T11:36:00-05:00",
-    "approved": "2026-11-29T16:51:20"
+    "approved": "2026-11-29T16:51:20",
+    "url": "tiktok inbox draft p_inbox_url~v2.7725139183928723478 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-30T11:45-05:00"
   },
   "tt-sudoku-new-years-eve-in": {
     "status": "scheduled",
