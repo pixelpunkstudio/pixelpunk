@@ -4361,10 +4361,12 @@
     "published_at": "2026-12-30T11:45-05:00"
   },
   "tt-sudoku-new-years-eve-in": {
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-31T11:59:00-05:00",
     "first_planned": "2026-12-31T11:59:00-05:00",
-    "approved": "2026-11-29T16:51:20"
+    "approved": "2026-11-29T16:51:20",
+    "url": "tiktok inbox draft p_inbox_url~v2.7725514299032061974 (SEND_TO_USER_INBOX)",
+    "published_at": "2026-12-31T12:01-05:00"
   },
   "tt-art-museum-resolution": {
     "status": "scheduled",
