@@ -587,3 +587,4 @@
 2026-12-30 11:45 NY  published tt-cutebug-blanket-fort -> tiktok inbox draft p_inbox_url~v2.7725139183928723478 (SEND_TO_USER_INBOX)
 2026-12-31 12:01 NY  published tt-sudoku-new-years-eve-in -> tiktok inbox draft p_inbox_url~v2.7725514299032061974 (SEND_TO_USER_INBOX)
 2027-01-01 11:45 NY  published tt-retirement-first-january -> tiktok inbox draft p_inbox_url~v2.7725881296014198806 (SEND_TO_USER_INBOX)
+2027-01-01 14:31 NY  published pin-screen-free-winter-break-for-kids -> https://www.pinterest.com/pin/1127166613029537288/
