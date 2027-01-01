@@ -90,7 +90,7 @@ sections:
         more: There are 99 more jumbo print Bible puzzles, from Genesis to Revelation, each with a Bible fun fact, in Jumbo Bible Word Search for Seniors.
 
   - title: Culture Lovers Word Search
-    intro: Large print word searches with a great painter, author or composer, their story and a fun fact beside every puzzle. A tour of art, literature and opera for adults and seniors.
+    intro: Large print word searches with a great painter, author, composer or dancer, their story and a fun fact beside every puzzle. A tour of art, literature, opera and ballet for adults and seniors.
     books:
       - slug: art-lovers-word-search
         title: Art Lover's Word Search
@@ -143,6 +143,23 @@ sections:
             Wolfgang Amadeus Mozart: his portrait, The Magic Flute with its famous Queen of the Night aria and the story of the boy who wrote out a guarded Vatican work from memory at 14, facing a large print word search with 30 words, from Papageno and Sarastro to Salzburg, Don Giovanni and the Requiem.
         more: There are 54 more great composers, each with a portrait, a famous aria, a fun fact and a large print puzzle, in Opera Lover's Word Search.
         published: 2026-11-11
+      - slug: ballet-lovers-word-search
+        title: Ballet Lover's Word Search
+        subtitle: 55 large print puzzles about great names of dance and their ballets, with a true story and a fun fact for each
+        tags: [Large print, 8.5 x 11, Adults & seniors]
+        amazon: B0HYNPCK99
+        published: 2027-01-01
+        inside: [98, 99, 32]   # Pavlova's portrait page, her puzzle, Taglioni's portrait page
+        sample:
+          pdf: "books/ballet-lovers-word-search/output"
+          pages: [98, 99, 163]
+          label: Free printable puzzle
+          page: free-printable-ballet-word-search
+          seo_title: "Free Printable Ballet Word Search for Adults (Large Print, Anna Pavlova)"
+          pin_title: "Ballet Word Search"
+          about: >-
+            Anna Pavlova: her portrait, The Dying Swan and the story of the girl her classmates called "the broom", who became the most famous dancer in the world, facing a large print word search with 30 words, from Ivy House and pet swans to cello, meringue and globetrotter.
+        more: There are 54 more great names of dance, each with a portrait, a ballet guide, a fun fact and a large print puzzle, in Ballet Lover's Word Search.
 
   - title: Bold & Easy Coloring for Adults
     intro: Relaxing coloring books for adults and seniors, with thick lines, big simple shapes and a fun fact beside every picture.
