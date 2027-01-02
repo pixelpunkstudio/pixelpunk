@@ -436,6 +436,24 @@ sections:
           about: >-
             Valentine's Day: a large print love word search with 19 words, from chocolates and bouquet to sweetheart. Circle them all, copy the letters left over into the boxes on the message page, and a love quote from a famous novel appears. The solution page tells you who wrote it.
         more: There are 99 more hidden love quotes to reveal, each with its own page to write in, in Hidden Message Love Word Search.
+      - slug: hidden-message-thank-you
+        title: Hidden Message Thank You Word Search
+        subtitle: 100 large print puzzles whose leftover letters reveal an uplifting quote, an appreciation gift for teachers, nurses, coworkers and friends
+        tags: [Large print, 6 x 9, Gift idea]
+        amazon: B0HYQP58W5
+        published: 2027-01-02
+        inside_pdf: "books/hidden-message-thank-you/output"   # Look inside: the real interior
+        inside: [77, 76, 243]                                 # a grid, its message page, its solution (puzzle 36, Nurses on Duty)
+        sample:
+          pdf: "books/hidden-message-thank-you/output/free-sample.pdf"   # python -m kdp.lovesearch sample books/hidden-message-thank-you 34
+          pages: [2, 3, 4]                # message page, grid, solution
+          label: Free printable puzzle
+          page: free-printable-teacher-appreciation-word-search-hidden-message
+          seo_title: "Free Printable Teacher Appreciation Word Search With a Hidden Message (Large Print)"
+          pin_title: "Teacher Appreciation Word Search"
+          about: >-
+            Thank a Teacher: a large print word search with 15 classroom words, from chalkboard and pop quiz to report card and show and tell. Circle them all, copy the letters left over into the boxes on the message page, and a famous line about teachers appears. The solution page tells you who wrote it.
+        more: There are 99 more uplifting quotes to reveal, each with its own page to write in, in Hidden Message Thank You Word Search.
       - slug: nostalgia-trivia
         title: Memory Lane Trivia for Seniors
         subtitle: 600 large print multiple choice questions from the 1950s to the 1990s, with a fun fact for every answer
@@ -570,7 +588,7 @@ printables:
     pin_title: "Secret Thank You Cards"
     source: thank-you-cards
     builder: cards                # kdp/cards.py, teal: two cards per sheet, answers, a make-your-own card
-    related: [life-on-the-farm, cute-farm-days]
+    related: [life-on-the-farm, cute-farm-days, hidden-message-thank-you]
     about: >-
       Two thank you cards that kids can send after Christmas or a birthday: a small word search whose leftover letters
       spell a secret thank you. One card for Grandma and Grandpa, one for family and friends, the answers on a separate
